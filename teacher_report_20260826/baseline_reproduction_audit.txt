@@ -1,0 +1,16 @@
+Whisper-small baseline reproduction audit
+================================================================
+Rows                         : 2206
+Successful inference         : 2206
+Errors                       : 0
+Manifest hallucination rate  : 100.0000%
+Current hallucination rate   : 93.4270%
+Label agreement              : 93.4270%
+Exact output-char agreement  : 63.7806%
+Within 5% output-char length : 74.8867%
+Mean absolute char difference: 38.6197
+
+Interpretation
+- Manifest 沒有保存原始 baseline output_text，因此無法驗證逐字完全一致。
+- output_chars 完全一致只能視為最強的現有重現證據，不代表文字內容必然相同。
+- 若差異明顯，先檢查 Transformers/model revision、forced tokens 與音檔版本。

@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17426990_278
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test1/common_voice_zh-TW_17426990_278.wav
+Baseline exact match: True
+Audio duration: 21.734s
+Content tokens: 69
+Cross-attention shape: [1, 12, 72, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+WTO200 週期性維護完成以更換WTO2000DJETDIW0.1mm 過濾器一個即WTO100 下滑線S循環令時期0.45mm 過濾器2個流量也恢復至88
+
+First 30 content tokens:
+000 'W'              logp=-0.1706 peak=1.00s expected=3.06s dtw=0.52s entropy=0.5899
+001 'TO'             logp=-0.0123 peak=1.24s expected=3.11s dtw=1.26s entropy=0.5885
+002 '200'            logp=-0.6920 peak=1.74s expected=2.84s dtw=1.80s entropy=0.5963
+003 ' '              logp=-1.2688 peak=2.38s expected=2.86s dtw=2.26s entropy=0.4924
+004 '週'              logp=-1.7647 peak=2.36s expected=2.98s dtw=2.44s entropy=0.5104
+005 '期'              logp=-0.0064 peak=2.62s expected=3.25s dtw=2.60s entropy=0.4888
+006 '性'              logp=-0.3287 peak=2.94s expected=3.36s dtw=2.88s entropy=0.4916
+007 '�'              logp=-0.2852 peak=3.24s expected=3.45s dtw=3.12s entropy=0.4715
+008 '�'              logp=-0.0000 peak=3.22s expected=4.20s dtw=3.28s entropy=0.5397
+009 '護'              logp=-0.0021 peak=3.40s expected=4.19s dtw=3.40s entropy=0.5224
+010 '完成'             logp=-0.0025 peak=3.60s expected=3.97s dtw=3.68s entropy=0.4845
+011 '以'              logp=-0.5065 peak=5.60s expected=5.21s dtw=4.76s entropy=0.5416
+012 '更'              logp=-0.0091 peak=5.80s expected=5.85s dtw=5.76s entropy=0.4714
+013 '換'              logp=-0.0027 peak=6.06s expected=6.05s dtw=6.00s entropy=0.5104
+014 'W'              logp=-0.3060 peak=6.40s expected=6.55s dtw=6.28s entropy=0.5550
+015 'TO'             logp=-0.0050 peak=6.66s expected=6.86s dtw=6.68s entropy=0.6144
+016 '2000'           logp=-0.7151 peak=7.00s expected=6.96s dtw=7.24s entropy=0.6065
+017 'D'              logp=-0.8132 peak=7.80s expected=7.69s dtw=7.74s entropy=0.5047
+018 'J'              logp=-0.7712 peak=8.14s expected=8.08s dtw=8.00s entropy=0.5185
+019 'ET'             logp=-0.1937 peak=9.98s expected=8.83s dtw=8.28s entropy=0.5849
+020 'DI'             logp=-0.3405 peak=10.12s expected=9.35s dtw=9.26s entropy=0.5482
+021 'W'              logp=-0.0108 peak=10.40s expected=9.82s dtw=10.26s entropy=0.5080
+022 '0'              logp=-0.3470 peak=10.62s expected=10.12s dtw=10.56s entropy=0.5386
+023 '.'              logp=-0.0018 peak=10.90s expected=10.76s dtw=10.84s entropy=0.5139
+024 '1'              logp=-0.0286 peak=11.14s expected=10.69s dtw=11.10s entropy=0.5014
+025 'mm'             logp=-0.6062 peak=11.38s expected=11.11s dtw=11.38s entropy=0.4370
+026 ' '              logp=-0.7062 peak=11.76s expected=11.59s dtw=11.64s entropy=0.5129
+027 '過'              logp=-0.0541 peak=11.76s expected=11.71s dtw=11.80s entropy=0.5263
+028 '�'              logp=-0.0361 peak=11.92s expected=12.20s dtw=11.88s entropy=0.5302
+029 '�'              logp=-0.0010 peak=11.96s expected=10.80s dtw=11.96s entropy=0.5247
+
+Last 30 content tokens:
+039 '�'              logp=-0.0001 peak=15.00s expected=12.78s dtw=15.04s entropy=0.5094
+040 '線'              logp=-0.0212 peak=15.26s expected=14.32s dtw=15.22s entropy=0.4495
+041 'S'              logp=-0.4858 peak=15.50s expected=15.04s dtw=15.46s entropy=0.4310
+042 '�'              logp=-0.0245 peak=15.80s expected=15.01s dtw=15.72s entropy=0.4198
+043 '�'              logp=-0.0003 peak=15.80s expected=13.76s dtw=15.84s entropy=0.4727
+044 '�'              logp=-0.0009 peak=16.02s expected=13.90s dtw=15.92s entropy=0.5301
+045 '�'              logp=-0.0005 peak=16.02s expected=13.46s dtw=16.04s entropy=0.4871
+046 '令'              logp=-1.8754 peak=16.24s expected=15.44s dtw=16.20s entropy=0.4197
+047 '時'              logp=-0.7559 peak=16.50s expected=15.47s dtw=16.40s entropy=0.4520
+048 '期'              logp=-1.2699 peak=16.68s expected=15.96s dtw=16.66s entropy=0.4764
+049 '0'              logp=-0.3430 peak=17.04s expected=16.02s dtw=16.92s entropy=0.5090
+050 '.'              logp=-0.0012 peak=17.30s expected=16.10s dtw=17.20s entropy=0.5148
+051 '45'             logp=-0.1542 peak=17.56s expected=16.39s dtw=17.48s entropy=0.4903
+052 'mm'             logp=-0.0462 peak=17.94s expected=17.06s dtw=17.92s entropy=0.4939
+053 ' '              logp=-0.1740 peak=18.50s expected=17.66s dtw=18.36s entropy=0.5401
+054 '過'              logp=-0.0031 peak=18.48s expected=17.53s dtw=18.56s entropy=0.5916
+055 '�'              logp=-0.0003 peak=18.70s expected=17.39s dtw=18.64s entropy=0.4666
+056 '�'              logp=-0.0003 peak=18.70s expected=15.55s dtw=18.72s entropy=0.4947
+057 '器'              logp=-0.0005 peak=18.90s expected=17.87s dtw=18.90s entropy=0.5123
+058 '2'              logp=-0.3004 peak=19.12s expected=18.43s dtw=19.10s entropy=0.4084
+059 '個'              logp=-0.0649 peak=19.32s expected=18.57s dtw=19.28s entropy=0.4346
+060 '流'              logp=-0.1182 peak=19.66s expected=18.88s dtw=19.52s entropy=0.4655
+061 '量'              logp=-0.0024 peak=19.82s expected=17.87s dtw=19.80s entropy=0.4813
+062 '也'              logp=-0.4480 peak=20.00s expected=19.49s dtw=20.00s entropy=0.4072
+063 '�'              logp=-0.6496 peak=20.24s expected=19.40s dtw=20.12s entropy=0.4383
+064 '�'              logp=-0.0003 peak=20.24s expected=17.23s dtw=20.24s entropy=0.4823
+065 '�'              logp=-0.0392 peak=20.38s expected=17.72s dtw=20.34s entropy=0.5427
+066 '�'              logp=-0.0001 peak=20.44s expected=16.90s dtw=20.46s entropy=0.4863
+067 '至'              logp=-0.0380 peak=20.68s expected=19.83s dtw=20.64s entropy=0.4949
+068 '88'             logp=-0.2406 peak=20.98s expected=19.24s dtw=21.24s entropy=0.5368

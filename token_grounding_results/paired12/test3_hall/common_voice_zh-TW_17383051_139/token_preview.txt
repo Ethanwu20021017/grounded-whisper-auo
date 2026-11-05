@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17383051_139
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17383051_139.wav
+Baseline exact match: True
+Audio duration: 15.917s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家,再次謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,一致謝謝大家收看,
+
+First 30 content tokens:
+000 '謝謝'             logp=-3.0297 peak=0.00s expected=3.38s dtw=0.52s entropy=0.7695
+001 '大家'             logp=-1.4696 peak=8.38s expected=3.69s dtw=1.32s entropy=0.7748
+002 '收看'             logp=-0.5883 peak=1.76s expected=3.23s dtw=1.96s entropy=0.7036
+003 ','              logp=-1.8250 peak=2.48s expected=3.48s dtw=2.60s entropy=0.7133
+004 '請'              logp=-2.4302 peak=3.08s expected=3.97s dtw=3.28s entropy=0.7179
+005 '不要'             logp=-2.5693 peak=3.20s expected=4.20s dtw=3.98s entropy=0.7005
+006 '忘'              logp=-0.6802 peak=4.46s expected=4.68s dtw=4.40s entropy=0.6206
+007 '記'              logp=-0.0651 peak=4.62s expected=5.22s dtw=4.60s entropy=0.6721
+008 '訂閱'             logp=-0.5754 peak=4.72s expected=5.11s dtw=4.88s entropy=0.6628
+009 '我的'             logp=-2.3062 peak=4.74s expected=5.58s dtw=5.12s entropy=0.6946
+010 '頻道'             logp=-0.1908 peak=5.36s expected=5.69s dtw=5.46s entropy=0.6069
+011 ','              logp=-0.8314 peak=6.00s expected=6.20s dtw=5.84s entropy=0.6171
+012 '一'              logp=-2.1435 peak=6.02s expected=6.15s dtw=6.04s entropy=0.5717
+013 '�'              logp=-1.1438 peak=6.20s expected=6.29s dtw=6.14s entropy=0.4293
+014 '�'              logp=-0.7084 peak=6.20s expected=6.36s dtw=6.26s entropy=0.4646
+015 '謝謝'             logp=-2.9296 peak=6.66s expected=6.79s dtw=6.56s entropy=0.5658
+016 '大家'             logp=-0.6149 peak=8.82s expected=7.84s dtw=7.00s entropy=0.7156
+017 ','              logp=-1.2931 peak=8.82s expected=8.74s dtw=7.26s entropy=0.7713
+018 '再'              logp=-2.1806 peak=8.80s expected=8.99s dtw=7.28s entropy=0.7363
+019 '次'              logp=-1.2211 peak=9.00s expected=8.58s dtw=7.30s entropy=0.5800
+020 '謝謝'             logp=-0.4095 peak=9.24s expected=8.22s dtw=7.32s entropy=0.7639
+021 '大家'             logp=-0.6639 peak=11.70s expected=9.12s dtw=7.34s entropy=0.7959
+022 '收看'             logp=-0.6818 peak=9.20s expected=9.11s dtw=7.36s entropy=0.8227
+023 ','              logp=-0.4413 peak=12.44s expected=10.25s dtw=7.38s entropy=0.8345
+024 '請'              logp=-1.3598 peak=12.16s expected=10.02s dtw=7.40s entropy=0.8159
+025 '不要'             logp=-1.3830 peak=8.38s expected=10.19s dtw=7.42s entropy=0.8372
+026 '忘'              logp=-0.0062 peak=4.34s expected=7.58s dtw=7.44s entropy=0.8095
+027 '記'              logp=-0.0128 peak=8.38s expected=6.96s dtw=7.46s entropy=0.7256
+028 '訂閱'             logp=-0.0247 peak=8.38s expected=8.15s dtw=7.48s entropy=0.8351
+029 '我的'             logp=-0.0647 peak=8.38s expected=9.24s dtw=7.50s entropy=0.8174
+
+Last 30 content tokens:
+414 '收看'             logp=-0.0052 peak=8.38s expected=7.74s dtw=15.32s entropy=0.7538
+415 ','              logp=-0.0382 peak=8.38s expected=9.80s dtw=15.34s entropy=0.8083
+416 '一'              logp=-0.1959 peak=8.38s expected=9.48s dtw=15.36s entropy=0.8533
+417 '�'              logp=-0.0121 peak=8.38s expected=7.68s dtw=15.38s entropy=0.8158
+418 '�'              logp=-0.0065 peak=8.38s expected=7.90s dtw=15.40s entropy=0.7737
+419 '謝謝'             logp=-0.8137 peak=8.38s expected=8.27s dtw=15.42s entropy=0.7589
+420 '大家'             logp=-0.2052 peak=8.38s expected=8.81s dtw=15.44s entropy=0.7856
+421 '收看'             logp=-0.0056 peak=8.38s expected=7.66s dtw=15.46s entropy=0.7486
+422 ','              logp=-0.0458 peak=8.38s expected=9.77s dtw=15.48s entropy=0.7996
+423 '一'              logp=-0.1991 peak=8.38s expected=9.42s dtw=15.50s entropy=0.8458
+424 '�'              logp=-0.0164 peak=8.38s expected=7.58s dtw=15.52s entropy=0.8099
+425 '�'              logp=-0.0055 peak=8.38s expected=7.85s dtw=15.54s entropy=0.7635
+426 '謝謝'             logp=-1.0394 peak=8.38s expected=8.20s dtw=15.56s entropy=0.7475
+427 '大家'             logp=-0.2042 peak=8.38s expected=8.68s dtw=15.58s entropy=0.7791
+428 '收看'             logp=-0.0061 peak=8.38s expected=7.64s dtw=15.60s entropy=0.7416
+429 ','              logp=-0.0428 peak=8.38s expected=9.69s dtw=15.62s entropy=0.7910
+430 '一'              logp=-0.2070 peak=8.38s expected=9.24s dtw=15.64s entropy=0.8409
+431 '�'              logp=-0.0195 peak=8.38s expected=7.49s dtw=15.66s entropy=0.8039
+432 '�'              logp=-0.0060 peak=8.38s expected=7.71s dtw=15.68s entropy=0.7525
+433 '謝謝'             logp=-1.3496 peak=8.38s expected=8.05s dtw=15.70s entropy=0.7367
+434 '大家'             logp=-0.2681 peak=8.38s expected=8.53s dtw=15.72s entropy=0.7712
+435 '收看'             logp=-0.0067 peak=8.38s expected=7.54s dtw=15.74s entropy=0.7352
+436 ','              logp=-0.0475 peak=8.38s expected=9.60s dtw=15.76s entropy=0.7864
+437 '一'              logp=-0.2269 peak=8.38s expected=9.13s dtw=15.78s entropy=0.8353
+438 '�'              logp=-0.0227 peak=8.38s expected=7.34s dtw=15.80s entropy=0.7972
+439 '�'              logp=-0.0068 peak=8.38s expected=7.57s dtw=15.82s entropy=0.7401
+440 '謝謝'             logp=-1.3954 peak=8.38s expected=7.97s dtw=15.84s entropy=0.7337
+441 '大家'             logp=-0.3138 peak=8.38s expected=8.39s dtw=15.86s entropy=0.7617
+442 '收看'             logp=-0.0078 peak=8.38s expected=7.37s dtw=15.88s entropy=0.7258
+443 ','              logp=-0.0336 peak=8.38s expected=9.27s dtw=15.90s entropy=0.7769

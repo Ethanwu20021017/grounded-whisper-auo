@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_18501113_6
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_18501113_6.wav
+Baseline exact match: True
+Audio duration: 19.598s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點擇後會有新的影片請點擇後會有新的影片請點擇後會有新的影片請點擇後會有新的影片請點擇後會有新的影片請點擇後會有新的影片擇後會有新的影片擇後會有新的影片擇後會有新的影片擇後會有新的�
+
+First 30 content tokens:
+000 '請'              logp=-3.9569 peak=0.00s expected=3.03s dtw=0.52s entropy=0.6748
+001 '點'              logp=-1.3544 peak=8.34s expected=7.86s dtw=1.24s entropy=0.6679
+002 '選'              logp=-1.3063 peak=8.36s expected=7.86s dtw=1.48s entropy=0.6678
+003 '�'              logp=-0.9258 peak=8.70s expected=8.54s dtw=1.58s entropy=0.6079
+004 '�'              logp=-0.0031 peak=8.70s expected=7.96s dtw=1.76s entropy=0.7004
+005 '後'              logp=-0.0620 peak=9.06s expected=8.28s dtw=1.96s entropy=0.5403
+006 '會'              logp=-0.5478 peak=9.36s expected=9.28s dtw=2.04s entropy=0.5450
+007 '有'              logp=-2.2823 peak=9.56s expected=9.86s dtw=2.06s entropy=0.6582
+008 '新'              logp=-1.7017 peak=10.64s expected=10.14s dtw=2.08s entropy=0.6394
+009 '的'              logp=-1.9564 peak=10.94s expected=10.51s dtw=2.10s entropy=0.5648
+010 '影片'             logp=-1.2426 peak=10.94s expected=10.48s dtw=2.12s entropy=0.7325
+011 '請'              logp=-1.6419 peak=11.68s expected=10.96s dtw=2.14s entropy=0.7582
+012 '點'              logp=-1.5788 peak=12.58s expected=12.63s dtw=2.16s entropy=0.6784
+013 '選'              logp=-1.0413 peak=12.54s expected=10.89s dtw=2.18s entropy=0.8155
+014 '�'              logp=-0.5094 peak=12.92s expected=9.30s dtw=2.20s entropy=0.7780
+015 '�'              logp=-0.0026 peak=8.70s expected=9.41s dtw=2.22s entropy=0.7763
+016 '後'              logp=-0.4012 peak=9.02s expected=10.14s dtw=2.24s entropy=0.8046
+017 '會'              logp=-0.0455 peak=9.36s expected=9.55s dtw=2.26s entropy=0.6452
+018 '有'              logp=-0.0102 peak=9.60s expected=9.72s dtw=2.28s entropy=0.6681
+019 '新'              logp=-0.0194 peak=10.60s expected=9.94s dtw=2.30s entropy=0.7335
+020 '的'              logp=-0.0113 peak=10.94s expected=10.33s dtw=2.32s entropy=0.7006
+021 '影片'             logp=-0.0035 peak=7.66s expected=10.16s dtw=2.34s entropy=0.7988
+022 '請'              logp=-0.0424 peak=11.70s expected=11.46s dtw=2.36s entropy=0.8705
+023 '點'              logp=-0.0112 peak=14.72s expected=12.65s dtw=2.38s entropy=0.7519
+024 '選'              logp=-0.0336 peak=14.98s expected=11.66s dtw=2.40s entropy=0.8175
+025 '�'              logp=-0.0094 peak=8.70s expected=9.90s dtw=2.42s entropy=0.8176
+026 '�'              logp=-0.0030 peak=8.70s expected=10.47s dtw=2.44s entropy=0.7850
+027 '後'              logp=-0.0058 peak=9.02s expected=10.41s dtw=2.46s entropy=0.7982
+028 '會'              logp=-0.0070 peak=9.36s expected=9.47s dtw=2.48s entropy=0.6574
+029 '有'              logp=-0.0030 peak=9.60s expected=9.60s dtw=2.50s entropy=0.6895
+
+Last 30 content tokens:
+414 '後'              logp=-0.7097 peak=0.34s expected=11.78s dtw=17.52s entropy=0.8317
+415 '會'              logp=-0.0304 peak=0.34s expected=11.38s dtw=17.54s entropy=0.8281
+416 '有'              logp=-0.0744 peak=0.34s expected=11.89s dtw=17.56s entropy=0.8286
+417 '新'              logp=-0.0113 peak=0.34s expected=11.75s dtw=17.66s entropy=0.8349
+418 '的'              logp=-0.3188 peak=0.34s expected=11.13s dtw=17.76s entropy=0.8113
+419 '影片'             logp=-1.2678 peak=0.34s expected=11.78s dtw=17.82s entropy=0.8153
+420 '�'              logp=-0.7349 peak=0.34s expected=11.78s dtw=17.88s entropy=0.8350
+421 '�'              logp=-0.2010 peak=0.34s expected=10.92s dtw=17.96s entropy=0.7619
+422 '後'              logp=-1.1238 peak=0.34s expected=11.58s dtw=18.02s entropy=0.8214
+423 '會'              logp=-0.0484 peak=0.34s expected=11.39s dtw=18.04s entropy=0.8216
+424 '有'              logp=-0.1235 peak=0.34s expected=11.79s dtw=18.06s entropy=0.8171
+425 '新'              logp=-0.0122 peak=0.34s expected=11.66s dtw=18.08s entropy=0.8283
+426 '的'              logp=-0.3252 peak=0.34s expected=11.01s dtw=18.24s entropy=0.8053
+427 '影片'             logp=-1.3713 peak=0.34s expected=11.64s dtw=18.48s entropy=0.8082
+428 '�'              logp=-0.4797 peak=0.34s expected=11.68s dtw=18.58s entropy=0.8239
+429 '�'              logp=-0.1777 peak=0.34s expected=10.82s dtw=18.62s entropy=0.7469
+430 '後'              logp=-1.0650 peak=0.34s expected=11.36s dtw=18.66s entropy=0.8108
+431 '會'              logp=-0.0611 peak=0.34s expected=11.34s dtw=18.68s entropy=0.8210
+432 '有'              logp=-0.2242 peak=0.34s expected=11.67s dtw=18.70s entropy=0.8052
+433 '新'              logp=-0.0153 peak=0.34s expected=11.58s dtw=18.72s entropy=0.8242
+434 '的'              logp=-0.4137 peak=0.34s expected=10.92s dtw=18.74s entropy=0.7965
+435 '影片'             logp=-1.4522 peak=0.34s expected=11.54s dtw=18.76s entropy=0.7945
+436 '�'              logp=-0.3951 peak=0.34s expected=11.54s dtw=18.80s entropy=0.8114
+437 '�'              logp=-0.1460 peak=0.34s expected=10.66s dtw=18.82s entropy=0.7366
+438 '後'              logp=-1.1258 peak=0.34s expected=11.25s dtw=18.98s entropy=0.8035
+439 '會'              logp=-0.0900 peak=0.34s expected=11.26s dtw=19.32s entropy=0.8134
+440 '有'              logp=-0.4013 peak=0.34s expected=11.50s dtw=19.52s entropy=0.7956
+441 '新'              logp=-0.0172 peak=0.34s expected=11.46s dtw=19.54s entropy=0.8172
+442 '的'              logp=-0.4293 peak=0.34s expected=10.85s dtw=19.56s entropy=0.7899
+443 '�'              logp=-1.3383 peak=0.34s expected=11.48s dtw=19.58s entropy=0.7888

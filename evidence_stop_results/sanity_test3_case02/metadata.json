@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-09-28T12:19:05.286637+00:00",
+  "script": "run_evidence_stop.py",
+  "method": "posthoc_evidence_gated_exact_loop_truncation",
+  "important_note": "This version validates output truncation after full generation; it is not yet compute-saving online early stopping.",
+  "source_detail": "/mnt/usr1/ethan1017/audio_package/cag_results/cag_attention_mask_test3_full/cag_detail.csv",
+  "model": "openai/whisper-small",
+  "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+  "transformers": "4.44.2",
+  "gpu": 0,
+  "selection": "random",
+  "label": "all",
+  "sample_size": null,
+  "seed": 20260928,
+  "thresholds": {
+    "audio_span_threshold": 1.2086581212526917,
+    "entropy_threshold": 0.5444611572373289,
+    "max_attention_threshold": 0.1106370585039258
+  },
+  "calibration": {
+    "audio_span_threshold": 1.2086581212526917,
+    "entropy_threshold": 0.5444611572373289,
+    "max_attention_threshold": 0.1106370585039258,
+    "clean_windows": 725,
+    "clean_files": 12
+  },
+  "window_size": 8,
+  "consecutive_windows": 4,
+  "minimum_tokens": 12,
+  "max_loop_ngram": 24,
+  "loop_similarity": 1.0,
+  "evidence_loop_max_gap": 64,
+  "forced_decoder_ids": [
+    [
+      1,
+      50260
+    ],
+    [
+      2,
+      50359
+    ]
+  ]
+}

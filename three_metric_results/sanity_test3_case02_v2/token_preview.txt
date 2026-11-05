@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17370450_260
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17370450_260.wav
+Baseline exact match: True
+Audio duration: 14.408s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+GM-J23Grading的XPL48XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+First 30 content tokens:
+000 'GM'             logp=-0.7370 peak=0.94s expected=1.48s dtw=0.56s entropy=0.5569
+001 '-'              logp=-0.9938 peak=1.34s expected=1.44s dtw=1.20s entropy=0.4451
+002 'J'              logp=-0.6211 peak=1.34s expected=1.48s dtw=1.32s entropy=0.4481
+003 '23'             logp=-0.9385 peak=1.52s expected=1.66s dtw=1.52s entropy=0.4709
+004 'G'              logp=-0.4920 peak=1.96s expected=2.05s dtw=1.80s entropy=0.5064
+005 'rad'            logp=-1.5792 peak=2.00s expected=2.32s dtw=1.98s entropy=0.5444
+006 'ing'            logp=-0.3232 peak=2.24s expected=2.30s dtw=2.16s entropy=0.4857
+007 '的'              logp=-0.3435 peak=2.38s expected=2.54s dtw=2.36s entropy=0.4741
+008 'X'              logp=-0.3230 peak=2.56s expected=2.69s dtw=2.52s entropy=0.5141
+009 'PL'             logp=-0.1738 peak=2.78s expected=2.87s dtw=2.76s entropy=0.4407
+010 '48'             logp=-0.1226 peak=3.14s expected=3.11s dtw=3.08s entropy=0.5142
+011 'X'              logp=-0.1068 peak=3.42s expected=3.46s dtw=3.44s entropy=0.4848
+012 'X'              logp=-0.6956 peak=3.72s expected=3.73s dtw=3.68s entropy=0.4473
+013 'X'              logp=-2.0164 peak=3.72s expected=3.82s dtw=3.78s entropy=0.4969
+014 'X'              logp=-1.4838 peak=3.72s expected=3.88s dtw=3.88s entropy=0.5428
+015 'X'              logp=-0.8491 peak=3.72s expected=3.96s dtw=3.98s entropy=0.5811
+016 'X'              logp=-0.5037 peak=3.72s expected=4.04s dtw=4.00s entropy=0.6158
+017 'X'              logp=-0.3194 peak=3.72s expected=4.11s dtw=4.04s entropy=0.6426
+018 'X'              logp=-0.2106 peak=3.72s expected=4.17s dtw=4.06s entropy=0.6686
+019 'X'              logp=-0.1484 peak=3.72s expected=4.23s dtw=4.08s entropy=0.6877
+020 'X'              logp=-0.1130 peak=3.72s expected=4.28s dtw=4.10s entropy=0.7050
+021 'X'              logp=-0.0878 peak=3.72s expected=4.32s dtw=4.12s entropy=0.7193
+022 'X'              logp=-0.0733 peak=3.72s expected=4.35s dtw=4.14s entropy=0.7307
+023 'X'              logp=-0.0621 peak=3.72s expected=4.39s dtw=4.16s entropy=0.7402
+024 'X'              logp=-0.0533 peak=3.72s expected=4.42s dtw=4.18s entropy=0.7518
+025 'X'              logp=-0.0468 peak=3.72s expected=4.44s dtw=4.20s entropy=0.7584
+026 'X'              logp=-0.0402 peak=3.72s expected=4.46s dtw=4.22s entropy=0.7632
+027 'X'              logp=-0.0360 peak=3.72s expected=4.49s dtw=4.24s entropy=0.7714
+028 'X'              logp=-0.0326 peak=3.72s expected=4.49s dtw=4.26s entropy=0.7729
+029 'X'              logp=-0.0296 peak=3.72s expected=4.51s dtw=4.28s entropy=0.7798
+
+Last 30 content tokens:
+414 'X'              logp=-0.0015 peak=0.28s expected=5.31s dtw=13.62s entropy=0.9041
+415 'X'              logp=-0.0016 peak=0.28s expected=5.27s dtw=13.64s entropy=0.9031
+416 'X'              logp=-0.0015 peak=0.28s expected=5.28s dtw=13.66s entropy=0.9034
+417 'X'              logp=-0.0015 peak=0.28s expected=5.30s dtw=13.68s entropy=0.9028
+418 'X'              logp=-0.0016 peak=0.28s expected=5.28s dtw=13.70s entropy=0.9027
+419 'X'              logp=-0.0015 peak=0.28s expected=5.29s dtw=13.72s entropy=0.9029
+420 'X'              logp=-0.0016 peak=0.28s expected=5.25s dtw=13.74s entropy=0.9016
+421 'X'              logp=-0.0016 peak=0.28s expected=5.27s dtw=13.76s entropy=0.9019
+422 'X'              logp=-0.0016 peak=0.28s expected=5.23s dtw=13.78s entropy=0.9011
+423 'X'              logp=-0.0016 peak=0.28s expected=5.25s dtw=13.80s entropy=0.9013
+424 'X'              logp=-0.0016 peak=0.28s expected=5.23s dtw=13.82s entropy=0.9011
+425 'X'              logp=-0.0016 peak=0.28s expected=5.24s dtw=13.84s entropy=0.9007
+426 'X'              logp=-0.0016 peak=0.28s expected=5.23s dtw=13.86s entropy=0.9000
+427 'X'              logp=-0.0017 peak=0.28s expected=5.19s dtw=13.88s entropy=0.8993
+428 'X'              logp=-0.0016 peak=0.28s expected=5.23s dtw=13.90s entropy=0.9003
+429 'X'              logp=-0.0016 peak=0.28s expected=5.22s dtw=13.92s entropy=0.8996
+430 'X'              logp=-0.0016 peak=0.28s expected=5.16s dtw=13.94s entropy=0.8984
+431 'X'              logp=-0.0016 peak=0.28s expected=5.21s dtw=13.96s entropy=0.8995
+432 'X'              logp=-0.0016 peak=0.28s expected=5.17s dtw=13.98s entropy=0.8985
+433 'X'              logp=-0.0016 peak=0.28s expected=5.17s dtw=14.00s entropy=0.8985
+434 'X'              logp=-0.0016 peak=0.28s expected=5.16s dtw=14.02s entropy=0.8981
+435 'X'              logp=-0.0016 peak=0.28s expected=5.17s dtw=14.04s entropy=0.8981
+436 'X'              logp=-0.0016 peak=0.28s expected=5.17s dtw=14.06s entropy=0.8979
+437 'X'              logp=-0.0017 peak=0.28s expected=5.13s dtw=14.08s entropy=0.8968
+438 'X'              logp=-0.0016 peak=0.28s expected=5.16s dtw=14.16s entropy=0.8973
+439 'X'              logp=-0.0016 peak=0.28s expected=5.14s dtw=14.26s entropy=0.8962
+440 'X'              logp=-0.0016 peak=0.28s expected=5.15s dtw=14.28s entropy=0.8958
+441 'X'              logp=-0.0016 peak=0.28s expected=5.12s dtw=14.30s entropy=0.8953
+442 'X'              logp=-0.0016 peak=0.28s expected=5.11s dtw=14.32s entropy=0.8953
+443 'X'              logp=-0.0016 peak=0.28s expected=5.11s dtw=14.36s entropy=0.8947

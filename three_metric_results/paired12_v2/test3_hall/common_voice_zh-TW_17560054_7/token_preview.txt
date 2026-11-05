@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17560054_7
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17560054_7.wav
+Baseline exact match: True
+Audio duration: 15.511s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+MPSC 紫色機靠近 和 紫色機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠
+
+First 30 content tokens:
+000 'M'              logp=-0.6112 peak=0.42s expected=1.47s dtw=0.22s entropy=0.5715
+001 'PS'             logp=-1.3145 peak=0.56s expected=1.16s dtw=0.60s entropy=0.4668
+002 'C'              logp=-0.6616 peak=1.10s expected=1.42s dtw=0.96s entropy=0.4987
+003 ' '              logp=-1.6079 peak=1.36s expected=1.66s dtw=1.18s entropy=0.4736
+004 '�'              logp=-2.2649 peak=1.36s expected=1.68s dtw=1.30s entropy=0.4834
+005 '�'              logp=-0.4620 peak=1.36s expected=2.18s dtw=1.44s entropy=0.4612
+006 '色'              logp=-1.6830 peak=1.60s expected=2.91s dtw=1.52s entropy=0.6843
+007 '機'              logp=-2.5407 peak=1.46s expected=2.60s dtw=1.66s entropy=0.6438
+008 '�'              logp=-1.4345 peak=1.98s expected=2.58s dtw=2.00s entropy=0.5765
+009 '�'              logp=-0.5509 peak=2.00s expected=3.05s dtw=2.34s entropy=0.5708
+010 '近'              logp=-1.1888 peak=2.62s expected=2.89s dtw=2.60s entropy=0.4947
+011 ' '              logp=-2.8453 peak=2.86s expected=3.21s dtw=2.84s entropy=0.5950
+012 '和'              logp=-3.2810 peak=2.86s expected=3.40s dtw=2.92s entropy=0.6301
+013 ' '              logp=-2.8721 peak=3.16s expected=3.31s dtw=2.98s entropy=0.4727
+014 '�'              logp=-3.6688 peak=3.18s expected=3.45s dtw=3.12s entropy=0.5012
+015 '�'              logp=-0.0577 peak=3.18s expected=4.06s dtw=3.24s entropy=0.5650
+016 '色'              logp=-0.1045 peak=3.74s expected=4.29s dtw=3.28s entropy=0.6622
+017 '機'              logp=-0.0513 peak=3.46s expected=4.22s dtw=3.44s entropy=0.6754
+018 '�'              logp=-0.0409 peak=3.66s expected=4.24s dtw=3.68s entropy=0.5933
+019 '�'              logp=-0.2402 peak=3.66s expected=5.01s dtw=3.88s entropy=0.7139
+020 '近'              logp=-0.0134 peak=4.48s expected=4.98s dtw=4.38s entropy=0.7611
+021 ' '              logp=-1.9401 peak=3.76s expected=4.63s dtw=4.84s entropy=0.6826
+022 '並'              logp=-3.8717 peak=3.76s expected=4.68s dtw=5.04s entropy=0.6504
+023 '把'              logp=-1.1193 peak=5.36s expected=5.40s dtw=5.34s entropy=0.5894
+024 '開'              logp=-2.1932 peak=5.60s expected=5.78s dtw=5.56s entropy=0.4507
+025 '機'              logp=-0.3146 peak=5.86s expected=5.99s dtw=5.80s entropy=0.4218
+026 '�'              logp=-1.3349 peak=6.38s expected=6.33s dtw=5.96s entropy=0.5643
+027 '�'              logp=-0.0636 peak=6.16s expected=6.70s dtw=6.02s entropy=0.6137
+028 '近'              logp=-0.1944 peak=6.68s expected=6.77s dtw=6.04s entropy=0.6506
+029 ' '              logp=-1.5669 peak=9.36s expected=7.58s dtw=6.06s entropy=0.7221
+
+Last 30 content tokens:
+414 '並'              logp=-0.1543 peak=9.34s expected=8.41s dtw=14.92s entropy=0.8184
+415 '把'              logp=-0.5513 peak=9.60s expected=8.83s dtw=14.94s entropy=0.7523
+416 '開'              logp=-0.0156 peak=5.50s expected=6.98s dtw=14.96s entropy=0.6790
+417 '機'              logp=-0.0725 peak=5.76s expected=8.51s dtw=14.98s entropy=0.7860
+418 '�'              logp=-0.0015 peak=8.70s expected=7.59s dtw=15.00s entropy=0.8552
+419 '�'              logp=-0.0004 peak=8.70s expected=8.42s dtw=15.02s entropy=0.8308
+420 '近'              logp=-0.0295 peak=8.70s expected=8.64s dtw=15.04s entropy=0.8599
+421 ' '              logp=-0.0098 peak=9.80s expected=8.33s dtw=15.06s entropy=0.8157
+422 '並'              logp=-0.1407 peak=9.34s expected=8.39s dtw=15.08s entropy=0.8245
+423 '把'              logp=-0.5135 peak=9.60s expected=8.82s dtw=15.10s entropy=0.7555
+424 '開'              logp=-0.0215 peak=5.50s expected=6.97s dtw=15.12s entropy=0.6820
+425 '機'              logp=-0.0653 peak=5.76s expected=8.49s dtw=15.14s entropy=0.7837
+426 '�'              logp=-0.0021 peak=8.70s expected=7.47s dtw=15.16s entropy=0.8548
+427 '�'              logp=-0.0003 peak=8.70s expected=8.38s dtw=15.18s entropy=0.8281
+428 '近'              logp=-0.0281 peak=8.70s expected=8.63s dtw=15.20s entropy=0.8588
+429 ' '              logp=-0.0090 peak=9.80s expected=8.32s dtw=15.22s entropy=0.8133
+430 '並'              logp=-0.1318 peak=9.34s expected=8.30s dtw=15.24s entropy=0.8310
+431 '把'              logp=-0.4633 peak=9.60s expected=8.78s dtw=15.26s entropy=0.7592
+432 '開'              logp=-0.0288 peak=5.50s expected=6.98s dtw=15.28s entropy=0.6820
+433 '機'              logp=-0.0521 peak=5.76s expected=8.36s dtw=15.30s entropy=0.7912
+434 '�'              logp=-0.0024 peak=8.70s expected=7.52s dtw=15.32s entropy=0.8560
+435 '�'              logp=-0.0004 peak=8.70s expected=8.42s dtw=15.34s entropy=0.8264
+436 '近'              logp=-0.0288 peak=8.70s expected=8.56s dtw=15.36s entropy=0.8587
+437 ' '              logp=-0.0089 peak=9.80s expected=8.34s dtw=15.38s entropy=0.8088
+438 '並'              logp=-0.1270 peak=9.34s expected=8.28s dtw=15.40s entropy=0.8347
+439 '把'              logp=-0.4556 peak=9.60s expected=8.75s dtw=15.42s entropy=0.7593
+440 '開'              logp=-0.0410 peak=5.50s expected=6.99s dtw=15.44s entropy=0.6811
+441 '機'              logp=-0.0312 peak=5.76s expected=8.23s dtw=15.46s entropy=0.7838
+442 '�'              logp=-0.0024 peak=8.70s expected=7.41s dtw=15.48s entropy=0.8510
+443 '�'              logp=-0.0004 peak=8.70s expected=8.40s dtw=15.50s entropy=0.8233

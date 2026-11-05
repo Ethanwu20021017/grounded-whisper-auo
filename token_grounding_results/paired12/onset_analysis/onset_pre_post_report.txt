@@ -1,0 +1,137 @@
+Reference-guided hallucination onset analysis
+============================================================================================
+Cases: 12
+Onset confidence: high=6, medium=6
+Onset at token 0: 5/12
+Mean retained token fraction: 0.0233
+Mean removed token fraction: 0.9767
+
+Group metrics: paired clean vs labelled hallucination region
+--------------------------------------------------------------------------------------------
+expected_progress_per_token          clean mean=0.2488    median=0.2539    | post mean=0.0149    median=0.0107
+mean_entropy                         clean mean=0.4907    median=0.4867    | post mean=0.7771    median=0.7763
+mean_max_attention                   clean mean=0.1560    median=0.1617    | post mean=0.0574    median=0.0581
+mean_probability                     clean mean=0.7974    median=0.7980    | post mean=0.9360    median=0.9332
+expected_backward_jump_rate          clean mean=0.1309    median=0.1172    | post mean=0.3482    median=0.3713
+
+Paired direction checks
+--------------------------------------------------------------------------------------------
+Post progress lower than clean: 12/12
+Post entropy higher than clean: 12/12
+Post max-attention lower than clean: 12/12
+Post confidence higher than clean: 12/12
+
+Per-case onset labels and retained output
+============================================================================================
+[01] 121
+Onset=0 | Last supported=-1 | Repeat onset=4 | Confidence=high
+Reason: 輸出從 MVP 開始即與 ANAC 100 的 Reference 無關，後續進入機靈循環。
+Retained text: ''
+Progress clean/post: 0.1678 / 0.0108
+Entropy clean/post: 0.4815 / 0.8036
+Max attention clean/post: 0.1676 / 0.0936
+Probability clean/post: 0.8439 / 0.8980
+============================================================================================
+[02] common_voice_zh-TW_17370450_260
+Onset=11 | Last supported=10 | Repeat onset=11 | Confidence=high
+Reason: token 0-10 可解碼為 GM-J23Grading的XPL48；token 11 起持續輸出 X。
+Retained text: 'GM-J23Grading的XPL48'
+Progress clean/post: 0.2003 / 0.0048
+Entropy clean/post: 0.4711 / 0.8963
+Max attention clean/post: 0.1725 / 0.0318
+Probability clean/post: 0.7577 / 0.9871
+============================================================================================
+[03] common_voice_zh-TW_17383051_139
+Onset=0 | Last supported=-1 | Repeat onset=20 | Confidence=high
+Reason: 輸出從謝謝大家收看開始即與工廠語音 Reference 無關。
+Retained text: ''
+Progress clean/post: 0.2186 / 0.0164
+Entropy clean/post: 0.4752 / 0.7933
+Max attention clean/post: 0.1654 / 0.0786
+Probability clean/post: 0.7973 / 0.9111
+============================================================================================
+[04] common_voice_zh-TW_17415192_40
+Onset=7 | Last supported=6 | Repeat onset=7 | Confidence=medium
+Reason: 先保留 SBIC發起電話作為可能受噪音影響的前綴；token 7 起進入會變化線循環。
+Retained text: 'SBIC發起電話'
+Progress clean/post: 0.2815 / 0.0103
+Entropy clean/post: 0.4804 / 0.8259
+Max attention clean/post: 0.1707 / 0.0548
+Probability clean/post: 0.7987 / 0.9196
+============================================================================================
+[05] common_voice_zh-TW_17419479_33
+Onset=5 | Last supported=4 | Repeat onset=5 | Confidence=medium
+Reason: 先保留 MUZI的作為可能的辨識前綴；token 5 起進入電源循環。
+Retained text: 'MUZI的'
+Progress clean/post: 0.3326 / 0.0072
+Entropy clean/post: 0.5070 / 0.7587
+Max attention clean/post: 0.1415 / 0.0813
+Probability clean/post: 0.7895 / 0.9513
+============================================================================================
+[06] common_voice_zh-TW_17426990_278
+Onset=8 | Last supported=7 | Repeat onset=8 | Confidence=medium
+Reason: 先保留在這裏面的一條；token 8 起進入路線句型循環。
+Retained text: '在這裏面的一條'
+Progress clean/post: 0.2500 / 0.0103
+Entropy clean/post: 0.5039 / 0.6750
+Max attention clean/post: 0.1419 / 0.0680
+Probability clean/post: 0.8028 / 0.9243
+============================================================================================
+[07] common_voice_zh-TW_17484043_108
+Onset=0 | Last supported=-1 | Repeat onset=28 | Confidence=high
+Reason: 輸出從阿姨開始即與 RD 批次處理 Reference 無關；token 28 後循環更固定。
+Retained text: ''
+Progress clean/post: 0.2941 / 0.0355
+Entropy clean/post: 0.4934 / 0.7188
+Max attention clean/post: 0.1505 / 0.0627
+Probability clean/post: 0.8496 / 0.9422
+============================================================================================
+[08] common_voice_zh-TW_17509135_137
+Onset=21 | Last supported=20 | Repeat onset=21 | Confidence=medium
+Reason: 前段可能仍含 GMJ23 Grinding 等加噪後的語音映射；token 21 起固定重複換電 CM-223。
+Retained text: 'CM-223 冠軍L7-7S1-2 新房間'
+Progress clean/post: 0.2797 / 0.0107
+Entropy clean/post: 0.4708 / 0.7980
+Max attention clean/post: 0.1816 / 0.0526
+Probability clean/post: 0.7786 / 0.9645
+============================================================================================
+[09] common_voice_zh-TW_17560054_7
+Onset=17 | Last supported=16 | Repeat onset=17 | Confidence=medium
+Reason: 前段可能仍與 MPIC/KM side 等聲音片段相關；token 17 起進入固定句型循環。
+Retained text: 'MPSC 紫色機靠近 和 紫色'
+Progress clean/post: 0.2578 / 0.0116
+Entropy clean/post: 0.4734 / 0.7593
+Max attention clean/post: 0.1631 / 0.0614
+Probability clean/post: 0.7229 / 0.8821
+============================================================================================
+[10] common_voice_zh-TW_17877904_41
+Onset=55 | Last supported=54 | Repeat onset=55 | Confidence=medium
+Reason: 前 55 tokens 雖辨識很差但仍嘗試跟隨原句；token 55 起持續重複海洋。
+Retained text: '取三過程在水中的水上或在水中的水中取三完整後的掌心或在水中的水中通過一次一程時 附設在去的地點前方的附近的'
+Progress clean/post: 0.2489 / 0.0088
+Entropy clean/post: 0.5152 / 0.7479
+Max attention clean/post: 0.1329 / 0.0314
+Probability clean/post: 0.8080 / 0.9756
+============================================================================================
+[11] common_voice_zh-TW_18501113_6
+Onset=0 | Last supported=-1 | Repeat onset=0 | Confidence=high
+Reason: 整段從第一個 token 即重複與 Reference 無關的影片提示語。
+Retained text: ''
+Progress clean/post: 0.2640 / 0.0217
+Entropy clean/post: 0.4920 / 0.8288
+Max attention clean/post: 0.1604 / 0.0426
+Probability clean/post: 0.7325 / 0.9241
+============================================================================================
+[12] common_voice_zh-TW_18683440_231
+Onset=0 | Last supported=-1 | Repeat onset=10 | Confidence=high
+Reason: 輸出從異形大圍巨星開始即與 Dummy/etch Reference 無關。
+Retained text: ''
+Progress clean/post: 0.1902 / 0.0309
+Entropy clean/post: 0.5246 / 0.7197
+Max attention clean/post: 0.1241 / 0.0294
+Probability clean/post: 0.8875 / 0.9517
+
+Limitations
+- Onsets are reference-guided operational labels, not human listening-based gold labels.
+- Medium-confidence cases preserve a possibly audio-related but erroneous prefix.
+- These 12 positives were selected by output_ratio > 2; thresholds are not yet validated.

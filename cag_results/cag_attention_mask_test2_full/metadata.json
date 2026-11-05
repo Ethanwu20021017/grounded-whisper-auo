@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-09-08T14:48:19.340164+00:00",
+  "script": "run_cag_lite.py",
+  "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+  "platform": "Linux-5.15.0-102-generic-x86_64-with-glibc2.35",
+  "torch": "2.5.1",
+  "torchaudio": "2.5.1",
+  "transformers": "4.44.2",
+  "jiwer": "unknown",
+  "model": "openai/whisper-small",
+  "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+  "resolved_model_commit": "973afd24965f72e36ca33b3055d56a652f456b4d",
+  "dataset": "test2",
+  "seed": 20260824,
+  "sample_size": null,
+  "limit": null,
+  "offset": 0,
+  "perturbations": [
+    "silence",
+    "shift",
+    "noise"
+  ],
+  "shift_seconds": 1.0,
+  "noise_snr_db": 0.0,
+  "attention_mask_mode": "mask",
+  "num_shards": 1,
+  "shard_id": 0,
+  "forced_decoder_ids": [
+    [
+      1,
+      50260
+    ],
+    [
+      2,
+      50359
+    ]
+  ],
+  "num_beams": 1,
+  "do_sample": false,
+  "ratio_threshold": 2.0,
+  "gpu_name": "NVIDIA GeForce RTX 4090"
+}

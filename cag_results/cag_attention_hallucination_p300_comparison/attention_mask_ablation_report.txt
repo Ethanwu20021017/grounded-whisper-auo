@@ -1,0 +1,25 @@
+CAG-lite attention-mask paired ablation
+========================================================================
+Legacy usable rows      : 300
+Mask usable rows        : 300
+Paired rows             : 300
+Exact output-text match : 300/300 (100.0000%)
+Exact output-char match : 300/300 (100.0000%)
+
+Hallucination label transition
+  both true             : 300
+  both false            : 0
+  legacy true, mask false: 0
+  legacy false, mask true: 0
+
+Selected metric means (legacy -> mask)
+  cag_kl_mean                    0.15176165618996945 -> 0.15176165618996945 (relative 0.0%)
+  cag_js_mean                    0.022770891948555718 -> 0.022770891948555718 (relative 0.0%)
+  target_logprob_drop_mean       0.1851901996825439 -> 0.1851901996825439 (relative 0.0%)
+  top1_agreement_mean            0.9473713804684585 -> 0.9473713804684585 (relative 0.0%)
+  mer                            9.99429346128042 -> 9.99429346128042 (relative 0.0%)
+
+Interpretation guardrail
+- 這是 paired ablation：只用相同 sample_key 比較。
+- 是否穩定需同時看輸出一致率、CAG 特徵變化與 detector 指標。
+- 不要只因平均值相近就忽略少數變化很大的樣本。

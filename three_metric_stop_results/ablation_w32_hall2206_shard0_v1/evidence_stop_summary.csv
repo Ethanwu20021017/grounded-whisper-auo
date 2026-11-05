@@ -1,0 +1,3 @@
+variant,selected,changed_outputs,hallucinations_before,hallucinations_after,hallucination_reduction,mean_mer_before,mean_mer_after,mean_mer_change,relative_mer_reduction,substitution_rate_after,deletion_rate_after,insertion_rate_after,mean_output_ratio_before,mean_output_ratio_after,baseline_exact_matches,evidence_detected,loop_detected,combined_triggered,normal_selected,normal_changed_outputs,normal_change_rate,errors
+baseline,1103,0,1023,1023,0,0.0,0.0,0.0,,,,,8.163374294855736,8.163374294855736,0,962,960,929,80,0,0.0,0
+three_metric_stop,1103,929,1023,94,929,0.0,0.0,0.0,,,,,8.163374294855736,0.6959053733868127,0,962,960,929,80,0,0.0,0

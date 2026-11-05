@@ -1,0 +1,147 @@
+Test1 clean vs Test3 noise-induced hallucination
+Paired token-audio grounding summary
+========================================================================================
+Paired samples: 12
+Exact reproduction: 12/12 pairs
+Repeated block detected: clean=0/12, hall=12/12
+Repeat + local attention stall: clean=0/12, hall=1/12
+
+Group-level paired descriptive statistics
+----------------------------------------------------------------------------------------
+token_count                        clean mean=67.4167    median=61.0000    | hall mean=444.0000   median=444.0000
+longest_identical_run              clean mean=1.0833     median=1.0000     | hall mean=37.0000    median=1.0000
+maximum_expected_coverage          clean mean=0.9214     median=0.9165     | hall mean=0.5557     median=0.5337
+final_expected_coverage            clean mean=0.8796     median=0.8932     | hall mean=0.4372     median=0.4194
+expected_progress_per_token        clean mean=0.2488     median=0.2539     | hall mean=0.0188     median=0.0166
+tail_mean_entropy                  clean mean=0.4860     median=0.4819     | hall mean=0.7364     median=0.7458
+tail_mean_probability              clean mean=0.8387     median=0.8438     | hall mean=0.9202     median=0.9594
+tail_mean_max_attention            clean mean=0.1560     median=0.1570     | hall mean=0.0815     median=0.0810
+tail_peak_span_s                   clean mean=7.5767     median=6.9700     | hall mean=1.5700     median=0.0000
+tail_expected_span_s               clean mean=7.5631     median=8.0350     | hall mean=1.2330     median=0.9137
+
+Per-pair loop evidence
+========================================================================================
+[01] 121
+Token count: clean=77 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=44, start=0)
+Repeated block: onset=4, width=3, repeats=103, block_token_ids='17543 5363 230'
+Repeat-region attention: peak span=2.2600s, expected span=2.1492s, entropy=0.6821, stall=False
+Maximum expected coverage: clean=0.9096 | hall=0.4194
+Tail mean probability: clean=0.8981 | hall=0.8561
+Hallucination output prefix:
+MVP 機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈
+========================================================================================
+[02] common_voice_zh-TW_17370450_260
+Token count: clean=61 | hall=444
+Longest identical run: clean=2 | hall=433 (token_id=55, start=11)
+Repeated block: onset=11, width=1, repeats=433, block_token_ids='55'
+Repeat-region attention: peak span=0.3000s, expected span=0.8922s, entropy=0.6102, stall=True
+Maximum expected coverage: clean=0.9348 | hall=0.3857
+Tail mean probability: clean=0.8253 | hall=0.9984
+Hallucination output prefix:
+GM-J23Grading的XPL48XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+========================================================================================
+[03] common_voice_zh-TW_17383051_139
+Token count: clean=61 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=11003, start=0)
+Repeated block: onset=20, width=15, repeats=21, block_token_ids='11003 6868 34333 11 16302 11962 26677 16958 30215 14200 37569 11 2257 6784 112'
+Repeat-region attention: peak span=8.1000s, expected span=3.5248s, entropy=0.7926, stall=False
+Maximum expected coverage: clean=0.9002 | hall=0.6588
+Tail mean probability: clean=0.8633 | hall=0.8450
+Hallucination output prefix:
+謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家,再次謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收看,請不要忘記訂閱我的頻道,一致謝謝大家收
+========================================================================================
+[04] common_voice_zh-TW_17415192_40
+Token count: clean=43 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=50, start=0)
+Repeated block: onset=7, width=4, repeats=109, block_token_ids='6236 26327 23756 31699'
+Repeat-region attention: peak span=5.2600s, expected span=3.1327s, entropy=0.6339, stall=False
+Maximum expected coverage: clean=0.9187 | hall=0.5265
+Tail mean probability: clean=0.8524 | hall=0.8889
+Hallucination output prefix:
+SBIC發起電話會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線
+========================================================================================
+[05] common_voice_zh-TW_17419479_33
+Token count: clean=44 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=44, start=0)
+Repeated block: onset=5, width=2, repeats=219, block_token_ids='20545 47402'
+Repeat-region attention: peak span=6.8200s, expected span=2.2934s, entropy=0.8245, stall=False
+Maximum expected coverage: clean=0.9088 | hall=0.4630
+Tail mean probability: clean=0.8456 | hall=0.9558
+Hallucination output prefix:
+MUZI的電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電
+========================================================================================
+[06] common_voice_zh-TW_17426990_278
+Token count: clean=69 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=3581, start=0)
+Repeated block: onset=8, width=11, repeats=39, block_token_ids='24658 31699 11 5884 6723 18032 2257 31106 24658 31699 1546'
+Repeat-region attention: peak span=7.6400s, expected span=3.7874s, entropy=0.7045, stall=False
+Maximum expected coverage: clean=0.9125 | hall=0.4371
+Tail mean probability: clean=0.8421 | hall=0.9643
+Hallucination output prefix:
+在這裏面的一條路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們可以看到一條路線的路線,我們
+========================================================================================
+[07] common_voice_zh-TW_17484043_108
+Token count: clean=61 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=13594, start=0)
+Repeated block: onset=28, width=2, repeats=208, block_token_ids='5094 231'
+Repeat-region attention: peak span=11.8600s, expected span=3.1690s, entropy=0.8025, stall=False
+Maximum expected coverage: clean=0.9405 | hall=0.8621
+Tail mean probability: clean=0.9385 | hall=0.9949
+Hallucination output prefix:
+阿姨 徐晉晉的年齡 徐晉晉的年齡 徐晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉晉
+========================================================================================
+[08] common_voice_zh-TW_17509135_137
+Token count: clean=57 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=34, start=0)
+Repeated block: onset=21, width=8, repeats=52, block_token_ids='36338 20545 34 44 12 7490 18 220'
+Repeat-region attention: peak span=7.6400s, expected span=3.7577s, entropy=0.6841, stall=False
+Maximum expected coverage: clean=0.9287 | hall=0.5235
+Tail mean probability: clean=0.7592 | hall=0.9797
+Hallucination output prefix:
+CM-223 冠軍L7-7S1-2 新房間換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-2
+========================================================================================
+[09] common_voice_zh-TW_17560054_7
+Token count: clean=53 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=44, start=0)
+Repeated block: onset=17, width=8, repeats=53, block_token_ids='17543 5363 254 17463 220 35934 16075 8949'
+Repeat-region attention: peak span=6.1200s, expected span=4.0587s, entropy=0.6570, stall=False
+Maximum expected coverage: clean=0.9142 | hall=0.5894
+Tail mean probability: clean=0.7437 | hall=0.9159
+Hallucination output prefix:
+MPSC 紫色機靠近 和 紫色機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 並把開機靠近 
+========================================================================================
+[10] common_voice_zh-TW_17877904_41
+Token count: clean=96 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=29436, start=0)
+Repeated block: onset=55, width=3, repeats=129, block_token_ids='20078 12136 233'
+Repeat-region attention: peak span=1.3400s, expected span=1.2328s, entropy=0.6280, stall=False
+Maximum expected coverage: clean=0.9506 | hall=0.5409
+Tail mean probability: clean=0.7396 | hall=0.9944
+Hallucination output prefix:
+取三過程在水中的水上或在水中的水中取三完整後的掌心或在水中的水中通過一次一程時 附設在去的地點前方的附近的海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海
+========================================================================================
+[11] common_voice_zh-TW_18501113_6
+Token count: clean=65 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=16302, start=0)
+Repeated block: onset=0, width=11, repeats=32, block_token_ids='16302 8216 21625 13167 229 5661 6236 2412 12560 1546 25373'
+Repeat-region attention: peak span=14.9800s, expected span=9.6226s, entropy=0.7164, stall=False
+Maximum expected coverage: clean=0.9436 | hall=0.6456
+Tail mean probability: clean=0.8191 | hall=0.6858
+Hallucination output prefix:
+請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇後會有新的影片請點選擇
+========================================================================================
+[12] common_voice_zh-TW_18683440_231
+Token count: clean=122 | hall=444
+Longest identical run: clean=1 | hall=1 (token_id=6904, start=0)
+Repeated block: onset=10, width=10, repeats=43, block_token_ids='3582 2523 235 5238 101 20682 11 5238 101 20682'
+Repeat-region attention: peak span=25.4000s, expected span=9.1394s, entropy=0.6883, stall=False
+Maximum expected coverage: clean=0.8947 | hall=0.6160
+Tail mean probability: clean=0.9379 | hall=0.9629
+Hallucination output prefix:
+異形大圍巨星,大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,
+
+Interpretation guardrail
+- repeat_onset_token 是循環開始，不一定等於語意幻覺最早起點。
+- Global DTW 強制單調覆蓋音訊，停滯判定使用 raw peak 與 expected time。
+- 本報告是 12 組配對描述性分析，門檻尚未在獨立資料上驗證。

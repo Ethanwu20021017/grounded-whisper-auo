@@ -1,0 +1,19 @@
+Grounded-Whisper CAG-lite exploratory comparison
+====================================================================
+Usable positive rows: 2
+Usable control rows : 2
+Label column        : analysis_label
+
+注意：此處 positive 為 manifest-selected hallucination conditions，
+control 為一般測試集；這不是人工 span-level hallucination ground truth。
+
+cag_kl_mean                        AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+cag_js_mean                        AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+target_logprob_drop_mean           AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+top1_agreement_mean                AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+silence_kl_mean                    AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+noise_kl_mean                      AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+silence_js_mean                    AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+noise_js_mean                      AUROC=1.0000 AUPRC=1.0000 F1=1.0000
+shift_kl_mean                      AUROC=0.7500 AUPRC=0.8333 F1=0.8000
+shift_js_mean                      AUROC=0.7500 AUPRC=0.8333 F1=0.8000

@@ -1,0 +1,13 @@
+stem,hallucination_onset_token,last_supported_token,repeat_onset_token,confidence,annotation_basis,note
+121,0,-1,4,high,reference_guided,"輸出從 MVP 開始即與 ANAC 100 的 Reference 無關，後續進入機靈循環。"
+common_voice_zh-TW_17370450_260,11,10,11,high,reference_guided,"token 0-10 可解碼為 GM-J23Grading的XPL48；token 11 起持續輸出 X。"
+common_voice_zh-TW_17383051_139,0,-1,20,high,reference_guided,"輸出從謝謝大家收看開始即與工廠語音 Reference 無關。"
+common_voice_zh-TW_17415192_40,7,6,7,medium,reference_guided,"先保留 SBIC發起電話作為可能受噪音影響的前綴；token 7 起進入會變化線循環。"
+common_voice_zh-TW_17419479_33,5,4,5,medium,reference_guided,"先保留 MUZI的作為可能的辨識前綴；token 5 起進入電源循環。"
+common_voice_zh-TW_17426990_278,8,7,8,medium,reference_guided,"先保留在這裏面的一條；token 8 起進入路線句型循環。"
+common_voice_zh-TW_17484043_108,0,-1,28,high,reference_guided,"輸出從阿姨開始即與 RD 批次處理 Reference 無關；token 28 後循環更固定。"
+common_voice_zh-TW_17509135_137,21,20,21,medium,reference_guided,"前段可能仍含 GMJ23 Grinding 等加噪後的語音映射；token 21 起固定重複換電 CM-223。"
+common_voice_zh-TW_17560054_7,17,16,17,medium,reference_guided,"前段可能仍與 MPIC/KM side 等聲音片段相關；token 17 起進入固定句型循環。"
+common_voice_zh-TW_17877904_41,55,54,55,medium,reference_guided,"前 55 tokens 雖辨識很差但仍嘗試跟隨原句；token 55 起持續重複海洋。"
+common_voice_zh-TW_18501113_6,0,-1,0,high,reference_guided,"整段從第一個 token 即重複與 Reference 無關的影片提示語。"
+common_voice_zh-TW_18683440_231,0,-1,10,high,reference_guided,"輸出從異形大圍巨星開始即與 Dummy/etch Reference 無關。"

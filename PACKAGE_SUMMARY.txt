@@ -1,0 +1,9 @@
+audio_package summary
+hallucination_testset total: 2206
+  v2_n300_overlay_reverb: 1749
+  new_noise_musan_urbansound8k: 457
+general testsets: {'test1': 252, 'test2': 252, 'test3': 252, 'test4': 252, 'q1_1hour': 419}
+clean speech 300: 300/300
+missing hallucination files: 0
+filename policy: original wav filenames preserved; dataset meaning is in folder names and package-relative manifests
+path policy: no original absolute source paths are required in this package

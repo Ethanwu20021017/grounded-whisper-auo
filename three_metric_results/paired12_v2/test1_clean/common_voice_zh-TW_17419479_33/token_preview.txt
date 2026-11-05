@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17419479_33
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test1/common_voice_zh-TW_17419479_33.wav
+Baseline exact match: True
+Audio duration: 17.775s
+Content tokens: 44
+Cross-attention shape: [1, 12, 47, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+Marker基台進行W085M03 Protocol建立確認並微調把持點位手動設打3DMCID位置確認全數打到後Dispatch
+
+First 30 content tokens:
+000 'Mark'           logp=-1.2586 peak=1.06s expected=2.09s dtw=0.60s entropy=0.6132
+001 'er'             logp=-0.8023 peak=1.58s expected=1.85s dtw=1.30s entropy=0.5153
+002 '基'              logp=-0.4818 peak=1.58s expected=1.97s dtw=1.50s entropy=0.4613
+003 '台'              logp=-0.2567 peak=1.76s expected=2.38s dtw=1.76s entropy=0.5080
+004 '進'              logp=-0.6226 peak=2.16s expected=2.40s dtw=2.08s entropy=0.5120
+005 '行'              logp=-0.0004 peak=2.40s expected=2.78s dtw=2.40s entropy=0.5482
+006 'W'              logp=-0.1993 peak=3.00s expected=3.15s dtw=2.80s entropy=0.5128
+007 '08'             logp=-0.1775 peak=3.36s expected=3.65s dtw=3.30s entropy=0.5036
+008 '5'              logp=-0.2054 peak=3.88s expected=4.01s dtw=3.76s entropy=0.4224
+009 'M'              logp=-1.0531 peak=4.08s expected=4.24s dtw=4.04s entropy=0.4238
+010 '03'             logp=-0.5371 peak=4.10s expected=4.43s dtw=4.34s entropy=0.5144
+011 ' Protocol'      logp=-0.9351 peak=5.14s expected=5.21s dtw=4.92s entropy=0.5656
+012 '建'              logp=-0.0849 peak=5.64s expected=5.71s dtw=5.48s entropy=0.4802
+013 '立'              logp=-0.0050 peak=5.90s expected=6.00s dtw=5.88s entropy=0.5182
+014 '確'              logp=-0.3335 peak=7.64s expected=7.23s dtw=6.88s entropy=0.5843
+015 '認'              logp=-0.0050 peak=7.90s expected=8.27s dtw=7.84s entropy=0.5273
+016 '並'              logp=-0.0150 peak=8.26s expected=8.22s dtw=8.18s entropy=0.4748
+017 '微'              logp=-0.3527 peak=8.68s expected=8.53s dtw=8.56s entropy=0.5213
+018 '調'              logp=-0.0235 peak=8.96s expected=8.69s dtw=8.88s entropy=0.4982
+019 '把'              logp=-0.0646 peak=9.26s expected=9.04s dtw=9.16s entropy=0.5163
+020 '持'              logp=-0.2415 peak=9.54s expected=9.29s dtw=9.48s entropy=0.5229
+021 '點'              logp=-0.0664 peak=9.84s expected=9.61s dtw=9.80s entropy=0.4695
+022 '位'              logp=-0.0025 peak=10.12s expected=9.86s dtw=10.06s entropy=0.4864
+023 '手'              logp=-0.0605 peak=11.38s expected=10.97s dtw=10.88s entropy=0.5711
+024 '動'              logp=-0.0023 peak=11.66s expected=11.15s dtw=11.64s entropy=0.4718
+025 '設'              logp=-0.1202 peak=11.94s expected=11.54s dtw=11.88s entropy=0.4503
+026 '打'              logp=-0.1716 peak=12.14s expected=11.71s dtw=12.12s entropy=0.5368
+027 '3'              logp=-0.0700 peak=12.40s expected=12.12s dtw=12.36s entropy=0.5022
+028 'D'              logp=-0.0384 peak=12.68s expected=12.24s dtw=12.64s entropy=0.4689
+029 'M'              logp=-1.2705 peak=13.08s expected=12.39s dtw=12.86s entropy=0.5236
+
+Last 30 content tokens:
+014 '確'              logp=-0.3335 peak=7.64s expected=7.23s dtw=6.88s entropy=0.5843
+015 '認'              logp=-0.0050 peak=7.90s expected=8.27s dtw=7.84s entropy=0.5273
+016 '並'              logp=-0.0150 peak=8.26s expected=8.22s dtw=8.18s entropy=0.4748
+017 '微'              logp=-0.3527 peak=8.68s expected=8.53s dtw=8.56s entropy=0.5213
+018 '調'              logp=-0.0235 peak=8.96s expected=8.69s dtw=8.88s entropy=0.4982
+019 '把'              logp=-0.0646 peak=9.26s expected=9.04s dtw=9.16s entropy=0.5163
+020 '持'              logp=-0.2415 peak=9.54s expected=9.29s dtw=9.48s entropy=0.5229
+021 '點'              logp=-0.0664 peak=9.84s expected=9.61s dtw=9.80s entropy=0.4695
+022 '位'              logp=-0.0025 peak=10.12s expected=9.86s dtw=10.06s entropy=0.4864
+023 '手'              logp=-0.0605 peak=11.38s expected=10.97s dtw=10.88s entropy=0.5711
+024 '動'              logp=-0.0023 peak=11.66s expected=11.15s dtw=11.64s entropy=0.4718
+025 '設'              logp=-0.1202 peak=11.94s expected=11.54s dtw=11.88s entropy=0.4503
+026 '打'              logp=-0.1716 peak=12.14s expected=11.71s dtw=12.12s entropy=0.5368
+027 '3'              logp=-0.0700 peak=12.40s expected=12.12s dtw=12.36s entropy=0.5022
+028 'D'              logp=-0.0384 peak=12.68s expected=12.24s dtw=12.64s entropy=0.4689
+029 'M'              logp=-1.2705 peak=13.08s expected=12.39s dtw=12.86s entropy=0.5236
+030 'C'              logp=-2.1304 peak=13.08s expected=12.71s dtw=13.24s entropy=0.5790
+031 'ID'             logp=-0.3614 peak=13.60s expected=13.48s dtw=13.70s entropy=0.5082
+032 '位'              logp=-0.0325 peak=14.26s expected=13.87s dtw=14.12s entropy=0.5136
+033 '置'              logp=-0.2287 peak=14.58s expected=13.77s dtw=14.50s entropy=0.5563
+034 '確'              logp=-0.1543 peak=14.96s expected=14.42s dtw=14.84s entropy=0.5650
+035 '認'              logp=-0.0027 peak=15.22s expected=14.34s dtw=15.18s entropy=0.5288
+036 '全'              logp=-0.0905 peak=15.52s expected=14.83s dtw=15.46s entropy=0.4808
+037 '數'              logp=-0.1219 peak=15.80s expected=15.07s dtw=15.76s entropy=0.4854
+038 '打'              logp=-0.0041 peak=16.08s expected=15.53s dtw=16.08s entropy=0.4845
+039 '到'              logp=-0.0395 peak=16.34s expected=15.85s dtw=16.32s entropy=0.4354
+040 '後'              logp=-0.0089 peak=16.62s expected=16.10s dtw=16.54s entropy=0.4945
+041 'D'              logp=-0.7542 peak=16.94s expected=16.15s dtw=16.80s entropy=0.5221
+042 'isp'            logp=-0.1735 peak=16.94s expected=15.83s dtw=17.02s entropy=0.4706
+043 'atch'           logp=-0.0007 peak=17.14s expected=15.59s dtw=17.44s entropy=0.4587

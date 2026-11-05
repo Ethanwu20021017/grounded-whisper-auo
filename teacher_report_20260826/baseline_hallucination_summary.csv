@@ -1,0 +1,4 @@
+model_tag,dataset_source,hallucination_count,total,hallucination_rate,MER_all,mer_words,mer_errors
+baseline_repro_full_20260824,all,2061,2206,93.43,8.4226,81501,686450
+baseline_repro_full_20260824,new_noise_musan_urbansound8k,433,457,94.75,7.7893,17222,134147
+baseline_repro_full_20260824,v2_n300_overlay_reverb,1628,1749,93.08,8.5923,64279,552303

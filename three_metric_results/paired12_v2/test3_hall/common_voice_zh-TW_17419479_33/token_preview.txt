@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17419479_33
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17419479_33.wav
+Baseline exact match: True
+Audio duration: 17.775s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+MUZI的電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電源電
+
+First 30 content tokens:
+000 'M'              logp=-2.0606 peak=0.00s expected=3.05s dtw=0.54s entropy=0.6776
+001 'U'              logp=-1.7167 peak=1.16s expected=1.93s dtw=1.22s entropy=0.4715
+002 'Z'              logp=-2.1782 peak=1.18s expected=3.15s dtw=1.36s entropy=0.6825
+003 'I'              logp=-2.1830 peak=0.00s expected=4.25s dtw=1.38s entropy=0.7253
+004 '的'              logp=-3.3575 peak=0.00s expected=5.98s dtw=1.40s entropy=0.7749
+005 '電'              logp=-3.0804 peak=0.00s expected=5.06s dtw=1.82s entropy=0.7929
+006 '源'              logp=-1.7434 peak=6.82s expected=6.13s dtw=2.92s entropy=0.8026
+007 '電'              logp=-2.5177 peak=0.00s expected=5.33s dtw=3.62s entropy=0.7600
+008 '源'              logp=-0.4864 peak=6.82s expected=6.24s dtw=3.98s entropy=0.8157
+009 '電'              logp=-1.5164 peak=0.00s expected=5.93s dtw=4.54s entropy=0.8137
+010 '源'              logp=-0.2137 peak=6.82s expected=6.09s dtw=4.84s entropy=0.8189
+011 '電'              logp=-1.0815 peak=6.82s expected=6.54s dtw=5.06s entropy=0.8446
+012 '源'              logp=-0.0755 peak=6.82s expected=6.12s dtw=5.26s entropy=0.8263
+013 '電'              logp=-0.8618 peak=6.82s expected=7.31s dtw=5.52s entropy=0.8674
+014 '源'              logp=-0.0760 peak=6.82s expected=6.31s dtw=5.80s entropy=0.8371
+015 '電'              logp=-0.5567 peak=6.82s expected=7.35s dtw=6.04s entropy=0.8715
+016 '源'              logp=-0.0749 peak=6.82s expected=6.41s dtw=6.12s entropy=0.8433
+017 '電'              logp=-0.3911 peak=6.82s expected=7.26s dtw=6.14s entropy=0.8714
+018 '源'              logp=-0.0571 peak=6.82s expected=6.42s dtw=6.16s entropy=0.8439
+019 '電'              logp=-0.3051 peak=6.82s expected=7.25s dtw=6.18s entropy=0.8712
+020 '源'              logp=-0.0452 peak=6.82s expected=6.46s dtw=6.20s entropy=0.8428
+021 '電'              logp=-0.2401 peak=6.82s expected=7.23s dtw=6.22s entropy=0.8705
+022 '源'              logp=-0.0354 peak=6.82s expected=6.51s dtw=6.24s entropy=0.8405
+023 '電'              logp=-0.1925 peak=6.82s expected=7.20s dtw=6.26s entropy=0.8693
+024 '源'              logp=-0.0306 peak=6.82s expected=6.55s dtw=6.32s entropy=0.8387
+025 '電'              logp=-0.1930 peak=6.82s expected=7.37s dtw=6.36s entropy=0.8718
+026 '源'              logp=-0.0341 peak=6.82s expected=6.70s dtw=6.56s entropy=0.8393
+027 '電'              logp=-0.1597 peak=6.82s expected=7.39s dtw=6.74s entropy=0.8702
+028 '源'              logp=-0.0318 peak=6.82s expected=6.76s dtw=6.76s entropy=0.8366
+029 '電'              logp=-0.1546 peak=6.82s expected=7.53s dtw=6.80s entropy=0.8708
+
+Last 30 content tokens:
+414 '源'              logp=-0.0302 peak=6.82s expected=6.84s dtw=17.18s entropy=0.6880
+415 '電'              logp=-0.0476 peak=6.82s expected=7.26s dtw=17.20s entropy=0.7264
+416 '源'              logp=-0.0298 peak=6.82s expected=6.83s dtw=17.22s entropy=0.6883
+417 '電'              logp=-0.0473 peak=6.82s expected=7.31s dtw=17.24s entropy=0.7239
+418 '源'              logp=-0.0298 peak=6.82s expected=6.83s dtw=17.26s entropy=0.6874
+419 '電'              logp=-0.0525 peak=6.82s expected=7.28s dtw=17.28s entropy=0.7234
+420 '源'              logp=-0.0294 peak=6.82s expected=6.84s dtw=17.30s entropy=0.6871
+421 '電'              logp=-0.0496 peak=6.82s expected=7.32s dtw=17.32s entropy=0.7247
+422 '源'              logp=-0.0300 peak=6.82s expected=6.84s dtw=17.34s entropy=0.6869
+423 '電'              logp=-0.0532 peak=6.82s expected=7.34s dtw=17.36s entropy=0.7234
+424 '源'              logp=-0.0309 peak=6.82s expected=6.85s dtw=17.38s entropy=0.6865
+425 '電'              logp=-0.0508 peak=6.82s expected=7.34s dtw=17.40s entropy=0.7233
+426 '源'              logp=-0.0351 peak=6.82s expected=6.86s dtw=17.42s entropy=0.6851
+427 '電'              logp=-0.0554 peak=6.82s expected=7.33s dtw=17.44s entropy=0.7218
+428 '源'              logp=-0.0335 peak=6.82s expected=6.87s dtw=17.46s entropy=0.6857
+429 '電'              logp=-0.0570 peak=6.82s expected=7.39s dtw=17.48s entropy=0.7208
+430 '源'              logp=-0.0346 peak=6.82s expected=6.84s dtw=17.50s entropy=0.6838
+431 '電'              logp=-0.0600 peak=6.82s expected=7.38s dtw=17.52s entropy=0.7208
+432 '源'              logp=-0.0354 peak=6.82s expected=6.87s dtw=17.54s entropy=0.6838
+433 '電'              logp=-0.0579 peak=6.82s expected=7.42s dtw=17.56s entropy=0.7198
+434 '源'              logp=-0.0350 peak=6.82s expected=6.85s dtw=17.58s entropy=0.6841
+435 '電'              logp=-0.0608 peak=6.82s expected=7.43s dtw=17.60s entropy=0.7193
+436 '源'              logp=-0.0349 peak=6.82s expected=6.90s dtw=17.62s entropy=0.6840
+437 '電'              logp=-0.0636 peak=6.82s expected=7.42s dtw=17.64s entropy=0.7188
+438 '源'              logp=-0.0360 peak=6.82s expected=6.89s dtw=17.66s entropy=0.6847
+439 '電'              logp=-0.0663 peak=6.82s expected=7.46s dtw=17.68s entropy=0.7191
+440 '源'              logp=-0.0374 peak=6.82s expected=6.91s dtw=17.70s entropy=0.6845
+441 '電'              logp=-0.0678 peak=6.82s expected=7.43s dtw=17.72s entropy=0.7152
+442 '源'              logp=-0.0355 peak=6.82s expected=6.90s dtw=17.74s entropy=0.6830
+443 '電'              logp=-0.0700 peak=6.82s expected=7.48s dtw=17.76s entropy=0.7151

@@ -1,0 +1,4 @@
+model_tag,dataset_source,hallucination_count,total,hallucination_rate,ratio_threshold,note
+baseline_manifest_reference,all,2206,2206,100.00,2.0,computed from manifest baseline_ratio; no new inference
+baseline_manifest_reference,new_noise_musan_urbansound8k,457,457,100.00,2.0,computed from manifest baseline_ratio; no new inference
+baseline_manifest_reference,v2_n300_overlay_reverb,1749,1749,100.00,2.0,computed from manifest baseline_ratio; no new inference

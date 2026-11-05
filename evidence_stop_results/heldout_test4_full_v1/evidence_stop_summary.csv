@@ -1,0 +1,3 @@
+variant,selected,changed_outputs,hallucinations_before,hallucinations_after,hallucination_reduction,mean_mer_before,mean_mer_after,mean_mer_change,substitution_rate_after,deletion_rate_after,insertion_rate_after,mean_output_ratio_before,mean_output_ratio_after,baseline_exact_matches,evidence_detected,loop_detected,combined_triggered,errors
+baseline,252,0,0,0,0,0.40947741562523593,0.40947741562523593,0.0,0.289492207139266,0.10346907993966817,0.03599798893916541,0.9523377326641009,0.9523377326641009,252,43,11,3,0
+evidence_truncation,252,3,0,0,0,0.40947741562523593,0.411915707575723,0.0024382919504870593,0.2874811463046757,0.10879839115133233,0.03559577677224736,0.9523377326641009,0.9476629263874361,252,43,11,3,0

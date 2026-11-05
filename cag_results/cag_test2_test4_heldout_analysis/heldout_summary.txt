@@ -1,0 +1,25 @@
+Test2 clean -> Test4 noisy held-out analysis
+========================================================================
+Test2 usable rows             : 252
+Test4 usable rows             : 252
+Paired stems                  : 252
+stable_normal                 : 251
+noise_induced_hallucination   : 0
+persistent_hallucination      : 0
+recovered_hallucination       : 1
+
+Frozen rules
+test2_all                 top1_only                TP=  1 FN=  0 FP=  4 TN=247 Recall=1.0000 FPR=0.0159 F1=0.3333
+test2_all                 noise_js_only            TP=  1 FN=  0 FP= 10 TN=241 Recall=1.0000 FPR=0.0398 F1=0.1667
+test2_all                 top1_AND_noise_js        TP=  1 FN=  0 FP=  2 TN=249 Recall=1.0000 FPR=0.0080 F1=0.5000
+test4_all                 top1_only                TP=  0 FN=  0 FP=  2 TN=250 Recall=NA FPR=0.0079 F1=NA
+test4_all                 noise_js_only            TP=  0 FN=  0 FP=  3 TN=249 Recall=NA FPR=0.0119 F1=NA
+test4_all                 top1_AND_noise_js        TP=  0 FN=  0 FP=  2 TN=250 Recall=NA FPR=0.0079 F1=NA
+test2_normal_to_test4     top1_only                TP=  0 FN=  0 FP=  2 TN=249 Recall=NA FPR=0.0080 F1=NA
+test2_normal_to_test4     noise_js_only            TP=  0 FN=  0 FP=  3 TN=248 Recall=NA FPR=0.0120 F1=NA
+test2_normal_to_test4     top1_AND_noise_js        TP=  0 FN=  0 FP=  2 TN=249 Recall=NA FPR=0.0080 F1=NA
+
+Interpretation guardrail
+- If test4 has no hallucination positives, Recall and F1 are not estimable.
+- In that case, this experiment validates false-positive behavior only.
+- No threshold or composite rule was retuned on test2/test4.

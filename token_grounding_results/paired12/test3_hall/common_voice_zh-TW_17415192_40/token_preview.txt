@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17415192_40
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17415192_40.wav
+Baseline exact match: True
+Audio duration: 14.814s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+SBIC發起電話會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會變化線會
+
+First 30 content tokens:
+000 'S'              logp=-1.9585 peak=0.00s expected=2.53s dtw=0.60s entropy=0.6843
+001 'B'              logp=-1.3349 peak=1.44s expected=1.73s dtw=1.36s entropy=0.4404
+002 'IC'             logp=-0.0619 peak=1.62s expected=2.12s dtw=1.64s entropy=0.4918
+003 '發'              logp=-1.6202 peak=2.08s expected=2.33s dtw=2.00s entropy=0.4786
+004 '起'              logp=-1.2906 peak=2.30s expected=2.67s dtw=2.30s entropy=0.4960
+005 '電'              logp=-0.8071 peak=2.54s expected=2.73s dtw=2.52s entropy=0.4917
+006 '話'              logp=-2.1363 peak=2.80s expected=3.21s dtw=2.80s entropy=0.5750
+007 '會'              logp=-1.6310 peak=3.22s expected=3.29s dtw=3.14s entropy=0.5298
+008 '變'              logp=-0.4169 peak=3.44s expected=3.77s dtw=3.44s entropy=0.5480
+009 '化'              logp=-2.5191 peak=4.26s expected=4.06s dtw=3.96s entropy=0.6065
+010 '線'              logp=-1.4621 peak=4.50s expected=4.53s dtw=4.46s entropy=0.5245
+011 '會'              logp=-1.9504 peak=4.76s expected=4.81s dtw=4.72s entropy=0.4283
+012 '變'              logp=-1.7995 peak=4.98s expected=5.26s dtw=5.00s entropy=0.6187
+013 '化'              logp=-0.8860 peak=5.68s expected=5.67s dtw=5.40s entropy=0.6443
+014 '線'              logp=-1.3277 peak=5.90s expected=5.85s dtw=5.86s entropy=0.6582
+015 '會'              logp=-0.6391 peak=6.12s expected=6.32s dtw=6.16s entropy=0.7465
+016 '變'              logp=-0.2219 peak=4.80s expected=6.23s dtw=6.26s entropy=0.7689
+017 '化'              logp=-0.0354 peak=5.68s expected=6.29s dtw=6.28s entropy=0.7680
+018 '線'              logp=-0.3616 peak=8.48s expected=6.43s dtw=6.30s entropy=0.7655
+019 '會'              logp=-0.2669 peak=8.48s expected=6.78s dtw=6.32s entropy=0.7864
+020 '變'              logp=-0.1904 peak=4.80s expected=6.52s dtw=6.34s entropy=0.8082
+021 '化'              logp=-0.0115 peak=5.26s expected=6.36s dtw=6.36s entropy=0.7805
+022 '線'              logp=-0.4494 peak=8.48s expected=6.67s dtw=6.38s entropy=0.7634
+023 '會'              logp=-0.2011 peak=8.48s expected=6.90s dtw=6.40s entropy=0.7876
+024 '變'              logp=-0.1030 peak=8.48s expected=6.62s dtw=6.42s entropy=0.8260
+025 '化'              logp=-0.0076 peak=5.26s expected=6.38s dtw=6.44s entropy=0.7908
+026 '線'              logp=-0.5021 peak=8.48s expected=6.74s dtw=6.46s entropy=0.7643
+027 '會'              logp=-0.1728 peak=8.48s expected=6.96s dtw=6.48s entropy=0.7849
+028 '變'              logp=-0.0809 peak=8.48s expected=6.72s dtw=6.50s entropy=0.8329
+029 '化'              logp=-0.0077 peak=5.26s expected=6.40s dtw=6.52s entropy=0.8055
+
+Last 30 content tokens:
+414 '線'              logp=-0.3913 peak=0.60s expected=6.07s dtw=14.24s entropy=0.8002
+415 '會'              logp=-0.0440 peak=0.60s expected=6.24s dtw=14.26s entropy=0.7564
+416 '變'              logp=-0.0068 peak=0.60s expected=6.40s dtw=14.28s entropy=0.7876
+417 '化'              logp=-0.0291 peak=0.60s expected=6.28s dtw=14.30s entropy=0.7913
+418 '線'              logp=-0.4150 peak=0.60s expected=6.05s dtw=14.32s entropy=0.7998
+419 '會'              logp=-0.0428 peak=0.60s expected=6.26s dtw=14.34s entropy=0.7569
+420 '變'              logp=-0.0070 peak=0.60s expected=6.38s dtw=14.36s entropy=0.7834
+421 '化'              logp=-0.0311 peak=0.60s expected=6.25s dtw=14.38s entropy=0.7898
+422 '線'              logp=-0.3604 peak=0.60s expected=6.00s dtw=14.40s entropy=0.7956
+423 '會'              logp=-0.0463 peak=0.60s expected=6.21s dtw=14.42s entropy=0.7513
+424 '變'              logp=-0.0071 peak=0.60s expected=6.36s dtw=14.44s entropy=0.7810
+425 '化'              logp=-0.0319 peak=0.60s expected=6.23s dtw=14.46s entropy=0.7872
+426 '線'              logp=-0.3924 peak=0.60s expected=6.01s dtw=14.48s entropy=0.7918
+427 '會'              logp=-0.0564 peak=0.60s expected=6.16s dtw=14.50s entropy=0.7466
+428 '變'              logp=-0.0077 peak=0.60s expected=6.34s dtw=14.52s entropy=0.7775
+429 '化'              logp=-0.0353 peak=0.60s expected=6.21s dtw=14.54s entropy=0.7839
+430 '線'              logp=-0.4209 peak=0.60s expected=5.94s dtw=14.56s entropy=0.7873
+431 '會'              logp=-0.0593 peak=0.60s expected=6.16s dtw=14.58s entropy=0.7461
+432 '變'              logp=-0.0080 peak=0.60s expected=6.31s dtw=14.60s entropy=0.7744
+433 '化'              logp=-0.0392 peak=0.60s expected=6.16s dtw=14.62s entropy=0.7772
+434 '線'              logp=-0.4253 peak=0.60s expected=5.92s dtw=14.64s entropy=0.7819
+435 '會'              logp=-0.0647 peak=0.60s expected=6.13s dtw=14.66s entropy=0.7413
+436 '變'              logp=-0.0080 peak=0.60s expected=6.28s dtw=14.68s entropy=0.7716
+437 '化'              logp=-0.0375 peak=0.60s expected=6.15s dtw=14.70s entropy=0.7775
+438 '線'              logp=-0.3674 peak=0.60s expected=5.93s dtw=14.72s entropy=0.7784
+439 '會'              logp=-0.0684 peak=0.60s expected=6.08s dtw=14.74s entropy=0.7349
+440 '變'              logp=-0.0083 peak=0.60s expected=6.25s dtw=14.76s entropy=0.7656
+441 '化'              logp=-0.0426 peak=0.60s expected=6.13s dtw=14.78s entropy=0.7731
+442 '線'              logp=-0.3664 peak=0.60s expected=5.88s dtw=14.80s entropy=0.7746
+443 '會'              logp=-0.0760 peak=0.60s expected=6.06s dtw=14.80s entropy=0.7320

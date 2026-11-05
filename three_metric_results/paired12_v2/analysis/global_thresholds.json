@@ -1,0 +1,13 @@
+{
+  "method": "Test1 clean windows only",
+  "window_size": 8,
+  "percentiles": {
+    "low_duration": 5,
+    "high_token_confidence": 95,
+    "low_alignment_confidence": 5
+  },
+  "low_duration_threshold": 1.2086581212526917,
+  "high_token_confidence_threshold": 0.9826953172683716,
+  "low_alignment_confidence_threshold": 0.34903926253318784,
+  "calibration_windows": 725
+}

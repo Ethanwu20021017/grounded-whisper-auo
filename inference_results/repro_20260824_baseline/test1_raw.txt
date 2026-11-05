@@ -1,0 +1,252 @@
+101.wav STO400 Force RAN設定為80-50而STO600設定為40-30以修正STO600參數為80-50與STO400一致請日版人員監控濃度變化
+104.wav P&期間,DIW RINZ Chamber之Roller未旋轉,檢查發現皮帶齒輪固定螺絲脫落,導致Roller無法運轉,已將螺絲鎖緊後恢復正常,請夜班人員留意監控。
+105.wav 今日PMSTO600及MFG PEP4生產作業調整STO400 FullStrain參數由80到50變更為40到30依需連續處理PEP4 PEP4生產完成後以將FullStrain參數恢復至80到50
+11.wav DB的溫控設備 景惡和景三檢測確認狀態良好
+113.wav 檢測WTO100 KVC設備Etec Earth Spread Flow 偏低以更換過濾器質Tank A並充洗流量恢復正常
+115.wav STO200周邊正常,原因WTO200 particle測試通過,已完成PND決策,Dry Air清洗槽。
+117.wav 運行測試P次正常,已釋出生產物料TF-Limorg-P4004因無報廢記錄,請DNS確認SHOT,開關錯誤代碼未顯示原因。警報僅顯示SBSTR.WTG,而無SHOT,警報信息。
+121.wav IN-AC1000今日無法執行控酸測試,原因為消酸緩衝槽Burfer Tank上端密封不良導致消酸混氣,以通知廠商重新密封緩存槽後再進行控酸操作。
+122.wav 運行當名程序時發生H2傳輸錯誤Transfer Aero檢查顯示基板在H2階段應傳送至H3但基板呈現旋轉狀態此異常導致前端撰擊到H3造成破片進一步檢查發現H2導引輪該弱了螺絲鬆脫引起導引輪位移致使基板旋轉
+130.wav ANAC100 控酸結果 善未達標將於明日繼續控酸監測
+132.wav WMA300 tank 2B,零酸濃度持續下降12月1日,40次測量濃度僅剩69.60%以排空更換新酸並處理13500片產品ANAC分析濃度記錄,Tank EB 1.80%,8.90%,70.60%,Tank 2B 1.89%,9.17%,69.60%
+134.wav SKAP Ionizer Burr 30LOT 請設備工程師處理 Ionizer Burr 恢復視儀。CDA法門調整後將通知值班工程師請特別注意。
+135.wav 今日執行食品級淋酸測試共6批次所有批次已完成運行首3批次已復機檢查請小夜班確認
+141.wav 以開立ECS單要求製造部門每日提供兩批PEP2產品至MOR200進行監控使用RESIP17M19104P2I-Dirty請值班人員關注此事項今日已掃秒一批請發現掃量疑似Particle, Robot未檢測到Dirty請明日值班人員持續追蹤
+144.wav 請技術人員前進更換pump,待維修設備目前放置於S70後方,請確認出廠維修日期,即是否需轉移至sub-fab區域。設備尋檢時,請特別注意pump馬達中間成都是否有一起洩漏情況。
+17.wav RG的空調機僅2人的僅5 循璀確認無漏水
+2.wav ERUBS的NorwenView更換確認真空無異常
+20.wav KP的空調機警二漢警罢訊件確認無漏水
+21.wav GIS的空調器僅5A的僅9 循簡確認無漏水
+22.wav LB的空調機,景氣M的緊實尋減,確認無漏嘴
+25.wav CX的空調機警器員的警示訊件確認無漏嘴
+26.wav 手動Puller Shunt的V2405 BT02換線以更換Major並進行LCD校正,調整精度確認PASS。
+3.wav DPIC95 進行 HP 節能,以通知廠物,降轉 ACU。
+30.wav LOH repair 的S600帳號及密碼問題確認附用舊帳號和密碼問題解決
+31.wav PCB光纤箱的D085WR702 同点复判制造感出货 五片画剂BSX3模以Dispatch出货
+35.wav HNPC56的V208PTN03R側開線重新斷線後pass確認B書磨面ACF和3T3C均正常
+36.wav SPIC87的D-2002EAN05發現不明亮點確認每片都有以通知整合值班無常或可留以全數投入
+37.wav SRAP Hano Detector的皮帶鍛鍊已從備品機更換T7-1800型號皮帶測試OK
+39.wav NPIC92的VLDPOT3破片TF確認第19片基板破損導致異常已清潔、檢查並恢復正常運轉
+42.wav DPIC 97 的 CC D3無畫面,確認是 Camera 2 控制器問題,以更換提供測試 OK,畫面不再閃爍。
+common_voice_zh-TW_17370124_220.wav DB的冷卻氣勤二合緊SALIN進行循環確認無漏手藝
+common_voice_zh-TW_17370450_260.wav GM-J23Grading的XPL48XX Transfer Error,確認PTZ47正常,換了第三次,控制器建入版才可正常動動。生產模式觀察三片,傳遍無異常。
+common_voice_zh-TW_17370548_228.wav MVDK72的H2-31LTN03首選後驗版,昨晚Y標記無染,經ACF檢想確認YT號不可見。
+common_voice_zh-TW_17371815_137.wav 開啟的空調機警2,按警8尋檢,確認無漏水
+common_voice_zh-TW_17371934_136.wav SR-34機台建立S287HJ05中切小料Procedure名稱S287HJ05NL0號F2可自動切割無P1模,傲邊流肉各外推850,耳無
+common_voice_zh-TW_17372401_128.wav GIS的空調基金物N警久尋檢,確認無漏水
+common_voice_zh-TW_17373382_225.wav DPIC95的UV2A、Purefire漏氣,以更換備品並確認無漏氣。英無庫存已請購買三個備品。
+common_voice_zh-TW_17376303_3.wav 今日执行食品及03特使共6批次,所有批次已完成运行。首三批次易富基检查,请小叶班确认。
+common_voice_zh-TW_17376318_229.wav GC的空調機僅僅實詢減,確認無漏水。
+common_voice_zh-TW_17376636_191.wav KDH62 Cleaner的ExitConveyer Substrate Overrun調整QJX184103位置後BWS95 Run OK 持續觀察
+common_voice_zh-TW_17376962_100.wav Portico檢測數值,前次數值177,本次數值942,客戶規格值330。目前已指示作業人員已Orbat掃描腎上P4A。A0415835BB6K700,A0213835BB64700,A0274835BB6L300,
+common_voice_zh-TW_17377855_194.wav DB的空气处理激进二按键三寻解,确然效能稳定。
+common_voice_zh-TW_17377973_272.wav G2 3 grinding HPL34 换线597×597更换ctm65并确认LQC27 XPL48 和FMJ92Recipe 单片研磨精度调整确认 OK
+common_voice_zh-TW_17378182_25.wav Gmj23 grinding機台進行HPL34換線確認LQC27為589×589XPL48Racipier為9FMJ92Racipier為7單片研磨精度調整確認,OK
+common_voice_zh-TW_17378479_43.wav 監察WTOE0DJET高壓力規格確認無需更換過濾期一
+common_voice_zh-TW_17379225_113.wav NPS320 警號 XW 2-5 Calibrating Move Error 基準 4手動確認三次而無變動,拔片染瓶後可操作,遠點復歸後生產觀察無片無異常。
+common_voice_zh-TW_17380009_60.wav MPIC730KH095FBT09說模擬Surface Differt TFT 精確認屁股磨面無異常以擦拭刮刀並拍除台幣 STDF 鏟珠片頂
+common_voice_zh-TW_17380167_45.wav TC的空調機僅是按緊六尋檢,確認無漏水。
+common_voice_zh-TW_17380360_3.wav 10品结林酸实验物料P1P一共3P4AA02449U5BB6D800A02629U5BB6D700A02919U5BB6D900已到站,预计周三进行实验
+common_voice_zh-TW_17380572_77.wav SGPE5的ETW34CF1片一長,確認BPC-72W error不賬後發ITO83GBB2E,不20片YZM46確認OK,點拼下的CF報廢。
+common_voice_zh-TW_17380587_235.wav H,四flick sensor,运作一堂导致ETCH.4SBS3R.Remain,清洁sensor后恢复运作CVE-EG Filter有微省现象,请日班人员留意与调整sensor敏感度
+common_voice_zh-TW_17380818_55.wav KV的空調機頸、2M頸、8X件確認無漏水
+common_voice_zh-TW_17381209_62.wav DB的空氣調節器錦2&的錦3運行檢測確認系統完好
+common_voice_zh-TW_17381896_87.wav 手動Puller型的V2405 BT02換線以更換貓久並進行LSED校正調整精度確認PASS
+common_voice_zh-TW_17382555_255.wav 回入鼻炎3进行Module贴付,确认真空无异常。
+common_voice_zh-TW_17382555_32.wav RG10 執行 EPA A05269U5BB58300WMA300RESHP012以发送邮件通知制程部门, 执行该批次, 仅剩此批次待书里。
+common_voice_zh-TW_17383051_139.wav GPIC爸爸在生產中發現SS screening較不連續問點,LEB確認異常。臺腿布施自家造成,已進行一無大謎後確認OK,並通知負責主管。
+common_voice_zh-TW_17383313_121.wav DNPC97 警號 KMSight H-205WTN04 開線 T-SHEOW 出現不明 pattern 經過多次碳板和中下 T-SHEOW 確認最終目前確認 OK 以 dispatch run
+common_voice_zh-TW_17383402_222.wav SGPE5EKW34CF1片以長,確認VPC7 error,補充後發ITO83GBD21 error,補20片YZN46確認OK,疊片下的CF爆廢。
+common_voice_zh-TW_17384011_31.wav 儒別3進行Movie貼付,確認真空5異常
+common_voice_zh-TW_17387306_217.wav External的DSA32科典时发生压力异常。线上已自信处理完成,但仍无法确认及拍照。
+common_voice_zh-TW_17390503_164.wav NPC97-KD25 DBN04 開線確認B書Curing及細思碳抓無效,更換刮刀並抹面確認OK,提示O有問題。TinSprayer 碳板3TD 目減OK,
+common_voice_zh-TW_17391340_8.wav 食品及淋酸實驗物料P1P一共3P次AA02449U5BB6D800AA02629U5BB6D700AA02919U5B6D900一刀站預計週三進行實驗
+common_voice_zh-TW_17392270_101.wav STO-200周边正常原因WTO-200 Particle测试通过已完成PM,BJET,DRIAR清洗槽
+common_voice_zh-TW_17392270_59.wav Yinux 300濃度比對結果顯示流酸與實驗是測量差異不大,助酸差異較大,流酸下限暫時維持69%。請置斑調降觸山濃度並將流酸濃度回調至70%。
+common_voice_zh-TW_17393456_252.wav GMJ23 grinding的WF67,幻線728×728更換ZTM65,確認LQC27XPL4和FNJ92,Respion、單片,研磨精度調整確認OK。
+common_voice_zh-TW_17394995_112.wav 已完成PM玻璃室Sripper ChamberU型轉流環Luton Roller RitDJet清潔CS與離子BunchonizerBot清潔MQC檢查結果正常DNS出出HP冷卻水管路,降生成物取驗,廠物分析結果異常引請值班人員檢查HP漏水情況
+common_voice_zh-TW_17396928_23.wav 推拍185的UB3TaskR,排片按了3片LED並加注Spec Note,後發生IRTaskR,異常排出後,MP放慢至42秒。
+common_voice_zh-TW_17398765_205.wav MPUF79的生产中,UP6r Pod Shuttle无法开关。以更换DPL84模组,确认正常开关。重新X5E port,确认产出正常。GQ1 37R
+common_voice_zh-TW_17398765_97.wav DPS-C95的UV2Air Purify漏氣,以更換背品並持有無漏氣。音無庫產已請購買三個背品。
+common_voice_zh-TW_17401500_14.wav 取酸过程暂时关闭Auto Prepare功能取酸完成后重启Auto Prepare初次运行时出现HASBSTO.WT区益场传感器信号检查无益场原因调查中产品AO A0501875BB6T00警21出现益场去进行单片rework处理
+common_voice_zh-TW_17401500_2.wav NPI-C97-KM-SIDE-D0-ZO5K,BD-08開顯T-SHOW問題和Surface Defect問題,金根換刮刀後確認OK,目前合格1D-SPATCH-RUN
+common_voice_zh-TW_17402263_38.wav WTO-200 Daily Particle NQC NG 測的 260 億場請日版與 TN 時清洗 WINZTANK
+common_voice_zh-TW_17402263_51.wav KPS85的UV3Task Error 海片和内散片LED并加出Specload或发生ERR Task Error 易散排除后MP放慢距12秒
+common_voice_zh-TW_17402390_209.wav 10條G-105全幅O-Ring,適用於STO ATHousing上,以置放於STO400直律設工具箱內。
+common_voice_zh-TW_17402393_270.wav 今日 PNZ都 600G MFG PP4 生產作業調整 STO400 FORCE Drain 參數由 80 到 50 變更為 40 到 30音訊連續處理 PAP4PAP4 生產完成後已將 FORCE Drain 參數回復至 80 到 50
+common_voice_zh-TW_17402723_285.wav SDO-200周邊正常就原因WTO-200 particle測試通過以完成PMD-JET Dry Air清洗潮
+common_voice_zh-TW_17402723_95.wav 檢測WTO-E00KPC設備Edge EarthBrave Low偏低以更換過綠氣質Tank A並充洗流量恢復正常
+common_voice_zh-TW_17405099_116.wav BB的溫控設備頂二M頂三檢測確認狀態良好
+common_voice_zh-TW_17405250_108.wav 低幣的人動機警2N警3維護確認運作正常
+common_voice_zh-TW_17405986_29.wav GC的公挑,激進千人警示訊件,學了五六選
+common_voice_zh-TW_17406878_141.wav HQ的拉力計回線以效正past並放回原位
+common_voice_zh-TW_17408587_74.wav Particle檢測數值前次數值177本次數值942客戶規格值330目前已指示作業人員已Orbot掃描線上P次A,A04E5,835BB6K700A,A0274,8358B
+common_voice_zh-TW_17411484_104.wav TPS-E45的BREEDHEAT如一試進行溫暗巡檢請值班每小時檢查電控箱溫碳表頭確保數值正常
+common_voice_zh-TW_17411606_133.wav WTO-2009 期性维护完成。以更换WTO-200DJET,DRW 0.1mm过滤器,一个即WTO-100下滑。线S循环RISC 0.45mm过滤器,二个。流量已恢复至88。
+common_voice_zh-TW_17411606_21.wav DPIC-950進行HP接能,以通知常務降轉AC2。
+common_voice_zh-TW_17411785_146.wav WTO200 Daily, article MQC,NG特德260億場請日白於TNC清洗WINSTANK
+common_voice_zh-TW_17412033_271.wav DB的冷卻7.2和9.3已開啟確認無漏水
+common_voice_zh-TW_17412568_120.wav LB的TE835A局04配方已設置完成,精度調整OK,手動研磨10片OK,但無法Outline投入。
+common_voice_zh-TW_17412568_149.wav WMA400與STO600bypassionizerBar30p次已完成設備已恢復至sionizerBar開啟狀態30p次批號已通過電子郵件發送請參閱
+common_voice_zh-TW_17413557_277.wav STO 40秒TIC實驗進行中NOTI TAKE 9U 5BB6100915BB61900共10NOTS當前功佔據有FUTURE HOLD狀態Recipe使用017PP1可使用設備STO100STO400STO600PP2可使用
+common_voice_zh-TW_17413557_79.wav GPEG89的D02CAN04生产中SIS scanning 草道问点停线模板 无义物再NCU确认问点排除Shortling 共二输入片 机排 草道17片
+common_voice_zh-TW_17414174_245.wav ERA Palasin V249UD08 換線500x380 更換Totacal Position 確認Pulifier Protocol 確認Due Protocol 確認單配研磨精度調整確認 OK
+common_voice_zh-TW_17414782_143.wav PPS4-5的Breit-1,4進行溫碳群檢,請值班每小時檢查電控箱溫碳表頭,確保數值正常。
+common_voice_zh-TW_17414850_24.wav TFTPD2-5的DCProtocol版本檢查錯誤,確認並更新DCProtocol修改,時間後問題解決。
+common_voice_zh-TW_17414850_44.wav Drop X的K08-01EA-06LED手片減光元單NG手片減光元單Pattern三架總DSMode X2和BGX3確認光元單PatternOK 以放行
+common_voice_zh-TW_17415048_131.wav Anac100以更換銷酸換沖槽,待下批標準酸準備
+common_voice_zh-TW_17415192_40.wav SBIC87的D-2002-005發現不明亮點,確認每片都有以通知整合值班無藏或可留,以圈數投入
+common_voice_zh-TW_17417457_20.wav 將流輸測量器盤點,單貼至External機台的SI-1000-6GSI-1000號旗艙通知署長,會員發日盤點後再可使用
+common_voice_zh-TW_17417560_195.wav Main機台的LAB循簡M2循簡5億場
+common_voice_zh-TW_17417763_70.wav MSDC64的KC2008RTN03的轍開線卻讓C觸摸面和3T3C正常ACF有四顆同點接到E1
+common_voice_zh-TW_17419479_33.wav Marker基台進行W085M03 Protocol建立確認並微調把持點位手動設打3DMCID位置確認全數打到後Dispatch
+common_voice_zh-TW_17419542_10.wav 請明日頒主監控下P orbit samplingPEP2剛阿索至STO200設備IDERT發生轉換
+common_voice_zh-TW_17419934_85.wav 以微Polish的Cutting井號3FDA攻擊機台漏氣,確認管路,脆化,更換並接回
+common_voice_zh-TW_17420096_119.wav ZTK63的LM-P27Pano撞到DCJ53SUPORT的盼,調整Z軸原點SUX76後確認無異常。請線上BWS95RUN而破各一串持續觀察。
+common_voice_zh-TW_17421108_78.wav Support Area 還養數值,鋪設工程第一階段已完成。目前按計畫,每4小時測量一次為例,放置於WMA100旁,並監控線上數值是否一強。
+common_voice_zh-TW_17421111_35.wav FL-SMB2的W-0-00三手片Q而讀取一场,修改Curley的词标后,确认可抓取三维码。Sorgin拉出确认拨片在范围内以Start Run。
+common_voice_zh-TW_17421207_41.wav Z-Ray Polishing機台進行S2834BT15.7換線確認Position,Cleaner,Handoo Particle並調整單片拋光景度確認OK
+common_voice_zh-TW_17422740_264.wav 請技術人員提及更換Pump待維修受備目前放置於STO70後方請智商確認出場維修日期及是否虛轉移植ZOP5區域正被群檢時請特別注意Pump馬達中間軸程是否有液體洩漏情況
+common_voice_zh-TW_17422740_6.wav MPIC97 警號 KB039STN08M 測開線問題更換 Pre-Sermo 聘位值和刮刀後問題解決T7O 和 3T3C 確認 OKM 功 005 刮刀授模中
+common_voice_zh-TW_17423207_53.wav Size 134機台建立S287HJ05中切小料Procedure名稱S287HJ05NL編號F2可自動切割無P1模R編流露各外推85N
+common_voice_zh-TW_17424572_24.wav Ici Rebuild-Fuji重新啟動R900R950 Cooler 3打開冷卻睡伐再入Task
+common_voice_zh-TW_17425148_121.wav A-NAS消酸濃度測試顯示偏差以調整外部常數資料為1.083,低比校正數據WMA4002B,2.129.3570.68請夜班比對校正後數值與實驗室數據
+common_voice_zh-TW_17425333_159.wav 許酸過程暫時關閉AutoPrepare功能許酸完成後重啟AutoPrepare初次運行時出現HESBSR.WTG異常傳感器信號檢查無異常原因調查中產品AA0501875BB6T00僅21出現異常
+common_voice_zh-TW_17425545_93.wav PNT間,DIW release tremble之路,冷位旋轉檢查發現皮帶齒輪固定螺絲脫落導致Roller無法運轉,已將螺絲鎖緊後背負正常請列版人員留意見口
+common_voice_zh-TW_17425770_83.wav 假日期間落PEP2R手站點使用Orbot檢測到I-Dirty請執行Restripper程序後再次使用Orbot掃描確認是否已清除
+common_voice_zh-TW_17426228_263.wav Z微Polishing的S2833BS05幻線時發現真空值異常僅更換PSS選後測試真空正常研磨挑戰精度物異常請在成望DV重置528x425Position T4 Flang
+common_voice_zh-TW_17426348_88.wav TDF小光箱的D201FBT07PE同点14片复判通缉RSNT15D-SPATCHCREWORK复判OKQ1确认是Slide Contact
+common_voice_zh-TW_17426461_104.wav Zray Bolleyshine機台進行S28-Size BT-1 5.7換線確認Position, Cleaner和Diaprotocol並調整單片拋光進度確認OK
+common_voice_zh-TW_17426715_42.wav TVJ6,Emarking的UB39手片無法辨識確認TVJ6,1頸234FPB47檔ZTN65遺失E-Cobi,FPB47檔並從等手片確認TVJ6EOK
+common_voice_zh-TW_17426990_100.wav TAT2的PE1823S12重建Signal因背景不同造成無盤,以用放量產品重建Signal測試OK
+common_voice_zh-TW_17426990_278.wav WTO200 週期性維護完成以更換WTO2000DJETDIW0.1mm 過濾器一個即WTO100 下滑線S循環令時期0.45mm 過濾器2個流量也恢復至88
+common_voice_zh-TW_17427687_87.wav DB的冷卻器井而End景是循簡確認無樓水
+common_voice_zh-TW_17428382_258.wav Sripper Dry AK PRSR ER2 壓力異常 153KPa 以調整至 165KPa 以固定調節器螺絲。夜班人員請注意監控。
+common_voice_zh-TW_17430020_125.wav 请记STL400执行Ionizer Bar BiPath实验将indexergionizerbar设定为skip共计执行20L以请专员记录生产ID并与完成后通知值班人员
+common_voice_zh-TW_17430073_98.wav NX100以更換消酸換沖槽,在下批標準算準備。
+common_voice_zh-TW_17430156_261.wav MPP88的D076V-04生产中SI inspection 哨道桶点。募捡区发现义物停机模板,确认桶点排除以改,Code DPF产出位置。
+common_voice_zh-TW_17430156_81.wav Zray Polishing的S2929BS07和S283BS10賽調整四邊已出條,S2929視角無法確認請退600到900再行調整
+common_voice_zh-TW_17431060_109.wav WTO 2020 Lin Daily Particle MQCNG冊得 260亿长请日班与PM时清洗Rans Tank
+common_voice_zh-TW_17431177_238.wav PM期間,DIW RINZ CHAMPORTS是ROLE未旋轉帽。檢查發現皮帶指紋固定螺絲脫落導致ROLE無法運轉,已將螺絲索緊後恢復正常。請夜班人員留意監控。
+common_voice_zh-TW_17431246_123.wav 運行大密程序時發生H2傳輸錯誤Transfer Error
+common_voice_zh-TW_17431246_71.wav 運行測試P次正常已釋出生產物料TFWaver P次004鸚鵡報廢記錄請點S確認Shooter開關錯誤代碼位顯示原因警報警示SBS3R電WTG而無Shooter警報信息
+common_voice_zh-TW_17432398_36.wav TVS-C45的BREHIT如一試進行溫碳巡解請直班每小時檢查電控箱溫碳表頭確保數值正常
+common_voice_zh-TW_17433636_1.wav Z微Polishing的S2834HJ04換線525x525首次放量。以更換Protocol並確認Position。Purify和DueProtocol單片研磨精度調整。確認OK。
+common_voice_zh-TW_17434060_103.wav Zray Polishing V249D08 換線 500x380更換Protocol Position 確認Purifier Protocol 確認D Protocol 確認單天研磨精度調整確認 OK
+common_voice_zh-TW_17437335_212.wav Grim J23 觀點機台進行HPL30 方向線確認LQC27為589x589xp有4發RSP為9FMJ92RSP為7單片眼膜進步調整確認OK
+common_voice_zh-TW_17441334_213.wav 以完成RD流酸貨品AA0526RESHIP012運行
+common_voice_zh-TW_17445847_185.wav SPIC 8期的D-2001N05發現不明亮點,確認每片都有,以通知整合之班無殘貨可留,以全數投入。
+common_voice_zh-TW_17445971_148.wav 今日執行食品級03測試共6批次所有批次已完成運行首3批次已付基檢查請小夜班確認
+common_voice_zh-TW_17448254_77.wav DRA Polishing的S2833BS05換線時發現真空值異常金更換POS I-SEN後測試真空正常,頁膜調整精度異常請再成望第一B重置528x425 positionGVLF
+common_voice_zh-TW_17454928_10.wav Z-Ray Polishing V249D-08 換顯 500x380更換Protocol Position 確認Protifier PoliCode 確認Due PoliCode 確認單片研磨精度調整確認 OK
+common_voice_zh-TW_17458946_144.wav ANOS 1001更換銷酸緩衝槽 帶下批標準酸準備
+common_voice_zh-TW_17460426_153.wav AO分析已更換新NEO化質玻璃管並安裝新植物布羅斯已完成標準異效正級更新酸液將由夜班人員取樣送實驗室進行量測
+common_voice_zh-TW_17468225_13.wav B039 ST-N08 INDPC ISU45片TTF警號3烤7小時請藉班協助取出馬督導並確認故意產取出後將Fornace Office轉回省電模式
+common_voice_zh-TW_17468353_74.wav 可以疊去 6 二 個部分的 XE 空間配置 Subtrate Overrun調整 2GX 184103 位置後 BWS 95 Run OK 持續觀察
+common_voice_zh-TW_17468551_2.wav AA-0447-21破损,警16和警17,MSH已檢查MULA,请业班处理破片清单并妥善保管。物料负责人RD将进行确认。AA-0447已完成运行。
+common_voice_zh-TW_17468551_284.wav Anti-Tomboy BSTO200有兩批次污染狀況。國事要求進行PM移通知PM庭支援, 更換Strapper Chamber, Filter並清潔 chamber。請值班人員監控設備污染狀況。
+common_voice_zh-TW_17469027_138.wav M排息97.KD25DBN04開線確認B-SU QRI及細石碳抓5效更換刮刀柄磨面確認OKTCO有問點停Spread碳板3TD目前OK
+common_voice_zh-TW_17476411_251.wav 檢查WTO10 DJET高壓力規格確認無需更換過濾器依
+common_voice_zh-TW_17476724_236.wav 檢測WTO 100K PC設備,HR Spray Flow編迪,你更換過濾器至Tank-R並充洗,流量恢復整場。
+common_voice_zh-TW_17478359_211.wav 檢查KPC顯示H2.5流量Spreadflow有下降趨勢以切換至TankB並使用3億充洗ActedFlush後,恢復正常流量
+common_voice_zh-TW_17479606_15.wav LHRepair的S600帐号及密码问题确认附用就帐号和密码。问题解决。
+common_voice_zh-TW_17479606_47.wav SGP15的EKW34CF一片異常確認VPC22W error,補充後發ITO83及BDR error補20片YZM46確認OK跌遍下的CF報廢
+common_voice_zh-TW_17479734_267.wav 原始時願無料A0244A0291陰莖28PET那放於暫停處理
+common_voice_zh-TW_17483960_49.wav Kpy 18我的UB3 Task Error, 排片按钮三片LE并加注Specno, 后发声 Error Task Error, 一场排除后MP放慢至42秒。
+common_voice_zh-TW_17484043_108.wav RD,需執行EPA,A052 69 U5BB,58300 WMA300 Recipe 012,已發送郵件通知製程部門執行該批次,僅順此批次待處理。
+common_voice_zh-TW_17484232_107.wav GMJ 23Gridin AUF 67幻線728x728N款ZTM65確認LQC,耳機,XPL48和FMJ92 recipe,單片研磨精度調整確認OK
+common_voice_zh-TW_17484232_7.wav VXB 72G台,进行换线K,只能45换线QVS83 612 x 480,更换ZTN65,确认LQC27 XPL48 recipe GFMJ 9A recipe。单片研磨,仅度调整确认OK,
+common_voice_zh-TW_17490157_141.wav DB的空氣處理機已經2M-3s確認效能穩定
+common_voice_zh-TW_17490865_126.wav Zephyx89的H068 PUTN03R側開線,確認C書磨面和OLD無異常,檢查精度按磨面後交換線上。
+common_voice_zh-TW_17490865_288.wav 而去Repair S600帳號及密碼問題確認附用舊帳號和密碼問題解決
+common_voice_zh-TW_17492785_83.wav MVDK72的H231 LTN03 熟线后验版,昨晚Y标记无染,经ACF检商确认Y记号不可见。
+common_voice_zh-TW_17503230_16.wav JPY-189H068QTN03R 測开线确认C-SU模面和OLT5一场检查精度和模面后交换线上
+common_voice_zh-TW_17507767_37.wav SWD-76的RQ-2,ETF-Z8,3RM貨中BYT-48Error,經調整後印刷位置OK,10片NVAL15片後精度OK,CMD-30有兩片偏移但未改到MC-57區。
+common_voice_zh-TW_17509135_137.wav GNJ23Grading機台進行PNC83換線以更換ZTN65並確認LQC27XP048Recipe GFMJ92Recipe單片沿沫進度調整確認OK
+common_voice_zh-TW_17509135_206.wav MSDC64的KC208RTN03R側開線確認C書母面和3T3C正常,ACF有四顆同點接到義務。
+common_voice_zh-TW_17511680_46.wav 說BA4的Move View已更換,確認真空無異常。
+common_voice_zh-TW_17512563_3.wav GMJ-2 3Griding的XPO48 XZ Transfer Arrow確認PTZ-47正常換了第三次控制器電路板才可正常動動身材模式觀察三片傳遍無異常
+common_voice_zh-TW_17514123_73.wav GNJ23Grading機台進行LPUF67換線以更換ZTM65並確認LQC27XPL48 Recity及FMJ92 Recity單片研磨進度調整確認OK
+common_voice_zh-TW_17523729_125.wav 今日PM-SO600G MFG-PE4生產作業調整STO400FORCE DRAIN參數由80到50變更為40到30應需連續處理PPSP4生產完成後以將FORCE DRAIN參數恢復至80到50
+common_voice_zh-TW_17527644_169.wav SI Rebuild 复杰重新启动 R900-R950 Cooler 3打开冷却水法再入 Task
+common_voice_zh-TW_17527671_54.wav GMJ23觀點機台進行PNC83換線以更換ZTN6並確認LQC27XPL48 recipe及FMJ922Recipe當片研磨精度調整確認OK
+common_voice_zh-TW_17552600_90.wav H4FIC Sensor 運作異程導致ETCH.4SB Extra.Remains清潔Sensor後恢復運作CVE 支Filter有維生現象請日班人員留意與調整Sensor敏感度
+common_voice_zh-TW_17560054_7.wav NPSC97 警號開演賽 D095KBD08 台線提供 問點和 Surface defect 的問題請更換刮刀後確認 OK 入檢合格以 Dispatch Run
+common_voice_zh-TW_17580948_132.wav 確認ZTN65LQC-RTX648RHP及精度調整OK並進行清洗及塞污檢查確保污紮污
+common_voice_zh-TW_17580948_92.wav MHC的空橋機警3M警7尋檢確認無漏水
+common_voice_zh-TW_17581033_7.wav PEP4推貨5010調整ForceJane參數,起製造部門運行完成後支會下班組。再調回參數。
+common_voice_zh-TW_17581491_290.wav XB的空調機僅9ng實詢鍵確認無漏水
+common_voice_zh-TW_17585734_113.wav Stripper Dry AK PRSR ER壓力異常153K PAH5 以調整至165K PAH 以固定調節器螺絲夜班人員請注意監控
+common_voice_zh-TW_17586103_11.wav EP4推貨5010調整Forstrain參數請製造部門運行完成後支揮下班組再調回參數
+common_voice_zh-TW_17586103_76.wav 發現AA-044-7-2-1出現驅病身上AA-044-7-1為演發部RD時樣貨將由日班RD人員處理
+common_voice_zh-TW_17630133_105.wav MACA機台件型W085M03PRODUCT CREATE確認並為一條把去點位手動射打3D PATRESS系列ID位置確認全數達到後DISPATCH
+common_voice_zh-TW_17636466_120.wav Juby A4,mong view 已更換,確認真空無一成
+common_voice_zh-TW_17647145_4.wav WMA400與STO600bypassIonis 830p自己完成,設備已恢復至Ionis 8開啟狀態30p 只披好已通過電子郵件發送請參閱
+common_voice_zh-TW_17647558_27.wav LB的T1835A程,04配方已設置完成,精度調整OK,手動研磨實驗OK,但無法凹來凸入。
+common_voice_zh-TW_17647558_99.wav 5將流速測量器坦點單貼至EXTRNAL機台的SI-6及SI-7上通知組長2月8日坦點後猜測撕掉
+common_voice_zh-TW_17663089_201.wav MPEG-C92 VLD PART 3 破片TF確認第 19 片基板破損導致異常以清潔、檢查並恢復正常運轉
+common_voice_zh-TW_17663285_48.wav SCP-E5的EKW34C,F1偏異常,確認LPC-72 Work Error,補障後發ATO83及BD212,補20片YZM46,確認OK,底片下的CF爆廢,
+common_voice_zh-TW_17666646_244.wav 今日STO400執行IonizerBar Bypass實驗將index至IonizerBar設定為skip, 供計執行20L.以請專員記錄生產ID並於完成後通知值班人員。請值班人遠於執行完成時開啟IonizerBar之PowerGCDA。
+common_voice_zh-TW_17681345_65.wav AIS100今日無法執行控酸測試,原因為消酸緩衝Cyberferting上端密封不良導致消酸混氣,以通知識廠商重新密封緩衝超後才進行控酸超做一。
+common_voice_zh-TW_17728011_119.wav GMJ23,Granding YQC51 INSERWKH93 基座電高發現機構不同後,電高基座測試已改善Granding Afro Sadi 28-inline 5 影響
+common_voice_zh-TW_17766099_286.wav LPI-C87的LSI-HE-E2,HR-03收线前,EXS-S,确认EXS照片有义务,以拉回future人并改同点codes,DPF参出后,wait。
+common_voice_zh-TW_17777837_112.wav GMJ23 grinding的OUF67 換線728x728 更換液體M65,確認LQC27XPO48 和FNJ92 recipe。單片研磨精度調整確認OK,
+common_voice_zh-TW_17777837_239.wav 等SPC81的WATCH FLUSH排水以排空擁布FLUSH內肉並通知場務端降轉CPU。
+common_voice_zh-TW_17806877_72.wav External的DSA32的Cutting時發生壓力異常,線上以自行處理完成,但仍無法確認及拍照。
+common_voice_zh-TW_17816655_120.wav LTPC72的KG126TN08L側開械,確認B書模面PASS。ACF有2顆同點接到E5,QC確認PASS。
+common_voice_zh-TW_17830425_36.wav TDF小光箱的D20EFB D07PE, 通电是四片复判动机,RSNT15 dispatch,CLEAN REVERG复判OKQE确认时,Slide Contact。
+common_voice_zh-TW_17832762_234.wav NPSC97 景号 KM-Side,B0080-FB-005 同点 RGB 开线,停机碳板号确认,同点排除,PND 产出5片 RGB,改同GaS,PLF 正常。
+common_voice_zh-TW_17833899_39.wav Diabax的KA080EN06LED手片景光元單NG手片景光元單Pattern閃亮總DS4S2和BGX3確認光源單PatternOK 已放行
+common_voice_zh-TW_17870343_256.wav Cut2的PE823AS12重建SigDon,因背景不同造成,誤判已用放量產品重建SigDon測試OK。
+common_voice_zh-TW_17877319_4.wav Stripper
+common_voice_zh-TW_17877904_41.wav 取酸過程暫時關閉AtoPrepay功能取酸完成後重啟AtoPrepay出示運行時出現Edge ESBSTR-DWTG異常傳感器信號檢查無異常原因調查中成品A0501875BB6提的零景21出現異常是進行單片Rework處理
+common_voice_zh-TW_17880103_162.wav STO400,FORSTRAIN设定为80-50而STO600设定为40-30以修正STO600参数为80-50与STO400一致请日版人员监控农度变化
+common_voice_zh-TW_17881133_203.wav NPC 73 景號 KH 095 FB T09 重開線調整 SPR 位置確認無異常進行 TSO 簡版, 目減磨面精度無異常開線後取 LPD 掃揉 ROI 同 QST 對比
+common_voice_zh-TW_17882299_127.wav 圈PC如6的V208PTN03R側開線重新斷線後PASS,確認必須磨面,ACF和3T3C均正常。
+common_voice_zh-TW_17889794_58.wav MPIC 73 警號 KH095 FBT09 重開線調整 sprayer 位置確認無異常 進行 TCO 檢板目檢磨面精度無異常 開線後取 LPD 掃Li 師同 QST 對比
+common_voice_zh-TW_17890561_26.wav GS的空調機警5N警9巡檢確認無漏水
+common_voice_zh-TW_17890565_49.wav DB的空氣處理接近2& 僅三旋減,確認效能穩定
+common_voice_zh-TW_17896623_259.wav 假日期間若PEP2OSO暫時使用Oboe檢測到iDirty,請執行Restripper程序後。再次使用Oboe掃描確認是否已清除。若未清除,轉移至其他STO設備重新清洗後,再次掃描確認。若人無法清除,則可判定此iDirty非STO制程所致。
+common_voice_zh-TW_17954047_23.wav External DSA3.0,Cutting是發生壓力異常線上以自行處理完成但無法確認及拍照
+common_voice_zh-TW_17954047_30.wav M2F79的生產中與5A 6W port shooter無法開關以更換DPL80模組確認正常開關重新AX1 port確認產出正常GQ1 37W
+common_voice_zh-TW_18012588_116.wav NPIC 88的D076V80-04生产中SI。Inspection 扫到同点,目前趋发现义务,听机模板确认同点排除。Eguide Code DPF 产出Wate。
+common_voice_zh-TW_18036309_48.wav FTIC86的B0是7qN05開線OLT有其有問題停Spraier落板後發現白點3Q至減無異常
+common_voice_zh-TW_18052496_51.wav DPI-C97的CCD35畫面確認是Cara II控制器問題跟換提供測試OK,畫面不再閃爍
+common_voice_zh-TW_18152646_282.wav DPIC88在生產中發現SI Screening較不連續,問點LED確認異常Pattern不是自家造成,以進行義務當米後確認OK,並通知負責主管。
+common_voice_zh-TW_18284250_145.wav GS的空調機警5安警9 循檢 確認無肉水
+common_voice_zh-TW_18297803_22.wav NPC-979KNsideH205WTN女士開線TGO出現不明配合經過多次碳板和中下TGO確認最終不簡確認OK,eDispatch run
+common_voice_zh-TW_18297803_232.wav 手動Pollution的V2405,BT02換線,一根換Major並進行LCD校正調整頂度,確認PASS
+common_voice_zh-TW_18353809_240.wav 这一匹89的H068QTN03R侧开线,确认C书模面和OLT无异常,检查精度和模面后交换线上。
+common_voice_zh-TW_18368550_262.wav 故障代碼AKR Big Sauce Pressure Low Allow異常產品無無零件6號無
+common_voice_zh-TW_18381756_218.wav GMJ23 grinding 基台进行RUF67换线。以更换ZTN65并确认LPUC27、XPL48 recipe及FMJ92 recipe。单片研磨精度调整确认。OK。
+common_voice_zh-TW_18412499_66.wav 檢查 KPC顯示 H2,噴霧流量 SPRAY FLOW 有下降趨勢,以切換至 TENG B 並使用酸液重吸 AC FLUSH,後恢復正常流量。
+common_voice_zh-TW_18501113_6.wav H4FICS 運作異常導致ET卸取.sbsr.remix清潔Sensors後恢復運作CVEZFilter有微盛現象請日班人員留意與調整Sensor敏感度
+common_voice_zh-TW_18503406_70.wav MSDC64的KC208 RKL03R側開線,確認C書抹面和3T3C正常。HCF有四顆同點接到遺物。
+common_voice_zh-TW_18551324_49.wav 請民粒班組監控下P-OBIC sampling TEP2張ASO-SSTO-203被IGIRD發生狀況
+common_voice_zh-TW_18571090_100.wav Z-way Poli-Xian, the V249.08 换线 500 x 380更换Protocol Position 确认Purifier Portocol 确认Do Portocol 确认单片 研磨 精度 调整 确认 OK
+common_voice_zh-TW_18627034_69.wav FBI-C86的B047 QN05開線OLT有溫點Tinsprer落板後發現白點3T1至減無異常
+common_voice_zh-TW_18662057_172.wav FPIC86 的B047QN05 開線 OLT 有問題停 Sprayer 落板後發現白點3T 字簡無意成
+common_voice_zh-TW_18670364_5.wav Main 設備的LAB檢查,Emerge 區域檢測正常。
+common_voice_zh-TW_18670415_42.wav 檢查KPC顯示H2胖物流量Spray Flow有下降趨勢以切換至Kank B並使用酸液沖洗Acid Flush後恢復正常流量
+common_voice_zh-TW_18670415_43.wav DB 的冷卻器僅2N 僅4 循簡卻讓無落水
+common_voice_zh-TW_18677824_124.wav G位Polishing的S2929BS07幻線及Pirifier出口墨廷調整Portacle和Detector位置後機台運轉正常後續觀察無異常
+common_voice_zh-TW_18681168_129.wav PEP四腿貨物,零食調整Forstrand參數,請製造部門,運行完成後,資匯下班組,再調回參數。
+common_voice_zh-TW_18681232_20.wav JMPC56的V208PTN03R側開線重新斷線後拍攝確認B蘇模面ACF和3T3C均正常
+common_voice_zh-TW_18681232_25.wav DB的空氣調節器錦2、Anding3、運行檢測確認系統完好
+common_voice_zh-TW_18683440_231.wav 運行當美程序時發生H2傳輸錯誤Transfer Error檢查顯示機板在H2階段,應傳送至H3但機板呈現旋轉狀態,此一場導致千端撞擊到H3造成破片進一步檢查發現H2的影輪Guidrower螺絲鬆脫引起導引輪位移,致使機板旋轉並破裂
+common_voice_zh-TW_18703749_16.wav Support Area 蜂氧素質忽設工程第一階段已完成弄前按計畫每 4 小時測量一次為例放置於 WMA-100 旁並監控線上素質是否異常
+common_voice_zh-TW_18740253_14.wav 自為Polishin的卡鏡警號3FDA供給機台漏氣,確認管路脆化,以更換並接回。
+common_voice_zh-TW_18740253_54.wav NPU就期景號KD20次FBT03RGB軟體中檢出問題,他們發現藍色透明義務檢出14片異常,DeFi's cleaning後Pending出GDF產出。
+common_voice_zh-TW_18784670_24.wav STL400 Full Stretch 設定為80-50而STL600設定為40-30以修正STL600參數為80-50與STL400一致請日班人員監控濃度變化
+common_voice_zh-TW_18787687_130.wav STO4004Strain 设定为80-50而STO600设定为40-30以修正STO600参数为80-50与STO400一致请日版人员监控农度变化
+common_voice_zh-TW_18803752_31.wav PCB光線箱的D085WRP零落桶點復判,製造感出貨物,5片畫劑VSX3模與Dispatch出貨。
+common_voice_zh-TW_18822086_117.wav Mate设备的LAB检查,N2区域检测正常。
+common_voice_zh-TW_18822086_122.wav 今日 PMST-1600 TMFG PP4 生產作業調整 STO400Foost GEN參數由 80 到 50 變更為 40 到 30音虛連續處理 PEP4PEP4 生產完成後
+common_voice_zh-TW_18832256_151.wav DB的空氣調節器及2M-3U型檢測確認系統完好
+common_voice_zh-TW_18840931_98.wav GPY-189的D-025K04生產中,S-I Scanning掃到問點,停線模板無異物,下MCU確認問點排除,Filtering共25片機台掃到17片,
+common_voice_zh-TW_18860326_37.wav MS的空調、機警3、電警7尋檢確認無漏水
+common_voice_zh-TW_18930368_4.wav DSA3C的B090VW06-3CPOPFORM真空異常調整機板後真空OK當日版再確認
+common_voice_zh-TW_18940455_56.wav SKIP IONIZER 8 30LOT 請設備工程師,處理Actionizer 化,恢復事宜,CDA 法門調整後,將通知值班工程師請特別注意。
+common_voice_zh-TW_18948079_215.wav Z-Reporting的S2834HJ-04換下525x525x放量,你更換Fortical並確認Preserture, Purify, 和DingFortical,單片延火精度調整確認,OK
+common_voice_zh-TW_18954333_33.wav STO500設備CC0異常診斷以更換STO6004-2下方4個C1Link模組進行測試請設備維護人員持續觀察異常現象是否減輕我出現其他不同警報上午經過S9100時發現異常照理確認來源為DJPOM
+common_voice_zh-TW_18955364_179.wav STO500设备CCLink异常诊断以更换STO600 驼车2下方4个CCLink模组进行测试请设备维护人员持续观察异常先向是否减轻或出现其他不同警报上午经过STO100时发现异常噪音确认来源为DJPump

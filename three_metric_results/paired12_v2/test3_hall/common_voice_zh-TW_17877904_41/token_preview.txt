@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17877904_41
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17877904_41.wav
+Baseline exact match: True
+Audio duration: 27.852s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+取三過程在水中的水上或在水中的水中取三完整後的掌心或在水中的水中通過一次一程時 附設在去的地點前方的附近的海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海洋海�
+
+First 30 content tokens:
+000 '取'              logp=-2.1520 peak=0.50s expected=5.68s dtw=0.28s entropy=0.6446
+001 '三'              logp=-0.6887 peak=0.68s expected=3.64s dtw=0.68s entropy=0.5337
+002 '過'              logp=-0.3519 peak=1.04s expected=2.79s dtw=0.94s entropy=0.5028
+003 '程'              logp=-0.4798 peak=1.18s expected=3.27s dtw=1.18s entropy=0.4875
+004 '在'              logp=-1.0973 peak=1.52s expected=3.22s dtw=1.44s entropy=0.5538
+005 '水'              logp=-2.4544 peak=1.80s expected=3.34s dtw=1.72s entropy=0.5078
+006 '中'              logp=-1.9409 peak=1.96s expected=5.78s dtw=1.96s entropy=0.5880
+007 '的'              logp=-2.5790 peak=2.26s expected=4.07s dtw=2.20s entropy=0.5887
+008 '水'              logp=-3.5992 peak=2.58s expected=3.88s dtw=2.42s entropy=0.5367
+009 '上'              logp=-2.3653 peak=2.52s expected=5.47s dtw=2.56s entropy=0.6021
+010 '或'              logp=-0.9445 peak=2.74s expected=4.22s dtw=2.72s entropy=0.4837
+011 '在'              logp=-2.4462 peak=2.90s expected=4.43s dtw=2.90s entropy=0.4882
+012 '水'              logp=-1.8578 peak=3.10s expected=5.03s dtw=3.04s entropy=0.5488
+013 '中'              logp=-0.7818 peak=3.24s expected=6.08s dtw=3.16s entropy=0.6021
+014 '的'              logp=-0.5864 peak=3.30s expected=5.10s dtw=3.26s entropy=0.6175
+015 '水'              logp=-1.9468 peak=3.30s expected=5.45s dtw=3.36s entropy=0.6056
+016 '中'              logp=-1.3399 peak=3.50s expected=6.03s dtw=3.68s entropy=0.6519
+017 '取'              logp=-0.1218 peak=4.20s expected=5.82s dtw=4.10s entropy=0.6464
+018 '三'              logp=-0.0547 peak=4.50s expected=5.72s dtw=4.44s entropy=0.5277
+019 '完'              logp=-1.2705 peak=4.70s expected=5.36s dtw=4.68s entropy=0.4285
+020 '整'              logp=-1.3191 peak=4.88s expected=6.24s dtw=4.88s entropy=0.4902
+021 '後'              logp=-0.5661 peak=5.18s expected=6.34s dtw=5.12s entropy=0.5086
+022 '的'              logp=-1.9759 peak=5.48s expected=6.03s dtw=5.36s entropy=0.4931
+023 '�'              logp=-3.0095 peak=5.48s expected=6.48s dtw=5.48s entropy=0.4613
+024 '�'              logp=-0.3341 peak=5.52s expected=8.03s dtw=5.56s entropy=0.5475
+025 '心'              logp=-1.3190 peak=5.76s expected=7.97s dtw=5.86s entropy=0.5813
+026 '或'              logp=-2.2743 peak=6.16s expected=6.90s dtw=6.18s entropy=0.5617
+027 '在'              logp=-2.5646 peak=6.40s expected=7.28s dtw=6.40s entropy=0.5910
+028 '水'              logp=-0.2075 peak=6.72s expected=7.88s dtw=6.60s entropy=0.6593
+029 '中'              logp=-0.1292 peak=6.82s expected=8.28s dtw=6.72s entropy=0.6817
+
+Last 30 content tokens:
+414 '�'              logp=-0.0075 peak=4.00s expected=12.41s dtw=27.18s entropy=0.7012
+415 '海'              logp=-0.0031 peak=12.04s expected=12.29s dtw=27.20s entropy=0.7860
+416 '�'              logp=-0.0063 peak=4.00s expected=11.84s dtw=27.22s entropy=0.7164
+417 '�'              logp=-0.0072 peak=4.00s expected=12.37s dtw=27.24s entropy=0.7002
+418 '海'              logp=-0.0033 peak=12.04s expected=12.30s dtw=27.26s entropy=0.7834
+419 '�'              logp=-0.0064 peak=4.00s expected=11.81s dtw=27.28s entropy=0.7169
+420 '�'              logp=-0.0080 peak=4.00s expected=12.38s dtw=27.30s entropy=0.6994
+421 '海'              logp=-0.0033 peak=12.04s expected=12.30s dtw=27.32s entropy=0.7806
+422 '�'              logp=-0.0059 peak=4.00s expected=11.80s dtw=27.34s entropy=0.7164
+423 '�'              logp=-0.0071 peak=4.00s expected=12.34s dtw=27.36s entropy=0.6972
+424 '海'              logp=-0.0033 peak=12.04s expected=12.31s dtw=27.38s entropy=0.7846
+425 '�'              logp=-0.0064 peak=4.00s expected=11.80s dtw=27.40s entropy=0.7161
+426 '�'              logp=-0.0075 peak=4.00s expected=12.33s dtw=27.46s entropy=0.6974
+427 '海'              logp=-0.0032 peak=12.04s expected=12.27s dtw=27.52s entropy=0.7818
+428 '�'              logp=-0.0065 peak=4.00s expected=11.76s dtw=27.54s entropy=0.7149
+429 '�'              logp=-0.0073 peak=4.00s expected=12.31s dtw=27.56s entropy=0.6974
+430 '海'              logp=-0.0033 peak=12.04s expected=12.25s dtw=27.58s entropy=0.7796
+431 '�'              logp=-0.0066 peak=4.00s expected=11.73s dtw=27.60s entropy=0.7131
+432 '�'              logp=-0.0076 peak=4.00s expected=12.28s dtw=27.62s entropy=0.6975
+433 '海'              logp=-0.0031 peak=12.04s expected=12.24s dtw=27.64s entropy=0.7795
+434 '�'              logp=-0.0059 peak=4.00s expected=11.69s dtw=27.66s entropy=0.7102
+435 '�'              logp=-0.0081 peak=4.00s expected=12.25s dtw=27.68s entropy=0.6959
+436 '海'              logp=-0.0030 peak=12.04s expected=12.21s dtw=27.70s entropy=0.7773
+437 '�'              logp=-0.0056 peak=4.00s expected=11.69s dtw=27.72s entropy=0.7091
+438 '�'              logp=-0.0074 peak=4.00s expected=12.23s dtw=27.74s entropy=0.6933
+439 '海'              logp=-0.0033 peak=12.04s expected=12.23s dtw=27.76s entropy=0.7742
+440 '�'              logp=-0.0064 peak=4.00s expected=11.68s dtw=27.78s entropy=0.7085
+441 '�'              logp=-0.0077 peak=4.00s expected=12.21s dtw=27.80s entropy=0.6932
+442 '海'              logp=-0.0030 peak=12.04s expected=12.17s dtw=27.82s entropy=0.7780
+443 '�'              logp=-0.0059 peak=4.00s expected=11.64s dtw=27.84s entropy=0.7069

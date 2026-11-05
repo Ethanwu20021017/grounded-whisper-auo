@@ -1,0 +1,5 @@
+rule,hallucination_detected,hallucination_total,detection_rate,clean_false_stops,clean_total,clean_false_stop_rate,onset_within_4_tokens,mean_absolute_onset_error,median_absolute_onset_error
+two_of_three_c4,11,12,0.9166666666666666,1,12,0.08333333333333333,2,61.45454545454545,18
+two_of_three_c6,10,12,0.8333333333333334,1,12,0.08333333333333333,2,32.0,13.0
+all_three_c4,4,12,0.3333333333333333,0,12,0.0,0,102.5,108.0
+two_of_three_c4_plus_loop,9,12,0.75,0,12,0.0,7,3.7777777777777777,0

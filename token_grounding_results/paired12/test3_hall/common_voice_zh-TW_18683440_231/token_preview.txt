@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_18683440_231
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_18683440_231.wav
+Baseline exact match: True
+Audio duration: 28.456s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+異形大圍巨星,大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍巨星,巨星大圍�
+
+First 30 content tokens:
+000 '�'              logp=-3.8099 peak=0.32s expected=5.05s dtw=0.12s entropy=0.5988
+001 '�'              logp=-0.0146 peak=0.30s expected=6.55s dtw=0.32s entropy=0.5703
+002 '形'              logp=-0.5923 peak=0.48s expected=5.45s dtw=0.48s entropy=0.5833
+003 '大'              logp=-1.9732 peak=0.74s expected=3.94s dtw=0.68s entropy=0.4772
+004 '�'              logp=-2.3557 peak=0.86s expected=4.05s dtw=0.84s entropy=0.4769
+005 '�'              logp=-1.1701 peak=0.86s expected=7.48s dtw=0.96s entropy=0.5682
+006 '�'              logp=-1.7910 peak=0.98s expected=6.84s dtw=1.08s entropy=0.6499
+007 '�'              logp=-0.4793 peak=1.12s expected=7.47s dtw=1.16s entropy=0.6196
+008 '星'              logp=-0.3863 peak=1.12s expected=6.67s dtw=1.40s entropy=0.6550
+009 ','              logp=-2.0512 peak=1.96s expected=4.52s dtw=1.68s entropy=0.5655
+010 '大'              logp=-2.5007 peak=1.96s expected=3.82s dtw=1.88s entropy=0.5202
+011 '�'              logp=-0.7015 peak=2.10s expected=5.69s dtw=2.06s entropy=0.5237
+012 '�'              logp=-0.0029 peak=2.10s expected=8.68s dtw=2.16s entropy=0.6061
+013 '�'              logp=-0.0053 peak=2.28s expected=7.03s dtw=2.24s entropy=0.5740
+014 '�'              logp=-0.0038 peak=2.30s expected=8.39s dtw=2.34s entropy=0.5933
+015 '星'              logp=-0.0033 peak=2.38s expected=8.27s dtw=2.38s entropy=0.7078
+016 ','              logp=-1.3583 peak=2.40s expected=5.48s dtw=2.40s entropy=0.6571
+017 '�'              logp=-1.7128 peak=3.22s expected=5.04s dtw=2.44s entropy=0.6625
+018 '�'              logp=-0.0064 peak=3.00s expected=7.55s dtw=2.46s entropy=0.6647
+019 '星'              logp=-0.0072 peak=3.32s expected=8.03s dtw=2.48s entropy=0.6959
+020 '大'              logp=-0.8881 peak=3.20s expected=7.30s dtw=2.50s entropy=0.6793
+021 '�'              logp=-0.0307 peak=2.46s expected=9.74s dtw=2.52s entropy=0.7481
+022 '�'              logp=-0.0036 peak=2.60s expected=10.05s dtw=2.54s entropy=0.7032
+023 '�'              logp=-0.0248 peak=2.60s expected=9.18s dtw=2.56s entropy=0.7386
+024 '�'              logp=-0.0007 peak=2.66s expected=8.84s dtw=2.84s entropy=0.6696
+025 '星'              logp=-0.0013 peak=3.32s expected=8.63s dtw=3.08s entropy=0.7268
+026 ','              logp=-0.4592 peak=3.20s expected=6.40s dtw=3.12s entropy=0.6420
+027 '�'              logp=-0.0689 peak=3.20s expected=6.09s dtw=3.20s entropy=0.6179
+028 '�'              logp=-0.0029 peak=3.22s expected=7.93s dtw=3.28s entropy=0.6532
+029 '星'              logp=-0.0009 peak=3.32s expected=9.03s dtw=3.36s entropy=0.7030
+
+Last 30 content tokens:
+414 '�'              logp=-0.0008 peak=5.32s expected=14.18s dtw=27.82s entropy=0.6669
+415 '星'              logp=-0.0012 peak=5.32s expected=14.33s dtw=27.84s entropy=0.7070
+416 ','              logp=-0.4568 peak=5.32s expected=13.85s dtw=27.86s entropy=0.7116
+417 '�'              logp=-0.0034 peak=5.32s expected=14.22s dtw=27.88s entropy=0.6709
+418 '�'              logp=-0.0006 peak=5.32s expected=14.73s dtw=27.90s entropy=0.7099
+419 '星'              logp=-0.0014 peak=5.32s expected=14.46s dtw=27.92s entropy=0.7012
+420 '大'              logp=-0.0084 peak=5.32s expected=13.81s dtw=27.94s entropy=0.6593
+421 '�'              logp=-0.0006 peak=5.32s expected=14.06s dtw=27.96s entropy=0.6456
+422 '�'              logp=-0.0004 peak=5.32s expected=14.44s dtw=27.98s entropy=0.6252
+423 '�'              logp=-0.0013 peak=5.32s expected=14.11s dtw=28.00s entropy=0.6715
+424 '�'              logp=-0.0009 peak=5.32s expected=14.14s dtw=28.02s entropy=0.6654
+425 '星'              logp=-0.0011 peak=5.32s expected=14.31s dtw=28.04s entropy=0.7051
+426 ','              logp=-0.4504 peak=5.32s expected=13.77s dtw=28.08s entropy=0.7040
+427 '�'              logp=-0.0030 peak=5.32s expected=14.12s dtw=28.10s entropy=0.6670
+428 '�'              logp=-0.0006 peak=5.32s expected=14.61s dtw=28.12s entropy=0.7074
+429 '星'              logp=-0.0017 peak=5.32s expected=14.41s dtw=28.16s entropy=0.6949
+430 '大'              logp=-0.0108 peak=5.32s expected=13.77s dtw=28.18s entropy=0.6550
+431 '�'              logp=-0.0006 peak=5.32s expected=14.01s dtw=28.20s entropy=0.6384
+432 '�'              logp=-0.0005 peak=5.32s expected=14.38s dtw=28.22s entropy=0.6223
+433 '�'              logp=-0.0012 peak=5.32s expected=14.08s dtw=28.24s entropy=0.6606
+434 '�'              logp=-0.0013 peak=5.32s expected=14.02s dtw=28.26s entropy=0.6632
+435 '星'              logp=-0.0010 peak=5.32s expected=14.26s dtw=28.28s entropy=0.7012
+436 ','              logp=-0.3948 peak=5.32s expected=13.74s dtw=28.30s entropy=0.7076
+437 '�'              logp=-0.0037 peak=5.32s expected=14.08s dtw=28.32s entropy=0.6667
+438 '�'              logp=-0.0006 peak=5.32s expected=14.50s dtw=28.34s entropy=0.7054
+439 '星'              logp=-0.0016 peak=5.32s expected=14.26s dtw=28.36s entropy=0.6915
+440 '大'              logp=-0.0097 peak=5.32s expected=13.67s dtw=28.38s entropy=0.6502
+441 '�'              logp=-0.0005 peak=5.32s expected=13.83s dtw=28.40s entropy=0.6384
+442 '�'              logp=-0.0005 peak=5.32s expected=14.32s dtw=28.42s entropy=0.6215
+443 '�'              logp=-0.0011 peak=5.32s expected=14.02s dtw=28.44s entropy=0.6583

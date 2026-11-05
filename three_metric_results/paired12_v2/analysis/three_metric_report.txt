@@ -1,0 +1,31 @@
+Three-metric token-audio evidence analysis
+========================================================================================
+
+Global thresholds from Test1 clean windows
+----------------------------------------------------------------------------------------
+Clean windows                  : 725
+Low duration threshold         : 1.208658
+High token confidence threshold: 0.982695
+Low alignment threshold        : 0.349039
+
+Group comparison (mean of per-case means)
+----------------------------------------------------------------------------------------
+test1_clean            duration_span_s          mean=2.200176 median=2.143570
+test1_clean            token_confidence         mean=0.907982 median=0.905527
+test1_clean            alignment_confidence     mean=0.466856 median=0.480350
+test3_post_onset       duration_span_s          mean=1.210121 median=1.257727
+test3_post_onset       token_confidence         mean=0.959879 median=0.961103
+test3_post_onset       alignment_confidence     mean=0.083683 median=0.075667
+
+Leave-one-pair-out rule evaluation
+----------------------------------------------------------------------------------------
+two_of_three_c4                  Detected=11/12 CleanFP=1/12 Within4=2 MeanAbsError=61.45454545454545 MedianAbsError=18
+two_of_three_c6                  Detected=10/12 CleanFP=1/12 Within4=2 MeanAbsError=32.0 MedianAbsError=13.0
+all_three_c4                     Detected=4/12 CleanFP=0/12 Within4=0 MeanAbsError=102.5 MedianAbsError=108.0
+two_of_three_c4_plus_loop        Detected=9/12 CleanFP=0/12 Within4=7 MeanAbsError=3.7777777777777777 MedianAbsError=0
+
+Important interpretation
+----------------------------------------------------------------------------------------
+- Thresholds are calibrated from clean Test1 windows only.
+- Each held-out pair is evaluated using thresholds from the other clean pairs.
+- Results are preliminary paired-case evidence, not population-level validation.

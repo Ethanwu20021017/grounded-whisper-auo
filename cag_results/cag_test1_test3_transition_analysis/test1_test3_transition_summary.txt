@@ -1,0 +1,24 @@
+Test1 clean -> Test3 noisy transition analysis
+========================================================================
+Clean usable rows             : 252
+Noisy usable rows             : 252
+Paired stems                  : 252
+Stable non-hallucination      : 240
+Noise-induced hallucination   : 12
+Other transitions             : 0
+
+Frozen thresholds from hallucination vs clean test1
+top1_agreement_mean              Recall=1.0000 FPR=0.0417 Precision=0.5455 F1=0.7059 TP=12 FP=10
+noise_kl_mean                    Recall=1.0000 FPR=0.0542 Precision=0.4800 F1=0.6486 TP=12 FP=13
+noise_js_mean                    Recall=1.0000 FPR=0.0542 Precision=0.4800 F1=0.6486 TP=12 FP=13
+shift_kl_mean                    Recall=0.9167 FPR=0.0583 Precision=0.4400 F1=0.5946 TP=11 FP=14
+target_logprob_drop_mean         Recall=1.0000 FPR=0.0708 Precision=0.4138 F1=0.5854 TP=12 FP=17
+shift_js_mean                    Recall=0.9167 FPR=0.0667 Precision=0.4074 F1=0.5641 TP=11 FP=16
+cag_js_mean                      Recall=1.0000 FPR=0.0875 Precision=0.3636 F1=0.5333 TP=12 FP=21
+cag_kl_mean                      Recall=1.0000 FPR=0.1542 Precision=0.2449 F1=0.3934 TP=12 FP=37
+silence_js_mean                  Recall=1.0000 FPR=0.2083 Precision=0.1935 F1=0.3243 TP=12 FP=50
+silence_kl_mean                  Recall=1.0000 FPR=0.2208 Precision=0.1846 F1=0.3117 TP=12 FP=53
+
+Important limitation
+- Test1 與 Test3 為相同語音內容的 clean/noisy 配對，這是 noise robustness 測試，不是獨立語者泛化測試。
+- Test3 hallucination label 仍來自 output ratio > 2，不是人工 span-level 標註。

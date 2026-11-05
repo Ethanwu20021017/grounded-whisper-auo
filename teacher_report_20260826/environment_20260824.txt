@@ -1,0 +1,16 @@
+python      : 3.9.25 (main, Nov  3 2025, 22:33:05) 
+[GCC 11.2.0]
+torch       : 2.5.1
+torchaudio  : 2.5.1
+transformers: 4.44.2
+jiwer       : unknown
+cuda        : 11.8
+gpu         : NVIDIA GeForce RTX 4090
+model name/path : openai/whisper-small
+model type      : whisper
+model commit    : 973afd24965f72e36ca33b3055d56a652f456b4d
+architectures   : ['WhisperForConditionalGeneration']
+model name/path : openai/whisper-small
+model commit    : 973afd24965f72e36ca33b3055d56a652f456b4d
+cached config   : /mnt/usr1/ethan1017/hf_cache/hub/models--openai--whisper-small/snapshots/973afd24965f72e36ca33b3055d56a652f456b4d/config.json
+snapshot        : 973afd24965f72e36ca33b3055d56a652f456b4d

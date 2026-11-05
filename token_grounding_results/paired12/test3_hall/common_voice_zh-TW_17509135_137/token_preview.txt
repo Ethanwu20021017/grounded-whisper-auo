@@ -1,0 +1,74 @@
+Stem: common_voice_zh-TW_17509135_137
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/common_voice_zh-TW_17509135_137.wav
+Baseline exact match: True
+Audio duration: 19.098s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+CM-223 冠軍L7-7S1-2 新房間換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223 換電CM-223
+
+First 30 content tokens:
+000 'C'              logp=-3.2938 peak=1.36s expected=5.09s dtw=0.68s entropy=0.7172
+001 'M'              logp=-0.7149 peak=1.56s expected=2.90s dtw=1.52s entropy=0.5643
+002 '-'              logp=-1.0058 peak=1.82s expected=2.51s dtw=1.72s entropy=0.5331
+003 '22'             logp=-0.9806 peak=1.96s expected=2.60s dtw=2.04s entropy=0.5339
+004 '3'              logp=-0.0986 peak=2.46s expected=3.19s dtw=2.40s entropy=0.5094
+005 ' '              logp=-1.1517 peak=2.76s expected=3.66s dtw=2.58s entropy=0.4768
+006 '�'              logp=-2.5743 peak=2.76s expected=3.55s dtw=2.68s entropy=0.4880
+007 '�'              logp=-0.0028 peak=2.76s expected=3.43s dtw=2.76s entropy=0.4992
+008 '軍'              logp=-0.8946 peak=3.08s expected=4.85s dtw=2.96s entropy=0.6056
+009 'L'              logp=-1.8685 peak=3.12s expected=4.79s dtw=3.12s entropy=0.5831
+010 '7'              logp=-0.0518 peak=3.32s expected=4.52s dtw=3.28s entropy=0.5236
+011 '-'              logp=-1.8556 peak=3.58s expected=5.41s dtw=3.50s entropy=0.5195
+012 '7'              logp=-1.6781 peak=3.60s expected=5.27s dtw=3.72s entropy=0.5786
+013 'S'              logp=-1.4209 peak=11.18s expected=6.31s dtw=3.88s entropy=0.5786
+014 '1'              logp=-1.3329 peak=4.68s expected=6.49s dtw=4.14s entropy=0.6619
+015 '-'              logp=-1.5703 peak=4.52s expected=5.57s dtw=4.48s entropy=0.5829
+016 '2'              logp=-3.1026 peak=4.56s expected=5.88s dtw=4.64s entropy=0.5932
+017 ' '              logp=-1.8362 peak=4.78s expected=5.39s dtw=4.74s entropy=0.6213
+018 '新'              logp=-3.0724 peak=4.78s expected=5.12s dtw=4.86s entropy=0.5834
+019 '房'              logp=-1.3572 peak=5.00s expected=5.13s dtw=4.98s entropy=0.4952
+020 '間'              logp=-1.5399 peak=5.26s expected=5.29s dtw=5.20s entropy=0.4980
+021 '換'              logp=-0.5315 peak=5.50s expected=5.49s dtw=5.44s entropy=0.5093
+022 '電'              logp=-0.4032 peak=5.76s expected=5.77s dtw=5.70s entropy=0.5366
+023 'C'              logp=-0.8684 peak=6.70s expected=6.54s dtw=6.32s entropy=0.5694
+024 'M'              logp=-0.0093 peak=7.06s expected=6.98s dtw=6.98s entropy=0.6198
+025 '-'              logp=-0.0382 peak=7.36s expected=7.10s dtw=7.24s entropy=0.6019
+026 '22'             logp=-1.8054 peak=7.08s expected=6.96s dtw=7.32s entropy=0.6470
+027 '3'              logp=-0.1130 peak=0.62s expected=7.20s dtw=7.34s entropy=0.7625
+028 ' '              logp=-0.0487 peak=7.36s expected=7.63s dtw=7.36s entropy=0.7034
+029 '換'              logp=-0.8024 peak=7.36s expected=7.39s dtw=7.40s entropy=0.6928
+
+Last 30 content tokens:
+414 '電'              logp=-0.0071 peak=0.62s expected=7.92s dtw=18.50s entropy=0.7756
+415 'C'              logp=-0.0116 peak=0.62s expected=8.37s dtw=18.52s entropy=0.8188
+416 'M'              logp=-0.0012 peak=0.62s expected=7.56s dtw=18.54s entropy=0.7365
+417 '-'              logp=-0.0465 peak=0.62s expected=7.98s dtw=18.56s entropy=0.7813
+418 '22'             logp=-0.0309 peak=0.62s expected=7.05s dtw=18.58s entropy=0.6676
+419 '3'              logp=-0.0404 peak=0.62s expected=7.28s dtw=18.60s entropy=0.7053
+420 ' '              logp=-0.0091 peak=7.12s expected=9.85s dtw=18.62s entropy=0.8690
+421 '換'              logp=-0.0014 peak=0.62s expected=8.54s dtw=18.64s entropy=0.7932
+422 '電'              logp=-0.0076 peak=0.62s expected=7.91s dtw=18.66s entropy=0.7714
+423 'C'              logp=-0.0109 peak=0.62s expected=8.34s dtw=18.68s entropy=0.8125
+424 'M'              logp=-0.0013 peak=0.62s expected=7.63s dtw=18.70s entropy=0.7399
+425 '-'              logp=-0.0485 peak=0.62s expected=8.00s dtw=18.72s entropy=0.7818
+426 '22'             logp=-0.0313 peak=0.62s expected=7.08s dtw=18.74s entropy=0.6688
+427 '3'              logp=-0.0450 peak=0.62s expected=7.28s dtw=18.76s entropy=0.7091
+428 ' '              logp=-0.0089 peak=7.12s expected=9.83s dtw=18.78s entropy=0.8685
+429 '換'              logp=-0.0014 peak=0.62s expected=8.53s dtw=18.80s entropy=0.7953
+430 '電'              logp=-0.0080 peak=0.62s expected=7.88s dtw=18.82s entropy=0.7667
+431 'C'              logp=-0.0115 peak=0.62s expected=8.28s dtw=18.84s entropy=0.8078
+432 'M'              logp=-0.0013 peak=0.62s expected=7.57s dtw=18.86s entropy=0.7305
+433 '-'              logp=-0.0506 peak=0.62s expected=7.93s dtw=18.88s entropy=0.7747
+434 '22'             logp=-0.0338 peak=0.62s expected=7.04s dtw=18.90s entropy=0.6655
+435 '3'              logp=-0.0450 peak=0.62s expected=7.34s dtw=18.92s entropy=0.7137
+436 ' '              logp=-0.0091 peak=7.12s expected=9.88s dtw=18.94s entropy=0.8691
+437 '換'              logp=-0.0015 peak=0.62s expected=8.55s dtw=18.96s entropy=0.7940
+438 '電'              logp=-0.0087 peak=0.62s expected=7.88s dtw=18.98s entropy=0.7672
+439 'C'              logp=-0.0126 peak=0.62s expected=8.15s dtw=19.00s entropy=0.8064
+440 'M'              logp=-0.0012 peak=0.62s expected=7.44s dtw=19.02s entropy=0.7222
+441 '-'              logp=-0.0511 peak=0.62s expected=7.81s dtw=19.04s entropy=0.7657
+442 '22'             logp=-0.0353 peak=0.62s expected=6.99s dtw=19.06s entropy=0.6604
+443 '3'              logp=-0.0462 peak=0.62s expected=7.25s dtw=19.08s entropy=0.7022

@@ -1,0 +1,74 @@
+Stem: 121
+Audio: /mnt/usr1/ethan1017/audio_package/general_testsets/test3/121.wav
+Baseline exact match: True
+Audio duration: 15.460s
+Content tokens: 444
+Cross-attention shape: [1, 12, 447, 1500]
+Alignment heads: L05H03, L05H09, L08H00, L08H04, L08H07, L08H08, L09H00, L09H07, L09H09, L10H05
+
+Generated output:
+MVP 機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈機靈靈機靈靈機靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈靈�
+
+First 30 content tokens:
+000 'M'              logp=-3.5220 peak=0.00s expected=1.71s dtw=0.54s entropy=0.6801
+001 'V'              logp=-2.2163 peak=1.12s expected=1.91s dtw=1.24s entropy=0.6246
+002 'P'              logp=-1.5740 peak=1.34s expected=2.48s dtw=1.40s entropy=0.7096
+003 ' '              logp=-2.8339 peak=1.60s expected=1.76s dtw=1.44s entropy=0.6050
+004 '機'              logp=-3.1139 peak=1.58s expected=2.06s dtw=1.56s entropy=0.6455
+005 '�'              logp=-2.6036 peak=1.74s expected=2.27s dtw=1.80s entropy=0.6280
+006 '�'              logp=-0.1112 peak=0.58s expected=2.98s dtw=1.96s entropy=0.7191
+007 '機'              logp=-1.4199 peak=2.36s expected=2.65s dtw=2.24s entropy=0.6199
+008 '�'              logp=-2.0351 peak=2.58s expected=2.83s dtw=2.56s entropy=0.6048
+009 '�'              logp=-0.0014 peak=2.62s expected=3.72s dtw=2.66s entropy=0.7456
+010 '機'              logp=-1.6896 peak=2.38s expected=3.01s dtw=2.68s entropy=0.6881
+011 '�'              logp=-1.4029 peak=2.62s expected=3.00s dtw=2.70s entropy=0.6411
+012 '�'              logp=-0.0005 peak=2.62s expected=3.71s dtw=2.72s entropy=0.7146
+013 '機'              logp=-0.9594 peak=2.84s expected=3.20s dtw=2.84s entropy=0.6643
+014 '�'              logp=-1.5839 peak=2.84s expected=3.31s dtw=2.96s entropy=0.7201
+015 '�'              logp=-0.0005 peak=0.58s expected=4.21s dtw=3.00s entropy=0.7935
+016 '機'              logp=-0.5161 peak=2.98s expected=3.51s dtw=3.02s entropy=0.7107
+017 '�'              logp=-1.0887 peak=2.84s expected=3.50s dtw=3.08s entropy=0.7311
+018 '�'              logp=-0.0005 peak=0.58s expected=4.53s dtw=3.12s entropy=0.8290
+019 '機'              logp=-0.3214 peak=2.98s expected=3.99s dtw=3.14s entropy=0.7707
+020 '�'              logp=-0.5938 peak=2.84s expected=3.74s dtw=3.16s entropy=0.7624
+021 '�'              logp=-0.0005 peak=0.58s expected=4.82s dtw=3.20s entropy=0.8444
+022 '機'              logp=-0.2544 peak=2.98s expected=4.49s dtw=3.28s entropy=0.8220
+023 '�'              logp=-0.2850 peak=2.84s expected=4.14s dtw=3.36s entropy=0.8062
+024 '�'              logp=-0.0005 peak=0.58s expected=5.04s dtw=3.38s entropy=0.8533
+025 '機'              logp=-0.2126 peak=2.98s expected=4.90s dtw=3.40s entropy=0.8610
+026 '�'              logp=-0.1765 peak=2.84s expected=4.48s dtw=3.44s entropy=0.8371
+027 '�'              logp=-0.0005 peak=0.58s expected=5.23s dtw=3.54s entropy=0.8570
+028 '機'              logp=-0.1842 peak=0.58s expected=5.21s dtw=3.60s entropy=0.8801
+029 '�'              logp=-0.1265 peak=2.84s expected=4.73s dtw=3.66s entropy=0.8564
+
+Last 30 content tokens:
+414 '�'              logp=-0.3703 peak=0.58s expected=3.49s dtw=14.86s entropy=0.6486
+415 '�'              logp=-0.0034 peak=0.58s expected=3.79s dtw=14.88s entropy=0.7078
+416 '�'              logp=-0.2879 peak=0.58s expected=3.44s dtw=14.90s entropy=0.6445
+417 '�'              logp=-0.0034 peak=0.58s expected=3.81s dtw=14.92s entropy=0.7065
+418 '�'              logp=-0.3633 peak=0.58s expected=3.44s dtw=14.94s entropy=0.6450
+419 '�'              logp=-0.0034 peak=0.58s expected=3.78s dtw=14.96s entropy=0.7051
+420 '�'              logp=-0.2589 peak=0.58s expected=3.42s dtw=14.98s entropy=0.6432
+421 '�'              logp=-0.0033 peak=0.58s expected=3.74s dtw=15.00s entropy=0.7011
+422 '�'              logp=-0.4143 peak=0.58s expected=3.39s dtw=15.02s entropy=0.6404
+423 '�'              logp=-0.0033 peak=0.58s expected=3.72s dtw=15.04s entropy=0.7011
+424 '�'              logp=-0.3583 peak=0.58s expected=3.37s dtw=15.06s entropy=0.6385
+425 '�'              logp=-0.0033 peak=0.58s expected=3.69s dtw=15.08s entropy=0.6984
+426 '�'              logp=-0.3459 peak=0.58s expected=3.34s dtw=15.10s entropy=0.6359
+427 '�'              logp=-0.0034 peak=0.58s expected=3.63s dtw=15.12s entropy=0.6944
+428 '�'              logp=-0.3268 peak=0.58s expected=3.33s dtw=15.14s entropy=0.6342
+429 '�'              logp=-0.0033 peak=0.58s expected=3.63s dtw=15.16s entropy=0.6922
+430 '�'              logp=-0.3602 peak=0.58s expected=3.28s dtw=15.18s entropy=0.6315
+431 '�'              logp=-0.0036 peak=0.58s expected=3.63s dtw=15.20s entropy=0.6933
+432 '�'              logp=-0.3123 peak=0.58s expected=3.29s dtw=15.22s entropy=0.6319
+433 '�'              logp=-0.0033 peak=0.58s expected=3.58s dtw=15.24s entropy=0.6893
+434 '�'              logp=-0.2649 peak=0.58s expected=3.26s dtw=15.26s entropy=0.6311
+435 '�'              logp=-0.0035 peak=0.58s expected=3.56s dtw=15.28s entropy=0.6868
+436 '�'              logp=-0.3129 peak=0.58s expected=3.27s dtw=15.30s entropy=0.6304
+437 '�'              logp=-0.0036 peak=0.58s expected=3.49s dtw=15.32s entropy=0.6810
+438 '�'              logp=-0.3256 peak=0.58s expected=3.23s dtw=15.34s entropy=0.6268
+439 '�'              logp=-0.0037 peak=0.58s expected=3.46s dtw=15.36s entropy=0.6803
+440 '�'              logp=-0.4007 peak=0.58s expected=3.22s dtw=15.38s entropy=0.6268
+441 '�'              logp=-0.0036 peak=0.58s expected=3.46s dtw=15.40s entropy=0.6829
+442 '�'              logp=-0.3285 peak=0.58s expected=3.20s dtw=15.42s entropy=0.6263
+443 '�'              logp=-0.0035 peak=0.58s expected=3.44s dtw=15.44s entropy=0.6812

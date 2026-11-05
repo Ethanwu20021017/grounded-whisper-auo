@@ -1,0 +1,252 @@
+101.wav STO 400 Force RAN 設 定 為 80 - 50 而 STO 600 設 定 為 40 - 30 以 修 正 STO 600 參 數 為 80 - 50 與 STO 400 一 致 請 日 版 人 員 監 控 濃 度 變 化
+104.wav P & 期 間 DIW RINZ Chamber 之 Roller 未 旋 轉 檢 查 發 現 皮 帶 齒 輪 固 定 螺 絲 脫 落 導 致 Roller 無 法 運 轉 已 將 螺 絲 鎖 緊 後 恢 復 正 常 請 夜 班 人 員 留 意 監 控
+105.wav 今 日 PMSTO 600 及 MFG PEP 4 生 產 作 業 調 整 STO 400 Full Strain 參 數 由 80 到 50 變 更 為 40 到 30 依 需 連 續 處 理 PEP 4 PEP 4 生 產 完 成 後 以 將 Full Strain 參 數 恢 復 至 80 到 50
+11.wav DB 的 溫 控 設 備 景 惡 和 景 三 檢 測 確 認 狀 態 良 好
+113.wav 檢 測 WTO 100 KVC 設 備 Etec Earth Spread Flow 偏 低 以 更 換 過 濾 器 質 Tank A 並 充 洗 流 量 恢 復 正 常
+115.wav STO 200 周 邊 正 常 原 因 WTO 200 particle 測 試 通 過 已 完 成 PND 決 策 Dry Air 清 洗 槽
+117.wav 運 行 測 試 P 次 正 常 已 釋 出 生 產 物 料 TF - Limorg - P 4004 因 無 報 廢 記 錄 請 DNS 確 認 SHOT 開 關 錯 誤 代 碼 未 顯 示 原 因 警 報 僅 顯 示 SBSTR . WTG 而 無 SHOT 警 報 信 息
+121.wav IN - AC 1000 今 日 無 法 執 行 控 酸 測 試 原 因 為 消 酸 緩 衝 槽 Burfer Tank 上 端 密 封 不 良 導 致 消 酸 混 氣 以 通 知 廠 商 重 新 密 封 緩 存 槽 後 再 進 行 控 酸 操 作
+122.wav 運 行 當 名 程 序 時 發 生 H 2 傳 輸 錯 誤 Transfer Aero 檢 查 顯 示 基 板 在 H 2 階 段 應 傳 送 至 H 3 但 基 板 呈 現 旋 轉 狀 態 此 異 常 導 致 前 端 撰 擊 到 H 3 造 成 破 片 進 一 步 檢 查 發 現 H 2 導 引 輪 該 弱 了 螺 絲 鬆 脫 引 起 導 引 輪 位 移 致 使 基 板 旋 轉
+130.wav ANAC 100 控 酸 結 果 善 未 達 標 將 於 明 日 繼 續 控 酸 監 測
+132.wav WMA 300 tank 2 B 零 酸 濃 度 持 續 下 降 12 月 1 日 40 次 測 量 濃 度 僅 剩 69 . 60 % 以 排 空 更 換 新 酸 並 處 理 13500 片 產 品 ANAC 分 析 濃 度 記 錄 Tank EB 1 . 80 % 8 . 90 % 70 . 60 % Tank 2 B 1 . 89 % 9 . 17 % 69 . 60 %
+134.wav SKAP Ionizer Burr 30 LOT 請 設 備 工 程 師 處 理 Ionizer Burr 恢 復 視 儀 CDA 法 門 調 整 後 將 通 知 值 班 工 程 師 請 特 別 注 意
+135.wav 今 日 執 行 食 品 級 淋 酸 測 試 共 6 批 次 所 有 批 次 已 完 成 運 行 首 3 批 次 已 復 機 檢 查 請 小 夜 班 確 認
+141.wav 以 開 立 ECS 單 要 求 製 造 部 門 每 日 提 供 兩 批 PEP 2 產 品 至 MOR 200 進 行 監 控 使 用 RESIP 17 M 19104 P 2 I - Dirty 請 值 班 人 員 關 注 此 事 項 今 日 已 掃 秒 一 批 請 發 現 掃 量 疑 似 Particle Robot 未 檢 測 到 Dirty 請 明 日 值 班 人 員 持 續 追 蹤
+144.wav 請 技 術 人 員 前 進 更 換 pump 待 維 修 設 備 目 前 放 置 於 S 70 後 方 請 確 認 出 廠 維 修 日 期 即 是 否 需 轉 移 至 sub - fab 區 域 設 備 尋 檢 時 請 特 別 注 意 pump 馬 達 中 間 成 都 是 否 有 一 起 洩 漏 情 況
+17.wav RG 的 空 調 機 僅 2 人 的 僅 5 循 璀 確 認 無 漏 水
+2.wav ERUBS 的 Norwen View 更 換 確 認 真 空 無 異 常
+20.wav KP 的 空 調 機 警 二 漢 警 罷 訊 件 確 認 無 漏 水
+21.wav GIS 的 空 調 器 僅 5 A 的 僅 9 循 簡 確 認 無 漏 水
+22.wav LB 的 空 調 機 景 氣 M 的 緊 實 尋 減 確 認 無 漏 嘴
+25.wav CX 的 空 調 機 警 器 員 的 警 示 訊 件 確 認 無 漏 嘴
+26.wav 手 動 Puller Shunt 的 V 2405 BT 02 換 線 以 更 換 Major 並 進 行 LCD 校 正 調 整 精 度 確 認 PASS
+3.wav DPIC 95 進 行 HP 節 能 以 通 知 廠 物 降 轉 ACU
+30.wav LOH repair 的 S 600 帳 號 及 密 碼 問 題 確 認 附 用 舊 帳 號 和 密 碼 問 題 解 決
+31.wav PCB 光 纖 箱 的 D 085 WR 702 同 點 復 判 製 造 感 出 貨 五 片 畫 劑 BSX 3 模 以 Dispatch 出 貨
+35.wav HNPC 56 的 V 208 PTN 03 R 側 開 線 重 新 斷 線 後 pass 確 認 B 書 磨 面 ACF 和 3 T 3 C 均 正 常
+36.wav SPIC 87 的 D - 2002 EAN 05 發 現 不 明 亮 點 確 認 每 片 都 有 以 通 知 整 合 值 班 無 常 或 可 留 以 全 數 投 入
+37.wav SRAP Hano Detector 的 皮 帶 鍛 鍊 已 從 備 品 機 更 換 T 7 - 1800 型 號 皮 帶 測 試 OK
+39.wav NPIC 92 的 VLDPOT 3 破 片 TF 確 認 第 19 片 基 板 破 損 導 致 異 常 已 清 潔 檢 查 並 恢 復 正 常 運 轉
+42.wav DPIC 97 的 CC D 3 無 畫 面 確 認 是 Camera 2 控 制 器 問 題 以 更 換 提 供 測 試 OK 畫 面 不 再 閃 爍
+common_voice_zh-TW_17370124_220.wav DB 的 冷 卻 氣 勤 二 合 緊 SALIN 進 行 循 環 確 認 無 漏 手 藝
+common_voice_zh-TW_17370450_260.wav GM - J 23 Grading 的 XPL 48 XX Transfer Error 確 認 PTZ 47 正 常 換 了 第 三 次 控 制 器 建 入 版 纔 可 正 常 動 動 生 產 模 式 觀 察 三 片 傳 遍 無 異 常
+common_voice_zh-TW_17370548_228.wav MVDK 72 的 H 2 - 31 LTN 03 首 選 後 驗 版 昨 晚 Y 標 記 無 染 經 ACF 檢 想 確 認 YT 號 不 可 見
+common_voice_zh-TW_17371815_137.wav 開 啟 的 空 調 機 警 2 按 警 8 尋 檢 確 認 無 漏 水
+common_voice_zh-TW_17371934_136.wav SR - 34 機 臺 建 立 S 287 HJ 05 中 切 小 料 Procedure 名 稱 S 287 HJ 05 NL 0 號 F 2 可 自 動 切 割 無 P 1 模 傲 邊 流 肉 各 外 推 850 耳 無
+common_voice_zh-TW_17372401_128.wav GIS 的 空 調 基 金 物 N 警 久 尋 檢 確 認 無 漏 水
+common_voice_zh-TW_17373382_225.wav DPIC 95 的 UV 2 A Purefire 漏 氣 以 更 換 備 品 並 確 認 無 漏 氣 英 無 庫 存 已 請 購 買 三 個 備 品
+common_voice_zh-TW_17376303_3.wav 今 日 執 行 食 品 及 03 特 使 共 6 批 次 所 有 批 次 已 完 成 運 行 首 三 批 次 易 富 基 檢 查 請 小 葉 班 確 認
+common_voice_zh-TW_17376318_229.wav GC 的 空 調 機 僅 僅 實 詢 減 確 認 無 漏 水
+common_voice_zh-TW_17376636_191.wav KDH 62 Cleaner 的 Exit Conveyer Substrate Over run 調 整 QJX 184103 位 置 後 BWS 95 Run OK 持 續 觀 察
+common_voice_zh-TW_17376962_100.wav Portico 檢 測 數 值 前 次 數 值 177 本 次 數 值 942 客 戶 規 格 值 330 目 前 已 指 示 作 業 人 員 已 Orbat 掃 描 腎 上 P 4 A A 0415835 BB 6 K 700 A 0213835 BB 64700 A 0274835 BB 6 L 300
+common_voice_zh-TW_17377855_194.wav DB 的 空 氣 處 理 激 進 二 按 鍵 三 尋 解 確 然 效 能 穩 定
+common_voice_zh-TW_17377973_272.wav G 2 3 grinding HPL 34 換 線 597 × 597 更 換 ctm 65 並 確 認 LQC 27 XPL 48 和 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17378182_25.wav Gmj 23 grinding 機 臺 進 行 HPL 34 換 線 確 認 LQC 27 為 589 × 589 XPL 48 Racipier 為 9 FMJ 92 Racipier 為 7 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17378479_43.wav 監 察 WTOE 0 DJET 高 壓 力 規 格 確 認 無 需 更 換 過 濾 期 一
+common_voice_zh-TW_17379225_113.wav NPS 320 警 號 XW 2 - 5 Calibrating Move Error 基 準 4 手 動 確 認 三 次 而 無 變 動 拔 片 染 瓶 後 可 操 作 遠 點 復 歸 後 生 產 觀 察 無 片 無 異 常
+common_voice_zh-TW_17380009_60.wav MPIC 730 KH 095 FBT 09 說 模 擬 Surface Differt TFT 精 確 認 屁 股 磨 面 無 異 常 以 擦 拭 刮 刀 並 拍 除 臺 幣 STDF 鏟 珠 片 頂
+common_voice_zh-TW_17380167_45.wav TC 的 空 調 機 僅 是 按 緊 六 尋 檢 確 認 無 漏 水
+common_voice_zh-TW_17380360_3.wav 10 品 結 林 酸 實 驗 物 料 P 1 P 一 共 3 P 4 AA 02449 U 5 BB 6 D 800 A 02629 U 5 BB 6 D 700 A 02919 U 5 BB 6 D 900 已 到 站 預 計 週 三 進 行 實 驗
+common_voice_zh-TW_17380572_77.wav SGPE 5 的 ETW 34 CF 1 片 一 長 確 認 BPC - 72 W error 不 賬 後 發 ITO 83 GBB 2 E 不 20 片 YZM 46 確 認 OK 點 拼 下 的 CF 報 廢
+common_voice_zh-TW_17380587_235.wav H 四 flick sensor 運 作 一 堂 導 致 ETCH . 4 SBS 3 R . Remain 清 潔 sensor 後 恢 復 運 作 CVE - EG Filter 有 微 省 現 象 請 日 班 人 員 留 意 與 調 整 sensor 敏 感 度
+common_voice_zh-TW_17380818_55.wav KV 的 空 調 機 頸 2 M 頸 8 X 件 確 認 無 漏 水
+common_voice_zh-TW_17381209_62.wav DB 的 空 氣 調 節 器 錦 2 & 的 錦 3 運 行 檢 測 確 認 系 統 完 好
+common_voice_zh-TW_17381896_87.wav 手 動 Puller 型 的 V 2405 BT 02 換 線 以 更 換 貓 久 並 進 行 LSED 校 正 調 整 精 度 確 認 PASS
+common_voice_zh-TW_17382555_255.wav 回 入 鼻 炎 3 進 行 Module 貼 付 確 認 真 空 無 異 常
+common_voice_zh-TW_17382555_32.wav RG 10 執 行 EPA A 05269 U 5 BB 58300 WMA 300 RESHP 012 以 發 送 郵 件 通 知 製 程 部 門 執 行 該 批 次 僅 剩 此 批 次 待 書 裏
+common_voice_zh-TW_17383051_139.wav GPIC 爸 爸 在 生 產 中 發 現 SS screening 較 不 連 續 問 點 LEB 確 認 異 常 臺 腿 佈 施 自 家 造 成 已 進 行 一 無 大 謎 後 確 認 OK 並 通 知 負 責 主 管
+common_voice_zh-TW_17383313_121.wav DNPC 97 警 號 KM Sight H - 205 WTN 04 開 線 T - SHEOW 出 現 不 明 pattern 經 過 多 次 碳 板 和 中 下 T - SHEOW 確 認 最 終 目 前 確 認 OK 以 dispatch run
+common_voice_zh-TW_17383402_222.wav SGPE 5 EKW 34 CF 1 片 以 長 確 認 VPC 7 error 補 充 後 發 ITO 83 GBD 21 error 補 20 片 YZN 46 確 認 OK 疊 片 下 的 CF 爆 廢
+common_voice_zh-TW_17384011_31.wav 儒 別 3 進 行 Movie 貼 付 確 認 真 空 5 異 常
+common_voice_zh-TW_17387306_217.wav External 的 DSA 32 科 典 時 發 生 壓 力 異 常 線 上 已 自 信 處 理 完 成 但 仍 無 法 確 認 及 拍 照
+common_voice_zh-TW_17390503_164.wav NPC 97 - KD 25 DBN 04 開 線 確 認 B 書 Curing 及 細 思 碳 抓 無 效 更 換 刮 刀 並 抹 面 確 認 OK 提 示 O 有 問 題 Tin Sprayer 碳 板 3 TD 目 減 OK
+common_voice_zh-TW_17391340_8.wav 食 品 及 淋 酸 實 驗 物 料 P 1 P 一 共 3 P 次 AA 02449 U 5 BB 6 D 800 AA 02629 U 5 BB 6 D 700 AA 02919 U 5 B 6 D 900 一 刀 站 預 計 週 三 進 行 實 驗
+common_voice_zh-TW_17392270_101.wav STO - 200 周 邊 正 常 原 因 WTO - 200 Particle 測 試 通 過 已 完 成 PM BJET DRIAR 清 洗 槽
+common_voice_zh-TW_17392270_59.wav Yinux 300 濃 度 比 對 結 果 顯 示 流 酸 與 實 驗 是 測 量 差 異 不 大 助 酸 差 異 較 大 流 酸 下 限 暫 時 維 持 69 % 請 置 斑 調 降 觸 山 濃 度 並 將 流 酸 濃 度 回 調 至 70 %
+common_voice_zh-TW_17393456_252.wav GMJ 23 grinding 的 WF 67 幻 線 728 × 728 更 換 ZTM 65 確 認 LQC 27 XPL 4 和 FNJ 92 Respion 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17394995_112.wav 已 完 成 PM 玻 璃 室 Sripper Chamber U 型 轉 流 環 Luton Roller Rit D Jet 清 潔 CS 與 離 子 Bunchonizer Bot 清 潔 MQC 檢 查 結 果 正 常 DNS 出 出 HP 冷 卻 水 管 路 降 生 成 物 取 驗 廠 物 分 析 結 果 異 常 引 請 值 班 人 員 檢 查 HP 漏 水 情 況
+common_voice_zh-TW_17396928_23.wav 推 拍 185 的 UB 3 Task R 排 片 按 了 3 片 LED 並 加 註 Spec Note 後 發 生 IR Task R 異 常 排 出 後 MP 放 慢 至 42 秒
+common_voice_zh-TW_17398765_205.wav MPUF 79 的 生 產 中 UP 6 r Pod Shuttle 無 法 開 關 以 更 換 DPL 84 模 組 確 認 正 常 開 關 重 新 X 5 E port 確 認 產 出 正 常 GQ 1 37 R
+common_voice_zh-TW_17398765_97.wav DPS - C 95 的 UV 2 Air Purify 漏 氣 以 更 換 背 品 並 持 有 無 漏 氣 音 無 庫 產 已 請 購 買 三 個 背 品
+common_voice_zh-TW_17401500_14.wav 取 酸 過 程 暫 時 關 閉 Auto Prepare 功 能 取 酸 完 成 後 重 啓 Auto Prepare 初 次 運 行 時 出 現 HASBSTO . WT 區 益 場 傳 感 器 信 號 檢 查 無 益 場 原 因 調 查 中 產 品 AO A 0501875 BB 6 T 00 警 21 出 現 益 場 去 進 行 單 片 rework 處 理
+common_voice_zh-TW_17401500_2.wav NPI - C 97 - KM - SIDE - D 0 - ZO 5 K BD - 08 開 顯 T - SHOW 問 題 和 Surface Defect 問 題 金 根 換 刮 刀 後 確 認 OK 目 前 合 格 1 D - SPATCH - RUN
+common_voice_zh-TW_17402263_38.wav WTO - 200 Daily Particle NQC NG 測 的 260 億 場 請 日 版 與 TN 時 清 洗 WINZTANK
+common_voice_zh-TW_17402263_51.wav KPS 85 的 UV 3 Task Error 海 片 和 內 散 片 LED 並 加 出 Specload 或 發 生 ERR Task Error 易 散 排 除 後 MP 放 慢 距 12 秒
+common_voice_zh-TW_17402390_209.wav 10 條 G - 105 全 幅 O - Ring 適 用 於 STO AT Housing 上 以 置 放 於 STO 400 直 律 設 工 具 箱 內
+common_voice_zh-TW_17402393_270.wav 今 日 PNZ 都 600 G MFG PP 4 生 產 作 業 調 整 STO 400 FORCE Drain 參 數 由 80 到 50 變 更 為 40 到 30 音 訊 連 續 處 理 PAP 4 PAP 4 生 產 完 成 後 已 將 FORCE Drain 參 數 回 復 至 80 到 50
+common_voice_zh-TW_17402723_285.wav SDO - 200 周 邊 正 常 就 原 因 WTO - 200 particle 測 試 通 過 以 完 成 PMD - JET Dry Air 清 洗 潮
+common_voice_zh-TW_17402723_95.wav 檢 測 WTO - E 00 KPC 設 備 Edge Earth Brave Low 偏 低 以 更 換 過 綠 氣 質 Tank A 並 充 洗 流 量 恢 復 正 常
+common_voice_zh-TW_17405099_116.wav BB 的 溫 控 設 備 頂 二 M 頂 三 檢 測 確 認 狀 態 良 好
+common_voice_zh-TW_17405250_108.wav 低 幣 的 人 動 機 警 2 N 警 3 維 護 確 認 運 作 正 常
+common_voice_zh-TW_17405986_29.wav GC 的 公 挑 激 進 千 人 警 示 訊 件 學 了 五 六 選
+common_voice_zh-TW_17406878_141.wav HQ 的 拉 力 計 回 線 以 效 正 past 並 放 回 原 位
+common_voice_zh-TW_17408587_74.wav Particle 檢 測 數 值 前 次 數 值 177 本 次 數 值 942 客 戶 規 格 值 330 目 前 已 指 示 作 業 人 員 已 Orbot 掃 描 線 上 P 次 A A 04 E 5 835 BB 6 K 700 A A 0274 8358 B
+common_voice_zh-TW_17411484_104.wav TPS - E 45 的 BREEDHEAT 如 一 試 進 行 溫 暗 巡 檢 請 值 班 每 小 時 檢 查 電 控 箱 溫 碳 表 頭 確 保 數 值 正 常
+common_voice_zh-TW_17411606_133.wav WTO - 2009 期 性 維 護 完 成 以 更 換 WTO - 200 DJET DRW 0 . 1 mm 過 濾 器 一 個 即 WTO - 100 下 滑 線 S 循 環 RISC 0 . 45 mm 過 濾 器 二 個 流 量 已 恢 復 至 88
+common_voice_zh-TW_17411606_21.wav DPIC - 950 進 行 HP 接 能 以 通 知 常 務 降 轉 AC 2
+common_voice_zh-TW_17411785_146.wav WTO 200 Daily article MQC NG 特 德 260 億 場 請 日 白 於 TNC 清 洗 WINSTANK
+common_voice_zh-TW_17412033_271.wav DB 的 冷 卻 7 . 2 和 9 . 3 已 開 啟 確 認 無 漏 水
+common_voice_zh-TW_17412568_120.wav LB 的 TE 835 A 局 04 配 方 已 設 置 完 成 精 度 調 整 OK 手 動 研 磨 10 片 OK 但 無 法 Outline 投 入
+common_voice_zh-TW_17412568_149.wav WMA 400 與 STO 600 bypassionizer Bar 30 p 次 已 完 成 設 備 已 恢 復 至 sionizer Bar 開 啟 狀 態 30 p 次 批 號 已 通 過 電 子 郵 件 發 送 請 參 閱
+common_voice_zh-TW_17413557_277.wav STO 40 秒 TIC 實 驗 進 行 中 NOTI TAKE 9 U 5 BB 6100915 BB 61900 共 10 NOTS 當 前 功 佔 據 有 FUTURE HOLD 狀 態 Recipe 使 用 017 PP 1 可 使 用 設 備 STO 100 STO 400 STO 600 PP 2 可 使 用
+common_voice_zh-TW_17413557_79.wav GPEG 89 的 D 02 CAN 04 生 產 中 SIS scanning 草 道 問 點 停 線 模 板 無 義 物 再 NCU 確 認 問 點 排 除 Shortling 共 二 輸 入 片 機 排 草 道 17 片
+common_voice_zh-TW_17414174_245.wav ERA Palasin V 249 UD 08 換 線 500 x 380 更 換 Totacal Position 確 認 Pulifier Protocol 確 認 Due Protocol 確 認 單 配 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17414782_143.wav PPS 4 - 5 的 Breit - 1 4 進 行 溫 碳 羣 檢 請 值 班 每 小 時 檢 查 電 控 箱 溫 碳 表 頭 確 保 數 值 正 常
+common_voice_zh-TW_17414850_24.wav TFTPD 2 - 5 的 DC Protocol 版 本 檢 查 錯 誤 確 認 並 更 新 DC Protocol 修 改 時 間 後 問 題 解 決
+common_voice_zh-TW_17414850_44.wav Drop X 的 K 08 - 01 EA - 06 LED 手 片 減 光 元 單 NG 手 片 減 光 元 單 Pattern 三 架 總 DS Mode X 2 和 BGX 3 確 認 光 元 單 Pattern OK 以 放 行
+common_voice_zh-TW_17415048_131.wav Anac 100 以 更 換 銷 酸 換 沖 槽 待 下 批 標 準 酸 準 備
+common_voice_zh-TW_17415192_40.wav SBIC 87 的 D - 2002 - 005 發 現 不 明 亮 點 確 認 每 片 都 有 以 通 知 整 合 值 班 無 藏 或 可 留 以 圈 數 投 入
+common_voice_zh-TW_17417457_20.wav 將 流 輸 測 量 器 盤 點 單 貼 至 External 機 臺 的 SI - 1000 - 6 GSI - 1000 號 旗 艙 通 知 署 長 會 員 發 日 盤 點 後 再 可 使 用
+common_voice_zh-TW_17417560_195.wav Main 機 臺 的 LAB 循 簡 M 2 循 簡 5 億 場
+common_voice_zh-TW_17417763_70.wav MSDC 64 的 KC 2008 RTN 03 的 轍 開 線 卻 讓 C 觸 摸 面 和 3 T 3 C 正 常 ACF 有 四 顆 同 點 接 到 E 1
+common_voice_zh-TW_17419479_33.wav Marker 基 臺 進 行 W 085 M 03 Protocol 建 立 確 認 並 微 調 把 持 點 位 手 動 設 打 3 DMCID 位 置 確 認 全 數 打 到 後 Dispatch
+common_voice_zh-TW_17419542_10.wav 請 明 日 頒 主 監 控 下 P orbit sampling PEP 2 剛 阿 索 至 STO 200 設 備 IDERT 發 生 轉 換
+common_voice_zh-TW_17419934_85.wav 以 微 Polish 的 Cutting 井 號 3 FDA 攻 擊 機 臺 漏 氣 確 認 管 路 脆 化 更 換 並 接 回
+common_voice_zh-TW_17420096_119.wav ZTK 63 的 LM - P 27 Pano 撞 到 DCJ 53 SUPORT 的 盼 調 整 Z 軸 原 點 SUX 76 後 確 認 無 異 常 請 線 上 BWS 95 RUN 而 破 各 一 串 持 續 觀 察
+common_voice_zh-TW_17421108_78.wav Support Area 還 養 數 值 鋪 設 工 程 第 一 階 段 已 完 成 目 前 按 計 畫 每 4 小 時 測 量 一 次 為 例 放 置 於 WMA 100 旁 並 監 控 線 上 數 值 是 否 一 強
+common_voice_zh-TW_17421111_35.wav FL - SMB 2 的 W - 0 - 00 三 手 片 Q 而 讀 取 一 場 修 改 Curley 的 詞 標 後 確 認 可 抓 取 三 維 碼 Sorgin 拉 出 確 認 撥 片 在 範 圍 內 以 Start Run
+common_voice_zh-TW_17421207_41.wav Z - Ray Polishing 機 臺 進 行 S 2834 BT 15 . 7 換 線 確 認 Position Cleaner Handoo Particle 並 調 整 單 片 拋 光 景 度 確 認 OK
+common_voice_zh-TW_17422740_264.wav 請 技 術 人 員 提 及 更 換 Pump 待 維 修 受 備 目 前 放 置 於 STO 70 後 方 請 智 商 確 認 出 場 維 修 日 期 及 是 否 虛 轉 移 植 ZOP 5 區 域 正 被 羣 檢 時 請 特 別 注 意 Pump 馬 達 中 間 軸 程 是 否 有 液 體 洩 漏 情 況
+common_voice_zh-TW_17422740_6.wav MPIC 97 警 號 KB 039 STN 08 M 測 開 線 問 題 更 換 Pre - Sermo 聘 位 值 和 刮 刀 後 問 題 解 決 T 7 O 和 3 T 3 C 確 認 OK M 功 005 刮 刀 授 模 中
+common_voice_zh-TW_17423207_53.wav Size 134 機 臺 建 立 S 287 HJ 05 中 切 小 料 Procedure 名 稱 S 287 HJ 05 NL 編 號 F 2 可 自 動 切 割 無 P 1 模 R 編 流 露 各 外 推 85 N
+common_voice_zh-TW_17424572_24.wav Ici Rebuild - Fuji 重 新 啟 動 R 900 R 950 Cooler 3 打 開 冷 卻 睡 伐 再 入 Task
+common_voice_zh-TW_17425148_121.wav A - NAS 消 酸 濃 度 測 試 顯 示 偏 差 以 調 整 外 部 常 數 資 料 為 1 . 083 低 比 校 正 數 據 WMA 4002 B 2 . 129 . 3570 . 68 請 夜 班 比 對 校 正 後 數 值 與 實 驗 室 數 據
+common_voice_zh-TW_17425333_159.wav 許 酸 過 程 暫 時 關 閉 Auto Prepare 功 能 許 酸 完 成 後 重 啟 Auto Prepare 初 次 運 行 時 出 現 HESBSR . WTG 異 常 傳 感 器 信 號 檢 查 無 異 常 原 因 調 查 中 產 品 AA 0501875 BB 6 T 00 僅 21 出 現 異 常
+common_voice_zh-TW_17425545_93.wav PNT 間 DIW release tremble 之 路 冷 位 旋 轉 檢 查 發 現 皮 帶 齒 輪 固 定 螺 絲 脫 落 導 致 Roller 無 法 運 轉 已 將 螺 絲 鎖 緊 後 背 負 正 常 請 列 版 人 員 留 意 見 口
+common_voice_zh-TW_17425770_83.wav 假 日 期 間 落 PEP 2 R 手 站 點 使 用 Orbot 檢 測 到 I - Dirty 請 執 行 Restripper 程 序 後 再 次 使 用 Orbot 掃 描 確 認 是 否 已 清 除
+common_voice_zh-TW_17426228_263.wav Z 微 Polishing 的 S 2833 BS 05 幻 線 時 發 現 真 空 值 異 常 僅 更 換 PSS 選 後 測 試 真 空 正 常 研 磨 挑 戰 精 度 物 異 常 請 在 成 望 DV 重 置 528 x 425 Position T 4 Flang
+common_voice_zh-TW_17426348_88.wav TDF 小 光 箱 的 D 201 FBT 07 PE 同 點 14 片 復 判 通 緝 RSNT 15 D - SPATCHCREWORK 復 判 OK Q 1 確 認 是 Slide Contact
+common_voice_zh-TW_17426461_104.wav Zray Bolleyshine 機 臺 進 行 S 28 - Size BT - 1 5 . 7 換 線 確 認 Position Cleaner 和 Diaprotocol 並 調 整 單 片 拋 光 進 度 確 認 OK
+common_voice_zh-TW_17426715_42.wav TVJ 6 Emarking 的 UB 39 手 片 無 法 辨 識 確 認 TVJ 6 1 頸 234 FPB 47 檔 ZTN 65 遺 失 E - Cobi FPB 47 檔 並 從 等 手 片 確 認 TVJ 6 EOK
+common_voice_zh-TW_17426990_100.wav TAT 2 的 PE 1823 S 12 重 建 Signal 因 背 景 不 同 造 成 無 盤 以 用 放 量 產 品 重 建 Signal 測 試 OK
+common_voice_zh-TW_17426990_278.wav WTO 200 週 期 性 維 護 完 成 以 更 換 WTO 2000 DJETDIW 0 . 1 mm 過 濾 器 一 個 即 WTO 100 下 滑 線 S 循 環 令 時 期 0 . 45 mm 過 濾 器 2 個 流 量 也 恢 復 至 88
+common_voice_zh-TW_17427687_87.wav DB 的 冷 卻 器 井 而 End 景 是 循 簡 確 認 無 樓 水
+common_voice_zh-TW_17428382_258.wav Sripper Dry AK PRSR ER 2 壓 力 異 常 153 K Pa 以 調 整 至 165 K Pa 以 固 定 調 節 器 螺 絲 夜 班 人 員 請 注 意 監 控
+common_voice_zh-TW_17430020_125.wav 請 記 STL 400 執 行 Ionizer Bar Bi Path 實 驗 將 indexergionizerbar 設 定 爲 skip 共 計 執 行 20 L 以 請 專 員 記 錄 生 產 ID 並 與 完 成 後 通 知 值 班 人 員
+common_voice_zh-TW_17430073_98.wav NX 100 以 更 換 消 酸 換 沖 槽 在 下 批 標 準 算 準 備
+common_voice_zh-TW_17430156_261.wav MPP 88 的 D 076 V - 04 生 產 中 SI inspection 哨 道 桶 點 募 撿 區 發 現 義 物 停 機 模 板 確 認 桶 點 排 除 以 改 Code DPF 產 出 位 置
+common_voice_zh-TW_17430156_81.wav Zray Polishing 的 S 2929 BS 07 和 S 283 BS 10 賽 調 整 四 邊 已 出 條 S 2929 視 角 無 法 確 認 請 退 600 到 900 再 行 調 整
+common_voice_zh-TW_17431060_109.wav WTO 2020 Lin Daily Particle MQCNG 冊 得 260 億 長 請 日 班 與 PM 時 清 洗 Rans Tank
+common_voice_zh-TW_17431177_238.wav PM 期 間 DIW RINZ CHAMPORTS 是 ROLE 未 旋 轉 帽 檢 查 發 現 皮 帶 指 紋 固 定 螺 絲 脫 落 導 致 ROLE 無 法 運 轉 已 將 螺 絲 索 緊 後 恢 復 正 常 請 夜 班 人 員 留 意 監 控
+common_voice_zh-TW_17431246_123.wav 運 行 大 密 程 序 時 發 生 H 2 傳 輸 錯 誤 Transfer Error
+common_voice_zh-TW_17431246_71.wav 運 行 測 試 P 次 正 常 已 釋 出 生 產 物 料 TF Waver P 次 004 鸚 鵡 報 廢 記 錄 請 點 S 確 認 Shooter 開 關 錯 誤 代 碼 位 顯 示 原 因 警 報 警 示 SBS 3 R 電 WTG 而 無 Shooter 警 報 信 息
+common_voice_zh-TW_17432398_36.wav TVS - C 45 的 BREHIT 如 一 試 進 行 溫 碳 巡 解 請 直 班 每 小 時 檢 查 電 控 箱 溫 碳 表 頭 確 保 數 值 正 常
+common_voice_zh-TW_17433636_1.wav Z 微 Polishing 的 S 2834 HJ 04 換 線 525 x 525 首 次 放 量 以 更 換 Protocol 並 確 認 Position Purify 和 Due Protocol 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17434060_103.wav Zray Polishing V 249 D 08 換 線 500 x 380 更 換 Protocol Position 確 認 Purifier Protocol 確 認 D Protocol 確 認 單 天 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17437335_212.wav Grim J 23 觀 點 機 臺 進 行 HPL 30 方 向 線 確 認 LQC 27 為 589 x 589 xp 有 4 發 RSP 為 9 FMJ 92 RSP 為 7 單 片 眼 膜 進 步 調 整 確 認 OK
+common_voice_zh-TW_17441334_213.wav 以 完 成 RD 流 酸 貨 品 AA 0526 RESHIP 012 運 行
+common_voice_zh-TW_17445847_185.wav SPIC 8 期 的 D - 2001 N 05 發 現 不 明 亮 點 確 認 每 片 都 有 以 通 知 整 合 之 班 無 殘 貨 可 留 以 全 數 投 入
+common_voice_zh-TW_17445971_148.wav 今 日 執 行 食 品 級 03 測 試 共 6 批 次 所 有 批 次 已 完 成 運 行 首 3 批 次 已 付 基 檢 查 請 小 夜 班 確 認
+common_voice_zh-TW_17448254_77.wav DRA Polishing 的 S 2833 BS 05 換 線 時 發 現 真 空 值 異 常 金 更 換 POS I - SEN 後 測 試 真 空 正 常 頁 膜 調 整 精 度 異 常 請 再 成 望 第 一 B 重 置 528 x 425 position GVLF
+common_voice_zh-TW_17454928_10.wav Z - Ray Polishing V 249 D - 08 換 顯 500 x 380 更 換 Protocol Position 確 認 Protifier Poli Code 確 認 Due Poli Code 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17458946_144.wav ANOS 1001 更 換 銷 酸 緩 衝 槽 帶 下 批 標 準 酸 準 備
+common_voice_zh-TW_17460426_153.wav AO 分 析 已 更 換 新 NEO 化 質 玻 璃 管 並 安 裝 新 植 物 布 羅 斯 已 完 成 標 準 異 效 正 級 更 新 酸 液 將 由 夜 班 人 員 取 樣 送 實 驗 室 進 行 量 測
+common_voice_zh-TW_17468225_13.wav B 039 ST - N 08 INDPC ISU 45 片 TTF 警 號 3 烤 7 小 時 請 藉 班 協 助 取 出 馬 督 導 並 確 認 故 意 產 取 出 後 將 Fornace Office 轉 回 省 電 模 式
+common_voice_zh-TW_17468353_74.wav 可 以 疊 去 6 二 個 部 分 的 XE 空 間 配 置 Subtrate Over run 調 整 2 GX 184103 位 置 後 BWS 95 Run OK 持 續 觀 察
+common_voice_zh-TW_17468551_2.wav AA - 0447 - 21 破 損 警 16 和 警 17 MSH 已 檢 查 MULA 請 業 班 處 理 破 片 清 單 並 妥 善 保 管 物 料 負 責 人 RD 將 進 行 確 認 AA - 0447 已 完 成 運 行
+common_voice_zh-TW_17468551_284.wav Anti - Tomboy BSTO 200 有 兩 批 次 污 染 狀 況 國 事 要 求 進 行 PM 移 通 知 PM 庭 支 援 更 換 Strapper Chamber Filter 並 清 潔 chamber 請 值 班 人 員 監 控 設 備 污 染 狀 況
+common_voice_zh-TW_17469027_138.wav M 排 息 97 . KD 25 DBN 04 開 線 確 認 B - SU QRI 及 細 石 碳 抓 5 效 更 換 刮 刀 柄 磨 面 確 認 OK TCO 有 問 點 停 Spread 碳 板 3 TD 目 前 OK
+common_voice_zh-TW_17476411_251.wav 檢 查 WTO 10 DJET 高 壓 力 規 格 確 認 無 需 更 換 過 濾 器 依
+common_voice_zh-TW_17476724_236.wav 檢 測 WTO 100 K PC 設 備 HR Spray Flow 編 迪 你 更 換 過 濾 器 至 Tank - R 並 充 洗 流 量 恢 復 整 場
+common_voice_zh-TW_17478359_211.wav 檢 查 KPC 顯 示 H 2 . 5 流 量 Spreadflow 有 下 降 趨 勢 以 切 換 至 Tank B 並 使 用 3 億 充 洗 Acted Flush 後 恢 復 正 常 流 量
+common_voice_zh-TW_17479606_15.wav LH Repair 的 S 600 帳 號 及 密 碼 問 題 確 認 附 用 就 帳 號 和 密 碼 問 題 解 決
+common_voice_zh-TW_17479606_47.wav SGP 15 的 EKW 34 CF 一 片 異 常 確 認 VPC 22 W error 補 充 後 發 ITO 83 及 BDR error 補 20 片 YZM 46 確 認 OK 跌 遍 下 的 CF 報 廢
+common_voice_zh-TW_17479734_267.wav 原 始 時 願 無 料 A 0244 A 0291 陰 莖 28 PET 那 放 於 暫 停 處 理
+common_voice_zh-TW_17483960_49.wav Kpy 18 我 的 UB 3 Task Error 排 片 按 鈕 三 片 LE 並 加 註 Specno 後 發 聲 Error Task Error 一 場 排 除 後 MP 放 慢 至 42 秒
+common_voice_zh-TW_17484043_108.wav RD 需 執 行 EPA A 052 69 U 5 BB 58300 WMA 300 Recipe 012 已 發 送 郵 件 通 知 製 程 部 門 執 行 該 批 次 僅 順 此 批 次 待 處 理
+common_voice_zh-TW_17484232_107.wav GMJ 23 Gridin AUF 67 幻 線 728 x 728 N 款 ZTM 65 確 認 LQC 耳 機 XPL 48 和 FMJ 92 recipe 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17484232_7.wav VXB 72 G 臺 進 行 換 線 K 只 能 45 換 線 QVS 83 612 x 480 更 換 ZTN 65 確 認 LQC 27 XPL 48 recipe GFMJ 9 A recipe 單 片 研 磨 僅 度 調 整 確 認 OK
+common_voice_zh-TW_17490157_141.wav DB 的 空 氣 處 理 機 已 經 2 M - 3 s 確 認 效 能 穩 定
+common_voice_zh-TW_17490865_126.wav Zephyx 89 的 H 068 PUTN 03 R 側 開 線 確 認 C 書 磨 面 和 OLD 無 異 常 檢 查 精 度 按 磨 面 後 交 換 線 上
+common_voice_zh-TW_17490865_288.wav 而 去 Repair S 600 帳 號 及 密 碼 問 題 確 認 附 用 舊 帳 號 和 密 碼 問 題 解 決
+common_voice_zh-TW_17492785_83.wav MVDK 72 的 H 231 LTN 03 熟 線 後 驗 版 昨 晚 Y 標 記 無 染 經 ACF 檢 商 確 認 Y 記 號 不 可 見
+common_voice_zh-TW_17503230_16.wav JPY - 189 H 068 QTN 03 R 測 開 線 確 認 C - SU 模 面 和 OLT 5 一 場 檢 查 精 度 和 模 面 後 交 換 線 上
+common_voice_zh-TW_17507767_37.wav SWD - 76 的 RQ - 2 ETF - Z 8 3 RM 貨 中 BYT - 48 Error 經 調 整 後 印 刷 位 置 OK 10 片 NVAL 15 片 後 精 度 OK CMD - 30 有 兩 片 偏 移 但 未 改 到 MC - 57 區
+common_voice_zh-TW_17509135_137.wav GNJ 23 Grading 機 臺 進 行 PNC 83 換 線 以 更 換 ZTN 65 並 確 認 LQC 27 XP 048 Recipe GFMJ 92 Recipe 單 片 沿 沫 進 度 調 整 確 認 OK
+common_voice_zh-TW_17509135_206.wav MSDC 64 的 KC 208 RTN 03 R 側 開 線 確 認 C 書 母 面 和 3 T 3 C 正 常 ACF 有 四 顆 同 點 接 到 義 務
+common_voice_zh-TW_17511680_46.wav 說 BA 4 的 Move View 已 更 換 確 認 真 空 無 異 常
+common_voice_zh-TW_17512563_3.wav GMJ - 2 3 Griding 的 XPO 48 XZ Transfer Arrow 確 認 PTZ - 47 正 常 換 了 第 三 次 控 制 器 電 路 板 纔 可 正 常 動 動 身 材 模 式 觀 察 三 片 傳 遍 無 異 常
+common_voice_zh-TW_17514123_73.wav GNJ 23 Grading 機 臺 進 行 LPUF 67 換 線 以 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recity 及 FMJ 92 Recity 單 片 研 磨 進 度 調 整 確 認 OK
+common_voice_zh-TW_17523729_125.wav 今 日 PM - SO 600 G MFG - PE 4 生 產 作 業 調 整 STO 400 FORCE DRAIN 參 數 由 80 到 50 變 更 為 40 到 30 應 需 連 續 處 理 PPSP 4 生 產 完 成 後 以 將 FORCE DRAIN 參 數 恢 復 至 80 到 50
+common_voice_zh-TW_17527644_169.wav SI Rebuild 復 傑 重 新 啓 動 R 900 - R 950 Cooler 3 打 開 冷 卻 水 法 再 入 Task
+common_voice_zh-TW_17527671_54.wav GMJ 23 觀 點 機 臺 進 行 PNC 83 換 線 以 更 換 ZTN 6 並 確 認 LQC 27 XPL 48 recipe 及 FMJ 922 Recipe 當 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17552600_90.wav H 4 FIC Sensor 運 作 異 程 導 致 ETCH . 4 SB Extra . Remains 清 潔 Sensor 後 恢 復 運 作 CVE 支 Filter 有 維 生 現 象 請 日 班 人 員 留 意 與 調 整 Sensor 敏 感 度
+common_voice_zh-TW_17560054_7.wav NPSC 97 警 號 開 演 賽 D 095 KBD 08 臺 線 提 供 問 點 和 Surface defect 的 問 題 請 更 換 刮 刀 後 確 認 OK 入 檢 合 格 以 Dispatch Run
+common_voice_zh-TW_17580948_132.wav 確 認 ZTN 65 LQC - RTX 648 RHP 及 精 度 調 整 OK 並 進 行 清 洗 及 塞 污 檢 查 確 保 污 紮 污
+common_voice_zh-TW_17580948_92.wav MHC 的 空 橋 機 警 3 M 警 7 尋 檢 確 認 無 漏 水
+common_voice_zh-TW_17581033_7.wav PEP 4 推 貨 5010 調 整 Force Jane 參 數 起 製 造 部 門 運 行 完 成 後 支 會 下 班 組 再 調 回 參 數
+common_voice_zh-TW_17581491_290.wav XB 的 空 調 機 僅 9 ng 實 詢 鍵 確 認 無 漏 水
+common_voice_zh-TW_17585734_113.wav Stripper Dry AK PRSR ER 壓 力 異 常 153 K PAH 5 以 調 整 至 165 K PAH 以 固 定 調 節 器 螺 絲 夜 班 人 員 請 注 意 監 控
+common_voice_zh-TW_17586103_11.wav EP 4 推 貨 5010 調 整 Forstrain 參 數 請 製 造 部 門 運 行 完 成 後 支 揮 下 班 組 再 調 回 參 數
+common_voice_zh-TW_17586103_76.wav 發 現 AA - 044 - 7 - 2 - 1 出 現 驅 病 身 上 AA - 044 - 7 - 1 為 演 發 部 RD 時 樣 貨 將 由 日 班 RD 人 員 處 理
+common_voice_zh-TW_17630133_105.wav MACA 機 臺 件 型 W 085 M 03 PRODUCT CREATE 確 認 並 為 一 條 把 去 點 位 手 動 射 打 3 D PATRESS 系 列 ID 位 置 確 認 全 數 達 到 後 DISPATCH
+common_voice_zh-TW_17636466_120.wav Juby A 4 mong view 已 更 換 確 認 真 空 無 一 成
+common_voice_zh-TW_17647145_4.wav WMA 400 與 STO 600 bypass Ionis 830 p 自 己 完 成 設 備 已 恢 復 至 Ionis 8 開 啟 狀 態 30 p 只 披 好 已 通 過 電 子 郵 件 發 送 請 參 閱
+common_voice_zh-TW_17647558_27.wav LB 的 T 1835 A 程 04 配 方 已 設 置 完 成 精 度 調 整 OK 手 動 研 磨 實 驗 OK 但 無 法 凹 來 凸 入
+common_voice_zh-TW_17647558_99.wav 5 將 流 速 測 量 器 坦 點 單 貼 至 EXTRNAL 機 臺 的 SI - 6 及 SI - 7 上 通 知 組 長 2 月 8 日 坦 點 後 猜 測 撕 掉
+common_voice_zh-TW_17663089_201.wav MPEG - C 92 VLD PART 3 破 片 TF 確 認 第 19 片 基 板 破 損 導 致 異 常 以 清 潔 檢 查 並 恢 復 正 常 運 轉
+common_voice_zh-TW_17663285_48.wav SCP - E 5 的 EKW 34 C F 1 偏 異 常 確 認 LPC - 72 Work Error 補 障 後 發 ATO 83 及 BD 212 補 20 片 YZM 46 確 認 OK 底 片 下 的 CF 爆 廢
+common_voice_zh-TW_17666646_244.wav 今 日 STO 400 執 行 Ionizer Bar Bypass 實 驗 將 index 至 Ionizer Bar 設 定 為 skip 供 計 執 行 20 L . 以 請 專 員 記 錄 生 產 ID 並 於 完 成 後 通 知 值 班 人 員 請 值 班 人 遠 於 執 行 完 成 時 開 啟 Ionizer Bar 之 Power GCDA
+common_voice_zh-TW_17681345_65.wav AIS 100 今 日 無 法 執 行 控 酸 測 試 原 因 為 消 酸 緩 衝 Cyberferting 上 端 密 封 不 良 導 致 消 酸 混 氣 以 通 知 識 廠 商 重 新 密 封 緩 衝 超 後 才 進 行 控 酸 超 做 一
+common_voice_zh-TW_17728011_119.wav GMJ 23 Granding YQC 51 INSERWKH 93 基 座 電 高 發 現 機 構 不 同 後 電 高 基 座 測 試 已 改 善 Granding Afro Sadi 28 - inline 5 影 響
+common_voice_zh-TW_17766099_286.wav LPI - C 87 的 LSI - HE - E 2 HR - 03 收 線 前 EXS - S 確 認 EXS 照 片 有 義 務 以 拉 回 future 人 並 改 同 點 codes DPF 參 出 後 wait
+common_voice_zh-TW_17777837_112.wav GMJ 23 grinding 的 OUF 67 換 線 728 x 728 更 換 液 體 M 65 確 認 LQC 27 XPO 48 和 FNJ 92 recipe 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_17777837_239.wav 等 SPC 81 的 WATCH FLUSH 排 水 以 排 空 擁 布 FLUSH 內 肉 並 通 知 場 務 端 降 轉 CPU
+common_voice_zh-TW_17806877_72.wav External 的 DSA 32 的 Cutting 時 發 生 壓 力 異 常 線 上 以 自 行 處 理 完 成 但 仍 無 法 確 認 及 拍 照
+common_voice_zh-TW_17816655_120.wav LTPC 72 的 KG 126 TN 08 L 側 開 械 確 認 B 書 模 面 PASS ACF 有 2 顆 同 點 接 到 E 5 QC 確 認 PASS
+common_voice_zh-TW_17830425_36.wav TDF 小 光 箱 的 D 20 EFB D 07 PE 通 電 是 四 片 復 判 動 機 RSNT 15 dispatch CLEAN REVERG 復 判 OK QE 確 認 時 Slide Contact
+common_voice_zh-TW_17832762_234.wav NPSC 97 景 號 KM - Side B 0080 - FB - 005 同 點 RGB 開 線 停 機 碳 板 號 確 認 同 點 排 除 PND 產 出 5 片 RGB 改 同 Ga S PLF 正 常
+common_voice_zh-TW_17833899_39.wav Diabax 的 KA 080 EN 06 LED 手 片 景 光 元 單 NG 手 片 景 光 元 單 Pattern 閃 亮 總 DS 4 S 2 和 BGX 3 確 認 光 源 單 Pattern OK 已 放 行
+common_voice_zh-TW_17870343_256.wav Cut 2 的 PE 823 AS 12 重 建 Sig Don 因 背 景 不 同 造 成 誤 判 已 用 放 量 產 品 重 建 Sig Don 測 試 OK
+common_voice_zh-TW_17877319_4.wav Stripper
+common_voice_zh-TW_17877904_41.wav 取 酸 過 程 暫 時 關 閉 Ato Prepay 功 能 取 酸 完 成 後 重 啟 Ato Prepay 出 示 運 行 時 出 現 Edge ESBSTR - DWTG 異 常 傳 感 器 信 號 檢 查 無 異 常 原 因 調 查 中 成 品 A 0501875 BB 6 提 的 零 景 21 出 現 異 常 是 進 行 單 片 Rework 處 理
+common_voice_zh-TW_17880103_162.wav STO 400 FORSTRAIN 設 定 爲 80 - 50 而 STO 600 設 定 爲 40 - 30 以 修 正 STO 600 參 數 爲 80 - 50 與 STO 400 一 致 請 日 版 人 員 監 控 農 度 變 化
+common_voice_zh-TW_17881133_203.wav NPC 73 景 號 KH 095 FB T 09 重 開 線 調 整 SPR 位 置 確 認 無 異 常 進 行 TSO 簡 版 目 減 磨 面 精 度 無 異 常 開 線 後 取 LPD 掃 揉 ROI 同 QST 對 比
+common_voice_zh-TW_17882299_127.wav 圈 PC 如 6 的 V 208 PTN 03 R 側 開 線 重 新 斷 線 後 PASS 確 認 必 須 磨 面 ACF 和 3 T 3 C 均 正 常
+common_voice_zh-TW_17889794_58.wav MPIC 73 警 號 KH 095 FBT 09 重 開 線 調 整 sprayer 位 置 確 認 無 異 常 進 行 TCO 檢 板 目 檢 磨 面 精 度 無 異 常 開 線 後 取 LPD 掃 Li 師 同 QST 對 比
+common_voice_zh-TW_17890561_26.wav GS 的 空 調 機 警 5 N 警 9 巡 檢 確 認 無 漏 水
+common_voice_zh-TW_17890565_49.wav DB 的 空 氣 處 理 接 近 2 & 僅 三 旋 減 確 認 效 能 穩 定
+common_voice_zh-TW_17896623_259.wav 假 日 期 間 若 PEP 2 OSO 暫 時 使 用 Oboe 檢 測 到 i Dirty 請 執 行 Restripper 程 序 後 再 次 使 用 Oboe 掃 描 確 認 是 否 已 清 除 若 未 清 除 轉 移 至 其 他 STO 設 備 重 新 清 洗 後 再 次 掃 描 確 認 若 人 無 法 清 除 則 可 判 定 此 i Dirty 非 STO 製 程 所 致
+common_voice_zh-TW_17954047_23.wav External DSA 3 . 0 Cutting 是 發 生 壓 力 異 常 線 上 以 自 行 處 理 完 成 但 無 法 確 認 及 拍 照
+common_voice_zh-TW_17954047_30.wav M 2 F 79 的 生 產 中 與 5 A 6 W port shooter 無 法 開 關 以 更 換 DPL 80 模 組 確 認 正 常 開 關 重 新 AX 1 port 確 認 產 出 正 常 GQ 1 37 W
+common_voice_zh-TW_18012588_116.wav NPIC 88 的 D 076 V 80 - 04 生 產 中 SI Inspection 掃 到 同 點 目 前 趨 發 現 義 務 聽 機 模 板 確 認 同 點 排 除 Eguide Code DPF 產 出 Wate
+common_voice_zh-TW_18036309_48.wav FTIC 86 的 B 0 是 7 q N 05 開 線 OLT 有 其 有 問 題 停 Spraier 落 板 後 發 現 白 點 3 Q 至 減 無 異 常
+common_voice_zh-TW_18052496_51.wav DPI - C 97 的 CCD 35 畫 面 確 認 是 Cara II 控 制 器 問 題 跟 換 提 供 測 試 OK 畫 面 不 再 閃 爍
+common_voice_zh-TW_18152646_282.wav DPIC 88 在 生 產 中 發 現 SI Screening 較 不 連 續 問 點 LED 確 認 異 常 Pattern 不 是 自 家 造 成 以 進 行 義 務 當 米 後 確 認 OK 並 通 知 負 責 主 管
+common_voice_zh-TW_18284250_145.wav GS 的 空 調 機 警 5 安 警 9 循 檢 確 認 無 肉 水
+common_voice_zh-TW_18297803_22.wav NPC - 979 K Nside H 205 WTN 女 士 開 線 TGO 出 現 不 明 配 合 經 過 多 次 碳 板 和 中 下 TGO 確 認 最 終 不 簡 確 認 OK e Dispatch run
+common_voice_zh-TW_18297803_232.wav 手 動 Pollution 的 V 2405 BT 02 換 線 一 根 換 Major 並 進 行 LCD 校 正 調 整 頂 度 確 認 PASS
+common_voice_zh-TW_18353809_240.wav 這 一 匹 89 的 H 068 QTN 03 R 側 開 線 確 認 C 書 模 面 和 OLT 無 異 常 檢 查 精 度 和 模 面 後 交 換 線 上
+common_voice_zh-TW_18368550_262.wav 故 障 代 碼 AKR Big Sauce Pressure Low Allow 異 常 產 品 無 無 零 件 6 號 無
+common_voice_zh-TW_18381756_218.wav GMJ 23 grinding 基 臺 進 行 RUF 67 換 線 以 更 換 ZTN 65 並 確 認 LPUC 27 XPL 48 recipe 及 FMJ 92 recipe 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_18412499_66.wav 檢 查 KPC 顯 示 H 2 噴 霧 流 量 SPRAY FLOW 有 下 降 趨 勢 以 切 換 至 TENG B 並 使 用 酸 液 重 吸 AC FLUSH 後 恢 復 正 常 流 量
+common_voice_zh-TW_18501113_6.wav H 4 FICS 運 作 異 常 導 致 ET 卸 取 . sbsr . remix 清 潔 Sensors 後 恢 復 運 作 CVEZ Filter 有 微 盛 現 象 請 日 班 人 員 留 意 與 調 整 Sensor 敏 感 度
+common_voice_zh-TW_18503406_70.wav MSDC 64 的 KC 208 RKL 03 R 側 開 線 確 認 C 書 抹 面 和 3 T 3 C 正 常 HCF 有 四 顆 同 點 接 到 遺 物
+common_voice_zh-TW_18551324_49.wav 請 民 粒 班 組 監 控 下 P - OBIC sampling TEP 2 張 ASO - SSTO - 203 被 IGIRD 發 生 狀 況
+common_voice_zh-TW_18571090_100.wav Z - way Poli - Xian the V 249 . 08 換 線 500 x 380 更 換 Protocol Position 確 認 Purifier Portocol 確 認 Do Portocol 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+common_voice_zh-TW_18627034_69.wav FBI - C 86 的 B 047 QN 05 開 線 OLT 有 溫 點 Tinsprer 落 板 後 發 現 白 點 3 T 1 至 減 無 異 常
+common_voice_zh-TW_18662057_172.wav FPIC 86 的 B 047 QN 05 開 線 OLT 有 問 題 停 Sprayer 落 板 後 發 現 白 點 3 T 字 簡 無 意 成
+common_voice_zh-TW_18670364_5.wav Main 設 備 的 LAB 檢 查 Emerge 區 域 檢 測 正 常
+common_voice_zh-TW_18670415_42.wav 檢 查 KPC 顯 示 H 2 胖 物 流 量 Spray Flow 有 下 降 趨 勢 以 切 換 至 Kank B 並 使 用 酸 液 沖 洗 Acid Flush 後 恢 復 正 常 流 量
+common_voice_zh-TW_18670415_43.wav DB 的 冷 卻 器 僅 2 N 僅 4 循 簡 卻 讓 無 落 水
+common_voice_zh-TW_18677824_124.wav G 位 Polishing 的 S 2929 BS 07 幻 線 及 Pirifier 出 口 墨 廷 調 整 Portacle 和 Detector 位 置 後 機 臺 運 轉 正 常 後 續 觀 察 無 異 常
+common_voice_zh-TW_18681168_129.wav PEP 四 腿 貨 物 零 食 調 整 Forstrand 參 數 請 製 造 部 門 運 行 完 成 後 資 匯 下 班 組 再 調 回 參 數
+common_voice_zh-TW_18681232_20.wav JMPC 56 的 V 208 PTN 03 R 側 開 線 重 新 斷 線 後 拍 攝 確 認 B 蘇 模 面 ACF 和 3 T 3 C 均 正 常
+common_voice_zh-TW_18681232_25.wav DB 的 空 氣 調 節 器 錦 2 Anding 3 運 行 檢 測 確 認 系 統 完 好
+common_voice_zh-TW_18683440_231.wav 運 行 當 美 程 序 時 發 生 H 2 傳 輸 錯 誤 Transfer Error 檢 查 顯 示 機 板 在 H 2 階 段 應 傳 送 至 H 3 但 機 板 呈 現 旋 轉 狀 態 此 一 場 導 致 千 端 撞 擊 到 H 3 造 成 破 片 進 一 步 檢 查 發 現 H 2 的 影 輪 Guidrower 螺 絲 鬆 脫 引 起 導 引 輪 位 移 致 使 機 板 旋 轉 並 破 裂
+common_voice_zh-TW_18703749_16.wav Support Area 蜂 氧 素 質 忽 設 工 程 第 一 階 段 已 完 成 弄 前 按 計 畫 每 4 小 時 測 量 一 次 為 例 放 置 於 WMA - 100 旁 並 監 控 線 上 素 質 是 否 異 常
+common_voice_zh-TW_18740253_14.wav 自 為 Polishin 的 卡 鏡 警 號 3 FDA 供 給 機 臺 漏 氣 確 認 管 路 脆 化 以 更 換 並 接 回
+common_voice_zh-TW_18740253_54.wav NPU 就 期 景 號 KD 20 次 FBT 03 RGB 軟 體 中 檢 出 問 題 他 們 發 現 藍 色 透 明 義 務 檢 出 14 片 異 常 De Fi ' s cleaning 後 Pending 出 GDF 產 出
+common_voice_zh-TW_18784670_24.wav STL 400 Full Stretch 設 定 為 80 - 50 而 STL 600 設 定 為 40 - 30 以 修 正 STL 600 參 數 為 80 - 50 與 STL 400 一 致 請 日 班 人 員 監 控 濃 度 變 化
+common_voice_zh-TW_18787687_130.wav STO 4004 Strain 設 定 爲 80 - 50 而 STO 600 設 定 爲 40 - 30 以 修 正 STO 600 參 數 爲 80 - 50 與 STO 400 一 致 請 日 版 人 員 監 控 農 度 變 化
+common_voice_zh-TW_18803752_31.wav PCB 光 線 箱 的 D 085 WRP 零 落 桶 點 復 判 製 造 感 出 貨 物 5 片 畫 劑 VSX 3 模 與 Dispatch 出 貨
+common_voice_zh-TW_18822086_117.wav Mate 設 備 的 LAB 檢 查 N 2 區 域 檢 測 正 常
+common_voice_zh-TW_18822086_122.wav 今 日 PMST - 1600 TMFG PP 4 生 產 作 業 調 整 STO 400 Foost GEN 參 數 由 80 到 50 變 更 為 40 到 30 音 虛 連 續 處 理 PEP 4 PEP 4 生 產 完 成 後
+common_voice_zh-TW_18832256_151.wav DB 的 空 氣 調 節 器 及 2 M - 3 U 型 檢 測 確 認 系 統 完 好
+common_voice_zh-TW_18840931_98.wav GPY - 189 的 D - 025 K 04 生 產 中 S - I Scanning 掃 到 問 點 停 線 模 板 無 異 物 下 MCU 確 認 問 點 排 除 Filtering 共 25 片 機 臺 掃 到 17 片
+common_voice_zh-TW_18860326_37.wav MS 的 空 調 機 警 3 電 警 7 尋 檢 確 認 無 漏 水
+common_voice_zh-TW_18930368_4.wav DSA 3 C 的 B 090 VW 06 - 3 CPOPFORM 真 空 異 常 調 整 機 板 後 真 空 OK 當 日 版 再 確 認
+common_voice_zh-TW_18940455_56.wav SKIP IONIZER 8 30 LOT 請 設 備 工 程 師 處 理 Actionizer 化 恢 復 事 宜 CDA 法 門 調 整 後 將 通 知 值 班 工 程 師 請 特 別 注 意
+common_voice_zh-TW_18948079_215.wav Z - Reporting 的 S 2834 HJ - 04 換 下 525 x 525 x 放 量 你 更 換 Fortical 並 確 認 Preserture Purify 和 Ding Fortical 單 片 延 火 精 度 調 整 確 認 OK
+common_voice_zh-TW_18954333_33.wav STO 500 設 備 CC 0 異 常 診 斷 以 更 換 STO 6004 - 2 下 方 4 個 C 1 Link 模 組 進 行 測 試 請 設 備 維 護 人 員 持 續 觀 察 異 常 現 象 是 否 減 輕 我 出 現 其 他 不 同 警 報 上 午 經 過 S 9100 時 發 現 異 常 照 理 確 認 來 源 為 DJPOM
+common_voice_zh-TW_18955364_179.wav STO 500 設 備 CC Link 異 常 診 斷 以 更 換 STO 600 駝 車 2 下 方 4 個 CC Link 模 組 進 行 測 試 請 設 備 維 護 人 員 持 續 觀 察 異 常 先 向 是 否 減 輕 或 出 現 其 他 不 同 警 報 上 午 經 過 STO 100 時 發 現 異 常 噪 音 確 認 來 源 爲 DJ Pump
