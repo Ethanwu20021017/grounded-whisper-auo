@@ -319,6 +319,18 @@ three_metric_results/paired12_v2/analysis/
 
 `scripts/summarize_token_grounding.py` 屬於較早期的 Token grounding 分析流程，不是目前所有三指標報告與案例圖的統一生成入口。
 
+#### 幻覺條件與案例標註
+
+| 檔案 | 用途 |
+|---|---|
+| `hallucinated_conditions_v2.csv` | 保存 Overlay／Reverb 子集合的原始幻覺條件與篩選紀錄。 |
+| `hallucinated_conditions_new_noise.csv` | 保存 MUSAN／UrbanSound8K 噪音子集合的原始幻覺條件與篩選紀錄。 |
+| `hallucination_onset_labels.csv` | 保存配對案例的 Reference-guided 幻覺起點，供三指標前後比較與案例圖使用。 |
+
+正式執行完整幻覺測試時，仍以
+`manifests/hallucination_testset_manifest.csv`
+作為統一輸入；上述檔案主要保留資料建立與案例分析的依據。
+
 ---
 
 ## 6. 方法二交付內容
