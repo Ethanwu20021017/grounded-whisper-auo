@@ -1,0 +1,419 @@
+Bobo_1.wav x - ray grinding 的 u 139 cut 01 換 線 400320 更 換 recipe stage 確 認 cleaner recipe 確 認 u d recipe 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+Bobo_10.wav c 1 gd 20 的 r 1212 gd 01 首 片 qcs 已 研 磨 並 調 整 精 度 cleaner 清 洗 時 需 同 時 開 shower 1 及 shower 2 夜 班 生 產 時 需 巡 檢 手 動 磨 邊 機 有 無 漏 液
+Bobo_11.wav odf 後 光 箱 的 c 042 fan 01 發 現 固 定 位 置 圓 形 mura 像 白 丸 mura 小 光 箱 看 不 到 ct 1 pass 剖 片 後 仍 不 易 看 見 已 key in m 2
+Bobo_12.wav laser 機 臺 進 行 v 050 len 01 recipe 建 立 確 認 並 微 調 靶 區 點 位 手 動 試 打 2 d code 與 文 字 id 位 置 確 認 全 數 打 到 後 release 生 產
+Bobo_13.wav cpic 84 的 left side g 104 vtn 01 開 線 ito 出 現 不 明 mura 經 過 多 次 擦 版 和 重 下 ito 確 認 最 終 目 檢 確 認 OK 已 release run
+Bobo_14.wav odf 小 光 箱 的 c 101 eat 04 pi 同 點 11 片 覆 判 劃 記 t 510 release rub rework 覆 判 OK o 1 確 認 是 soft touch
+Bobo_15.wav fb 的 r 1714 as 03 換 線 已 更 換 recipe 並 確 認 stage cleaner recipe 和 u d recipe 單 片 研 磨 精 度 調 整 確 認 OK
+Bobo_16.wav cut 1 2 的 r 1717 gd 01 b - m 切 割 道 有 有 機 膜 層 導 致 耳 料 難 剝 已 加 重 刀 壓 至 1 . 2 刀 深 0 . 105 測 試 中 切 小 位 置 正 常 已 反 映 給 rd
+Bobo_17.wav odf 小 光 箱 的 首 片 a 070 ean 03 水 草 ng 確 認 有 3 排 水 草 較 深 隨 機 抽 檢 後 全 數 30 組 hold 切 ct 1 確 認 早 上 水 草 黑 畫 面 遮 不 住 判 ng
+Bobo_18.wav CRUB a 0 本 體 默 停 確 認 電 控 箱 無 異 常 拔 片 後 狀 況 相 同 更 換 amp 後 調 整 設 定 值 至 150 release run 基 板 有 加 chip note
+Bobo_19.wav clsm 10 的 u 128 qbn 01 laser # 1 雷 射 偏 差 已 使 用 id hdy 4200162 - 01 和 hdy 4200162 - 10 各 1 片 膜 劃 記 v 2
+Bobo_2.wav x - ray grinding 的 r 1714 as 03 換 線 時 發 現 真 空 值 異 常 經 更 換 stage 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 值 班 人 員 重 置 437363 stage nitoflon
+Bobo_20.wav 小 型 磨 邊 機 r 0606 ah 01 目 檢 發 現 crack 停 線 更 換 砥 石 並 重 新 校 正 確 認 研 磨 精 度 OK rework 7 片 有 一 片 無 效 重 新 確 認 後 開 線
+Bobo_21.wav 機 臺 進 行 fab 巡 檢 cold run 後 x - ray grinding cleaner take 已 排 空 n 1 巡 檢 無 異 常
+Bobo_22.wav CRUB b 2 的 上 流 ir 旋 轉 servo motor 異 常 確 認 過 電 流 問 題 更 換 備 品 後 測 試 OK 下 一 片 ps wall 確 認 ir 旋 轉 作 動 無 異 常
+Bobo_23.wav cpic 84 的 c 042 fan 01 生 產 中 ins 檢 出 同 點 目 檢 區 發 現 異 物 停 機 擦 版 無 效 確 認 同 點 排 除 已 改 abbr odf 產 出 hold
+Bobo_24.wav 小 光 箱 檢 出 配 向 不 良 確 認 為 水 草 引 伸 出 問 題 經 抽 檢 後 無 異 常 與 值 班 人 員 確 認 後 轉 開 線 ct 1 後 續 抽 檢 rework tft 211 g 4 e 無 異 常
+Bobo_25.wav CRUB c 0 的 g 149 man 01 cf torque 過 低 調 整 nip 後 仍 過 低 確 認 用 0 . 92 下 1 片 確 認 OK 已 更 換 roller
+Bobo_26.wav laser marking 的 u 104 qbn 01 漏 打 異 常 檢 查 id hxn 425558703 有 54 片 漏 打 已 補 打 其 它 片 無 漏 打
+Bobo_27.wav cpic 97 的 post - bake 爐 2 3 進 行 溫 控 巡 檢 爐 二 溫 度 230 爐 三 溫 度 230 tp 顯 示 爐 二 溫 度 範 圍 229 ~ 231
+Bobo_28.wav x - ray grinding 的 u 139 cut 01 換 線 及 確 認 cf 2 door 2 漏 液 擦 拭 生 鏽 鐵 片 後 OK 調 整 研 磨 精 度 後 OK
+Bobo_29.wav psa macro 機 放 片 後 當 機 確 認 area sensor 異 常 手 動 調 整 bl y 1 軸 後 原 點 OK 進 片 無 異 常 已 交 還 線 上
+Bobo_3.wav cpic 84 的 a 069 vtn 01 tft run 貨 中 alignment error 經 調 整 後 印 刷 位 置 OK 10 片 dummy 接 貨 後 精 度 OK sorting 有 兩 片 偏 移 但 未 蓋 到 aa 區
+Bobo_30.wav CRUB c 0 的 龍 門 回 原 點 位 置 ng 與 encoder 不 一 致 需 將 roller 往 負 45 度 行 走 至 - 45 度 再 回 到 零 點 位 置 才 會 OK
+Bobo_31.wav CRUB b 0 的 上 游 測 厚 機 異 常 控 制 器 異 常 碼 error 40 和 error 20 重 開 控 制 器 後 OK 確 認 線 路 及 測 厚 計 無 異 常
+Bobo_32.wav pi rework 復 機 交 接 先 開 r 700 及 r 800 chillr 2 按 start 再 開 pump 循 環 水 閥 並 啟 動 pump
+Bobo_33.wav aoi 機 臺 g 121 ean 01 首 片 誤 判 顆 數 破 千 調 整 對 位 mark 和 閥 值 誤 判 顆 數 從 1000 降 至 126 暫 時 放 寬 閥 值 掃 描
+Bobo_34.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 後 顯 示 正 常 懷 疑 排 線 接 觸 不 良 已 訂 購 螢 幕 及 排 線 假 日 只 run r 1717 as 06
+Bobo_35.wav g 101 han 01 rub bing rework 復 判 確 認 5 片 cp 中 有 1 片 拖 曳 及 1 片 cp 共 打 t 54
+Bobo_36.wav fb 機 臺 手 動 磨 邊 更 換 recipe 已 更 換 為 r 1210 as 02 完 成 歸 零 校 正 ccd 教 導 及 精 度 調 整 單 片 研 磨 無 異 常
+Bobo_37.wav pi # 8 進 行 復 機 cold run cold run 5 車 dummy + aoi 確 認 無 異 常 defect 交 還 線 上
+Bobo_38.wav CRUB b 2 的 本 體 x - ray error 重 開 控 制 器 後 手 動 測 試 無 異 常 後 更 換 備 品 並 多 次 測 試 最 終 排 除 異 常 交 還 線 上
+Bobo_39.wav cpic 84 的 l 側 電 控 箱 新 增 風 扇 散 熱 先 前 左 側 偶 發 kv error 開 啟 電 控 箱 門 有 改 善 今 日 加 裝 風 扇 進 一 步 散 熱
+Bobo_4.wav laser marking 的 u 104 qbn 01 首 片 無 法 辨 識 確 認 laser # 2 3 4 vision 檔 recipe 遺 失 已 copy vision 檔 並 重 投 首 片 確 認 laser OK
+Bobo_40.wav pi cleaner 的 生 菌 數 確 認 pi # 8 及 pi # 9 生 菌 數 為 0 pi # 9 cleaner 已 進 行 3 次 take 排 補
+Bobo_41.wav x - ray grinding 的 cleaner 發 生 漏 水 確 認 是 管 路 裂 化 造 成 已 更 換 管 路 及 快 速 接 頭 並 交 接 夜 班 巡 檢
+Bobo_42.wav pi # 9 aoi 確 認 開 線 發 現 連 續 3 顆 疑 似 散 狀 調 整 ak 部 快 速 接 頭 後 重 新 清 洗 檢 查 最 終 確 認 無 異 常 defect
+Bobo_43.wav cpic 84 的 c 065 vat 01 生 產 中 發 生 kv error 檢 查 無 異 常 重 啟 機 臺 後 恢 復 真 因 不 明 持 續 監 控
+Bobo_44.wav apr 版 cleaner 的 take 1 已 到 枚 數 131 已 將 take 1 排 空 待 2 月 14 後 更 換 濾 芯 及 補 nnp
+Bobo_45.wav cpic 84 的 u 128 qbn 01 l 側 開 線 確 認 無 異 常 後 交 還 夜 班 cf 已 產 出 並 放 置 在 epp box 內
+Bobo_46.wav psa 2 cut 的 c 070 vw 04 進 2 cut 後 stage 真 空 異 常 調 整 基 板 後 真 空 OK 請 日 班 再 確 認
+Bobo_47.wav cpic 94 的 刮 刀 aging 已 上 機 磨 刮 刀 001 並 用 此 開 線 夜 班 下 半 夜 開 始 升 溫 cold run
+Bobo_48.wav cfgd 20 的 小 型 手 動 磨 邊 機 漏 液 清 除 右 側 排 水 孔 異 物 後 積 水 排 除 地 板 擦 拭 乾 淨 觀 察 後 無 再 發 生
+Bobo_49.wav x - ray grinding 的 r 0606 磨 邊 異 常 已 重 新 rework 該 15 片 待 值 班 人 員 確 認 外 觀
+Bobo_5.wav grinding cleaner 的 exit conveyor substrate over run 調 整 sensor 4103 位 置 後 cold run OK 持 續 觀 察
+Bobo_50.wav cut 1 2 的 y 173 eun 01 ucof 位 置 有 問 題 暫 時 不 能 切 rd 確 認 後 調 整 完 成 已 切
+Bobo_51.wav w 245 een 01 泡 版 異 常 印 刷 基 板 邊 緣 浮 起 已 壓 下 泡 版 處 理 待 明 日 掛 版 前 確 認
+Bobo_52.wav laser mark 的 u 104 qbn 01 異 常 通 報 經 確 認 後 無 漏 打 線 上 辨 識 不 良 問 題 已 解 決
+Bobo_53.wav CRUB a 0 的 u 128 qbn 01 疑 似 來 料 mura 確 認 燈 光 下 可 見 異 常 已 通 知 整 合 值 班 人 員 知 悉
+Bobo_54.wav cpic 84 的 l 002 刮 刀 片 lift time 到 達 已 更 新 刮 刀 片 及 擋 座 並 派 上 機 臺 補 磨
+Bobo_55.wav pi # 8 夜 班 復 機 注 意 事 項 確 認 開 線 時 間 聯 繫 廠 務 值 班 調 整 ffu 轉 速 並 於 2 月 5 號 凌 晨 升 溫
+Bobo_56.wav cut 1 2 的 y 173 eun 01 std 因 位 置 問 題 暫 時 不 能 切 已 通 知 rd 明 天 到 場 確 認
+Bobo_57.wav pi 膜 厚 機 的 pc 及 銀 幕 無 電 源 確 認 銀 幕 可 點 亮 但 pc 無 法 啟 動 已 還 線 上 待 常 日 班 處 理
+Bobo_58.wav cpic 84 的 c 065 vvt 01 l 側 開 線 確 認 a 輪 膜 面 ito 和 2 t 2 c 均 正 常
+Bobo_59.wav ct 1 的 g 084 sn 05 cp 散 已 通 知 n 2 檢 出 cp 散 * 3 並 預 定 下 週 一 借 機 處 理
+Bobo_6.wav x - ray grinding 機 臺 進 行 r 1818 as 01 換 線 確 認 stage 更 換 cleaner recipe 單 片 研 磨 精 度 調 整 OK 共 磨 3 車 10 片 背 面 有 輕 微 髒 污
+Bobo_60.wav pi rework 發 現 有 漏 氣 聲 確 認 漏 氣 聲 在 r 700 更 換 新 的 氣 壓 管 後 測 試 OK
+Bobo_61.wav uv 1 - 3 自 校 pi 拉 力 器 送 校 夜 班 已 拿 出 放 置 桌 上 待 開 線 時 再 攜 入 量 測
+Bobo_62.wav cpic 82 的 uv 電 箱 移 位 重 新 鑽 孔 攻 牙 並 往 下 移 約 10 cm 電 箱 門 可 開 啟
+Bobo_63.wav cpic 84 的 r 側 6814 鎖 針 管 位 置 漏 液 已 更 換 針 管 並 裁 軟 管 後 測 試 OK
+Bobo_64.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 螢 幕 後 有 短 暫 畫 面 已 請 值 班 人 員 處 理
+Bobo_65.wav CRUB b 2 的 前 usc 測 後 通 訊 異 常 已 重 啟 控 制 器 並 恢 復 正 常 運 行
+Bobo_66.wav 存 放 實 驗 pi 液 冰 箱 故 障 巡 檢 發 現 漏 水 點 已 用 盛 接 盤 接 水
+Bobo_67.wav fb 的 空 調 機 # 2 & # 3 巡 檢 確 認 無 漏 水
+Bobo_68.wav aoi 機 臺 檢 查 正 常 cp 平 均 為 7 顆
+Bobo_69.wav 自 主 巡 檢 app 已 完 成
+Bobo_7.wav g 121 ean 01 run 貨 注 意 事 項 a 或 b 機 各 3 車 先 投 入 odf 開 線 確 認 無 band mura 後 再 開 線 sample 片 已 放 置 並 交 接 請 值 班 人 員 檢 查
+Bobo_70.wav rub 的 a b 機 本 體 ffu 已 開 啟
+Bobo_8.wav x - ray grinding 的 cut # 1 和 磨 邊 機 被 rd 借 用 已 建 立 新 recipe grinding 可 借 用 recipe 47 已 知 會 rd 下 次 只 需 知 會 值 班 即 可
+Bobo_9.wav cpic 94 的 g 121 ean 01 縮 膜 檢 發 現 劃 記 mura 確 認 apr 版 被 酒 精 筆 劃 記 污 染 已 更 換 版 並 通 知 相 關 人 員 hold 問 題 片 其 他 片 改 abbr 續 run
+Jack_1.wav x - ray grinding 的 u 139 cut 01 換 線 400320 更 換 recipe stage 確 認 cleaner recipe 確 認 u d recipe 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+Jack_11.wav odf 後 光 箱 的 c 042 fan 01 發 現 固 定 位 置 圓 形 mura 像 白 丸 mura 小 光 箱 看 不 到 ct 1 pass 剖 片 後 仍 不 易 看 見 已 key in m 2
+Jack_13.wav cpic 84 的 left side g 104 vtn 01 開 線 ito 出 現 不 明 mura 經 過 多 次 擦 版 和 重 下 ito 確 認 最 終 目 檢 確 認 OK 已 release run
+Jack_15.wav fb 的 r 1714 as 03 換 線 已 更 換 recipe 並 確 認 stage cleaner recipe 和 u d recipe 單 片 研 磨 精 度 調 整 確 認 OK
+Jack_17.wav odf 小 光 箱 的 首 片 a 070 ean 03 水 草 ng 確 認 有 3 排 水 草 較 深 隨 機 抽 檢 後 全 數 30 組 hold 切 ct 1 確 認 早 上 水 草 黑 畫 面 遮 不 住 判 ng
+Jack_19.wav clsm 10 的 u 128 qbn 01 laser # 1 雷 射 偏 差 已 使 用 id hdy 4200162 - 01 和 hdy 4200162 - 10 各 1 片 膜 劃 記 v 2
+Jack_21.wav 機 臺 進 行 fab 巡 檢 cold run 後 x - ray grinding cleaner take 已 排 空 n 1 巡 檢 無 異 常
+Jack_23.wav cpic 84 的 c 042 fan 01 生 產 中 ins 檢 出 同 點 目 檢 區 發 現 異 物 停 機 擦 版 無 效 確 認 同 點 排 除 已 改 abbr odf 產 出 hold
+Jack_25.wav CRUB c 0 的 g 149 man 01 cf torque 過 低 調 整 nip 後 仍 過 低 確 認 用 0 . 92 下 1 片 確 認 OK 已 更 換 roller
+Jack_27.wav cpic 97 的 post - bake 爐 2 3 進 行 溫 控 巡 檢 爐 二 溫 度 230 爐 三 溫 度 230 tp 顯 示 爐 二 溫 度 範 圍 229 ~ 231
+Jack_29.wav psa macro 機 放 片 後 當 機 確 認 area sensor 異 常 手 動 調 整 bl y 1 軸 後 原 點 OK 進 片 無 異 常 已 交 還 線 上
+Jack_3.wav cpic 84 的 a 069 vtn 01 tft run 貨 中 alignment error 經 調 整 後 印 刷 位 置 OK 10 片 dummy 接 貨 後 精 度 OK sorting 有 兩 片 偏 移 但 未 蓋 到 aa 區
+Jack_31.wav CRUB b 0 的 上 游 測 厚 機 異 常 控 制 器 異 常 碼 error 40 和 error 20 重 開 控 制 器 後 OK 確 認 線 路 及 測 厚 計 無 異 常
+Jack_33.wav aoi 機 臺 g 121 ean 01 首 片 誤 判 顆 數 破 千 調 整 對 位 mark 和 閥 值 誤 判 顆 數 從 1000 降 至 126 暫 時 放 寬 閥 值 掃 描
+Jack_35.wav g 101 han 01 rub bing rework 復 判 確 認 5 片 cp 中 有 1 片 拖 曳 及 1 片 cp 共 打 t 54
+Jack_37.wav pi # 8 進 行 復 機 cold run cold run 5 車 dummy + aoi 確 認 無 異 常 defect 交 還 線 上
+Jack_39.wav cpic 84 的 l 側 電 控 箱 新 增 風 扇 散 熱 先 前 左 側 偶 發 kv error 開 啟 電 控 箱 門 有 改 善 今 日 加 裝 風 扇 進 一 步 散 熱
+Jack_41.wav x - ray grinding 的 cleaner 發 生 漏 水 確 認 是 管 路 裂 化 造 成 已 更 換 管 路 及 快 速 接 頭 並 交 接 夜 班 巡 檢
+Jack_43.wav cpic 84 的 c 065 vat 01 生 產 中 發 生 kv error 檢 查 無 異 常 重 啟 機 臺 後 恢 復 真 因 不 明 持 續 監 控
+Jack_45.wav cpic 84 的 u 128 qbn 01 l 側 開 線 確 認 無 異 常 後 交 還 夜 班 cf 已 產 出 並 放 置 在 epp box 內
+Jack_47.wav cpic 94 的 刮 刀 aging 已 上 機 磨 刮 刀 001 並 用 此 開 線 夜 班 下 半 夜 開 始 升 溫 cold run
+Jack_49.wav x - ray grinding 的 r 0606 磨 邊 異 常 已 重 新 rework 該 15 片 待 值 班 人 員 確 認 外 觀
+Jack_5.wav grinding cleaner 的 exit conveyor substrate over run 調 整 sensor 4103 位 置 後 cold run OK 持 續 觀 察
+Jack_51.wav w 245 een 01 泡 版 異 常 印 刷 基 板 邊 緣 浮 起 已 壓 下 泡 版 處 理 待 明 日 掛 版 前 確 認
+Jack_53.wav CRUB a 0 的 u 128 qbn 01 疑 似 來 料 mura 確 認 燈 光 下 可 見 異 常 已 通 知 整 合 值 班 人 員 知 悉
+Jack_55.wav pi # 8 夜 班 復 機 注 意 事 項 確 認 開 線 時 間 聯 繫 廠 務 值 班 調 整 ffu 轉 速 並 於 2 月 5 號 凌 晨 升 溫
+Jack_57.wav pi 膜 厚 機 的 pc 及 銀 幕 無 電 源 確 認 銀 幕 可 點 亮 但 pc 無 法 啟 動 已 還 線 上 待 常 日 班 處 理
+Jack_59.wav ct 1 的 g 084 sn 05 cp 散 已 通 知 n 2 檢 出 cp 散 * 3 並 預 定 下 週 一 借 機 處 理
+Jack_61.wav uv 1 - 3 自 校 pi 拉 力 器 送 校 夜 班 已 拿 出 放 置 桌 上 待 開 線 時 再 攜 入 量 測
+Jack_63.wav cpic 84 的 r 側 6814 鎖 針 管 位 置 漏 液 已 更 換 針 管 並 裁 軟 管 後 測 試 OK
+Jack_65.wav CRUB b 2 的 前 usc 測 後 通 訊 異 常 已 重 啟 控 制 器 並 恢 復 正 常 運 行
+Jack_67.wav fb 的 空 調 機 # 2 & # 3 巡 檢 確 認 無 漏 水
+Jack_69.wav 自 主 巡 檢 app 已 完 成
+Jack_7.wav g 121 ean 01 run 貨 注 意 事 項 a 或 b 機 各 3 車 先 投 入 odf 開 線 確 認 無 band mura 後 再 開 線 sample 片 已 放 置 並 交 接 請 值 班 人 員 檢 查
+Jack_9.wav cpic 94 的 g 121 ean 01 縮 膜 檢 發 現 劃 記 mura 確 認 apr 版 被 酒 精 筆 劃 記 污 染 已 更 換 版 並 通 知 相 關 人 員 hold 問 題 片 其 他 片 改 abbr 續 run
+John_1.wav x - ray grinding 的 u 139 cut 01 換 線 400320 更 換 recipe stage 確 認 cleaner recipe 確 認 u d recipe 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+John_11.wav odf 後 光 箱 的 c 042 fan 01 發 現 固 定 位 置 圓 形 mura 像 白 丸 mura 小 光 箱 看 不 到 ct 1 pass 剖 片 後 仍 不 易 看 見 已 key in m 2
+John_13.wav cpic 84 的 left side g 104 vtn 01 開 線 ito 出 現 不 明 mura 經 過 多 次 擦 版 和 重 下 ito 確 認 最 終 目 檢 確 認 OK 已 release run
+John_15.wav fb 的 r 1714 as 03 換 線 已 更 換 recipe 並 確 認 stage cleaner recipe 和 u d recipe 單 片 研 磨 精 度 調 整 確 認 OK
+John_17.wav odf 小 光 箱 的 首 片 a 070 ean 03 水 草 ng 確 認 有 3 排 水 草 較 深 隨 機 抽 檢 後 全 數 30 組 hold 切 ct 1 確 認 早 上 水 草 黑 畫 面 遮 不 住 判 ng
+John_19.wav clsm 10 的 u 128 qbn 01 laser # 1 雷 射 偏 差 已 使 用 id hdy 4200162 - 01 和 hdy 4200162 - 10 各 1 片 膜 劃 記 v 2
+John_21.wav 機 臺 進 行 fab 巡 檢 cold run 後 x - ray grinding cleaner take 已 排 空 n 1 巡 檢 無 異 常
+John_23.wav cpic 84 的 c 042 fan 01 生 產 中 ins 檢 出 同 點 目 檢 區 發 現 異 物 停 機 擦 版 無 效 確 認 同 點 排 除 已 改 abbr odf 產 出 hold
+John_25.wav CRUB c 0 的 g 149 man 01 cf torque 過 低 調 整 nip 後 仍 過 低 確 認 用 0 . 92 下 1 片 確 認 OK 已 更 換 roller
+John_27.wav cpic 97 的 post - bake 爐 2 3 進 行 溫 控 巡 檢 爐 二 溫 度 230 爐 三 溫 度 230 tp 顯 示 爐 二 溫 度 範 圍 229 ~ 231
+John_29.wav psa macro 機 放 片 後 當 機 確 認 area sensor 異 常 手 動 調 整 bl y 1 軸 後 原 點 OK 進 片 無 異 常 已 交 還 線 上
+John_3.wav cpic 84 的 a 069 vtn 01 tft run 貨 中 alignment error 經 調 整 後 印 刷 位 置 OK 10 片 dummy 接 貨 後 精 度 OK sorting 有 兩 片 偏 移 但 未 蓋 到 aa 區
+John_31.wav CRUB b 0 的 上 游 測 厚 機 異 常 控 制 器 異 常 碼 error 40 和 error 20 重 開 控 制 器 後 OK 確 認 線 路 及 測 厚 計 無 異 常
+John_33.wav aoi 機 臺 g 121 ean 01 首 片 誤 判 顆 數 破 千 調 整 對 位 mark 和 閥 值 誤 判 顆 數 從 1000 降 至 126 暫 時 放 寬 閥 值 掃 描
+John_35.wav g 101 han 01 rub bing rework 復 判 確 認 5 片 cp 中 有 1 片 拖 曳 及 1 片 cp 共 打 t 54
+John_37.wav pi # 8 進 行 復 機 cold run cold run 5 車 dummy + aoi 確 認 無 異 常 defect 交 還 線 上
+John_39.wav cpic 84 的 l 側 電 控 箱 新 增 風 扇 散 熱 先 前 左 側 偶 發 kv error 開 啟 電 控 箱 門 有 改 善 今 日 加 裝 風 扇 進 一 步 散 熱
+John_41.wav x - ray grinding 的 cleaner 發 生 漏 水 確 認 是 管 路 裂 化 造 成 已 更 換 管 路 及 快 速 接 頭 並 交 接 夜 班 巡 檢
+John_43.wav cpic 84 的 c 065 vat 01 生 產 中 發 生 kv error 檢 查 無 異 常 重 啟 機 臺 後 恢 復 真 因 不 明 持 續 監 控
+John_45.wav cpic 84 的 u 128 qbn 01 l 側 開 線 確 認 無 異 常 後 交 還 夜 班 cf 已 產 出 並 放 置 在 epp box 內
+John_47.wav cpic 94 的 刮 刀 aging 已 上 機 磨 刮 刀 001 並 用 此 開 線 夜 班 下 半 夜 開 始 升 溫 cold run
+John_49.wav x - ray grinding 的 r 0606 磨 邊 異 常 已 重 新 rework 該 15 片 待 值 班 人 員 確 認 外 觀
+John_5.wav grinding cleaner 的 exit conveyor substrate over run 調 整 sensor 4103 位 置 後 cold run OK 持 續 觀 察
+John_51.wav w 245 een 01 泡 版 異 常 印 刷 基 板 邊 緣 浮 起 已 壓 下 泡 版 處 理 待 明 日 掛 版 前 確 認
+John_53.wav CRUB a 0 的 u 128 qbn 01 疑 似 來 料 mura 確 認 燈 光 下 可 見 異 常 已 通 知 整 合 值 班 人 員 知 悉
+John_55.wav pi # 8 夜 班 復 機 注 意 事 項 確 認 開 線 時 間 聯 繫 廠 務 值 班 調 整 ffu 轉 速 並 於 2 月 5 號 凌 晨 升 溫
+John_57.wav pi 膜 厚 機 的 pc 及 銀 幕 無 電 源 確 認 銀 幕 可 點 亮 但 pc 無 法 啟 動 已 還 線 上 待 常 日 班 處 理
+John_59.wav ct 1 的 g 084 sn 05 cp 散 已 通 知 n 2 檢 出 cp 散 * 3 並 預 定 下 週 一 借 機 處 理
+John_61.wav uv 1 - 3 自 校 pi 拉 力 器 送 校 夜 班 已 拿 出 放 置 桌 上 待 開 線 時 再 攜 入 量 測
+John_63.wav cpic 84 的 r 側 6814 鎖 針 管 位 置 漏 液 已 更 換 針 管 並 裁 軟 管 後 測 試 OK
+John_65.wav CRUB b 2 的 前 usc 測 後 通 訊 異 常 已 重 啟 控 制 器 並 恢 復 正 常 運 行
+John_67.wav fb 的 空 調 機 # 2 & # 3 巡 檢 確 認 無 漏 水
+John_69.wav 自 主 巡 檢 app 已 完 成
+John_7.wav g 121 ean 01 run 貨 注 意 事 項 a 或 b 機 各 3 車 先 投 入 odf 開 線 確 認 無 band mura 後 再 開 線 sample 片 已 放 置 並 交 接 請 值 班 人 員 檢 查
+John_9.wav cpic 94 的 g 121 ean 01 縮 膜 檢 發 現 劃 記 mura 確 認 apr 版 被 酒 精 筆 劃 記 污 染 已 更 換 版 並 通 知 相 關 人 員 hold 問 題 片 其 他 片 改 abbr 續 run
+Judy_1.wav x - ray grinding 的 u 139 cut 01 換 線 400320 更 換 recipe stage 確 認 cleaner recipe 確 認 u d recipe 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+Judy_11.wav odf 後 光 箱 的 c 042 fan 01 發 現 固 定 位 置 圓 形 mura 像 白 丸 mura 小 光 箱 看 不 到 ct 1 pass 剖 片 後 仍 不 易 看 見 已 key in m 2
+Judy_13.wav cpic 84 的 left side g 104 vtn 01 開 線 ito 出 現 不 明 mura 經 過 多 次 擦 版 和 重 下 ito 確 認 最 終 目 檢 確 認 OK 已 release run
+Judy_15.wav fb 的 r 1714 as 03 換 線 已 更 換 recipe 並 確 認 stage cleaner recipe 和 u d recipe 單 片 研 磨 精 度 調 整 確 認 OK
+Judy_17.wav odf 小 光 箱 的 首 片 a 070 ean 03 水 草 ng 確 認 有 3 排 水 草 較 深 隨 機 抽 檢 後 全 數 30 組 hold 切 ct 1 確 認 早 上 水 草 黑 畫 面 遮 不 住 判 ng
+Judy_19.wav clsm 10 的 u 128 qbn 01 laser # 1 雷 射 偏 差 已 使 用 id hdy 4200162 - 01 和 hdy 4200162 - 10 各 1 片 膜 劃 記 v 2
+Judy_21.wav 機 臺 進 行 fab 巡 檢 cold run 後 x - ray grinding cleaner take 已 排 空 n 1 巡 檢 無 異 常
+Judy_23.wav cpic 84 的 c 042 fan 01 生 產 中 ins 檢 出 同 點 目 檢 區 發 現 異 物 停 機 擦 版 無 效 確 認 同 點 排 除 已 改 abbr odf 產 出 hold
+Judy_25.wav CRUB c 0 的 g 149 man 01 cf torque 過 低 調 整 nip 後 仍 過 低 確 認 用 0 . 92 下 1 片 確 認 OK 已 更 換 roller
+Judy_27.wav cpic 97 的 post - bake 爐 2 3 進 行 溫 控 巡 檢 爐 二 溫 度 230 爐 三 溫 度 230 tp 顯 示 爐 二 溫 度 範 圍 229 ~ 231
+Judy_29.wav psa macro 機 放 片 後 當 機 確 認 area sensor 異 常 手 動 調 整 bl y 1 軸 後 原 點 OK 進 片 無 異 常 已 交 還 線 上
+Judy_3.wav cpic 84 的 a 069 vtn 01 tft run 貨 中 alignment error 經 調 整 後 印 刷 位 置 OK 10 片 dummy 接 貨 後 精 度 OK sorting 有 兩 片 偏 移 但 未 蓋 到 aa 區
+Judy_31.wav CRUB b 0 的 上 游 測 厚 機 異 常 控 制 器 異 常 碼 error 40 和 error 20 重 開 控 制 器 後 OK 確 認 線 路 及 測 厚 計 無 異 常
+Judy_33.wav aoi 機 臺 g 121 ean 01 首 片 誤 判 顆 數 破 千 調 整 對 位 mark 和 閥 值 誤 判 顆 數 從 1000 降 至 126 暫 時 放 寬 閥 值 掃 描
+Judy_35.wav g 101 han 01 rub bing rework 復 判 確 認 5 片 cp 中 有 1 片 拖 曳 及 1 片 cp 共 打 t 54
+Judy_37.wav pi # 8 進 行 復 機 cold run cold run 5 車 dummy + aoi 確 認 無 異 常 defect 交 還 線 上
+Judy_39.wav cpic 84 的 l 側 電 控 箱 新 增 風 扇 散 熱 先 前 左 側 偶 發 kv error 開 啟 電 控 箱 門 有 改 善 今 日 加 裝 風 扇 進 一 步 散 熱
+Judy_41.wav x - ray grinding 的 cleaner 發 生 漏 水 確 認 是 管 路 裂 化 造 成 已 更 換 管 路 及 快 速 接 頭 並 交 接 夜 班 巡 檢
+Judy_43.wav cpic 84 的 c 065 vat 01 生 產 中 發 生 kv error 檢 查 無 異 常 重 啟 機 臺 後 恢 復 真 因 不 明 持 續 監 控
+Judy_45.wav cpic 84 的 u 128 qbn 01 l 側 開 線 確 認 無 異 常 後 交 還 夜 班 cf 已 產 出 並 放 置 在 epp box 內
+Judy_47.wav cpic 94 的 刮 刀 aging 已 上 機 磨 刮 刀 001 並 用 此 開 線 夜 班 下 半 夜 開 始 升 溫 cold run
+Judy_49.wav x - ray grinding 的 r 0606 磨 邊 異 常 已 重 新 rework 該 15 片 待 值 班 人 員 確 認 外 觀
+Judy_5.wav grinding cleaner 的 exit conveyor substrate over run 調 整 sensor 4103 位 置 後 cold run OK 持 續 觀 察
+Judy_51.wav w 245 een 01 泡 版 異 常 印 刷 基 板 邊 緣 浮 起 已 壓 下 泡 版 處 理 待 明 日 掛 版 前 確 認
+Judy_53.wav CRUB a 0 的 u 128 qbn 01 疑 似 來 料 mura 確 認 燈 光 下 可 見 異 常 已 通 知 整 合 值 班 人 員 知 悉
+Judy_55.wav pi # 8 夜 班 復 機 注 意 事 項 確 認 開 線 時 間 聯 繫 廠 務 值 班 調 整 ffu 轉 速 並 於 2 月 5 號 凌 晨 升 溫
+Judy_57.wav pi 膜 厚 機 的 pc 及 銀 幕 無 電 源 確 認 銀 幕 可 點 亮 但 pc 無 法 啟 動 已 還 線 上 待 常 日 班 處 理
+Judy_59.wav ct 1 的 g 084 sn 05 cp 散 已 通 知 n 2 檢 出 cp 散 * 3 並 預 定 下 週 一 借 機 處 理
+Judy_61.wav uv 1 - 3 自 校 pi 拉 力 器 送 校 夜 班 已 拿 出 放 置 桌 上 待 開 線 時 再 攜 入 量 測
+Judy_63.wav cpic 84 的 r 側 6814 鎖 針 管 位 置 漏 液 已 更 換 針 管 並 裁 軟 管 後 測 試 OK
+Judy_65.wav CRUB b 2 的 前 usc 測 後 通 訊 異 常 已 重 啟 控 制 器 並 恢 復 正 常 運 行
+Judy_67.wav fb 的 空 調 機 # 2 & # 3 巡 檢 確 認 無 漏 水
+Judy_69.wav 自 主 巡 檢 app 已 完 成
+Judy_7.wav g 121 ean 01 run 貨 注 意 事 項 a 或 b 機 各 3 車 先 投 入 odf 開 線 確 認 無 band mura 後 再 開 線 sample 片 已 放 置 並 交 接 請 值 班 人 員 檢 查
+Judy_9.wav cpic 94 的 g 121 ean 01 縮 膜 檢 發 現 劃 記 mura 確 認 apr 版 被 酒 精 筆 劃 記 污 染 已 更 換 版 並 通 知 相 關 人 員 hold 問 題 片 其 他 片 改 abbr 續 run
+lung_02.wav x - ray grinding 的 r 1714 as 03 換 線 時 發 現 真 空 值 異 常 經 更 換 stage 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 值 班 人 員 重 置 437363 stage nitoflon
+lung_04.wav laser marking 的 u 104 qbn 01 首 片 無 法 辨 識 確 認 laser # 2 3 4 vision 檔 recipe 遺 失 已 copy vision 檔 並 重 投 首 片 確 認 laser OK
+lung_06.wav x - ray grinding 機 臺 進 行 r 1818 as 01 換 線 確 認 stage 更 換 cleaner recipe 單 片 研 磨 精 度 調 整 OK 共 磨 3 車 10 片 背 面 有 輕 微 髒 污
+lung_08.wav x - ray grinding 的 cut # 1 和 磨 邊 機 被 rd 借 用 已 建 立 新 recipe grinding 可 借 用 recipe 47 已 知 會 rd 下 次 只 需 知 會 值 班 即 可
+lung_10.wav c 1 gd 20 的 r 1212 gd 01 首 片 qcs 已 研 磨 並 調 整 精 度 cleaner 清 洗 時 需 同 時 開 shower 1 及 shower 2 夜 班 生 產 時 需 巡 檢 手 動 磨 邊 機 有 無 漏 液
+lung_12.wav laser 機 臺 進 行 v 050 len 01 recipe 建 立 確 認 並 微 調 靶 區 點 位 手 動 試 打 2 d code 與 文 字 id 位 置 確 認 全 數 打 到 後 release 生 產
+lung_14.wav odf 小 光 箱 的 c 101 eat 04 pi 同 點 11 片 覆 判 劃 記 t 510 release rub rework 覆 判 OK o 1 確 認 是 soft touch
+lung_16.wav cut 1 2 的 r 1717 gd 01 b - m 切 割 道 有 有 機 膜 層 導 致 耳 料 難 剝 已 加 重 刀 壓 至 1 . 2 刀 深 0 . 105 測 試 中 切 小 位 置 正 常 已 反 映 給 rd
+lung_18.wav CRUB a 0 本 體 默 停 確 認 電 控 箱 無 異 常 拔 片 後 狀 況 相 同 更 換 amp 後 調 整 設 定 值 至 150 release run 基 板 有 加 chip note
+lung_20.wav 小 型 磨 邊 機 r 0606 ah 01 目 檢 發 現 crack 停 線 更 換 砥 石 並 重 新 校 正 確 認 研 磨 精 度 OK rework 7 片 有 一 片 無 效 重 新 確 認 後 開 線
+lung_22.wav CRUB b 2 的 上 流 ir 旋 轉 servo motor 異 常 確 認 過 電 流 問 題 更 換 備 品 後 測 試 OK 下 一 片 ps wall 確 認 ir 旋 轉 作 動 無 異 常
+lung_24.wav 小 光 箱 檢 出 配 向 不 良 確 認 為 水 草 引 伸 出 問 題 經 抽 檢 後 無 異 常 與 值 班 人 員 確 認 後 轉 開 線 ct 1 後 續 抽 檢 rework tft 211 g 4 e 無 異 常
+lung_26.wav laser marking 的 u 104 qbn 01 漏 打 異 常 檢 查 id hxn 425558703 有 54 片 漏 打 已 補 打 其 它 片 無 漏 打
+lung_28.wav x - ray grinding 的 u 139 cut 01 換 線 及 確 認 cf 2 door 2 漏 液 擦 拭 生 鏽 鐵 片 後 OK 調 整 研 磨 精 度 後 OK
+lung_30.wav CRUB c 0 的 龍 門 回 原 點 位 置 ng 與 encoder 不 一 致 需 將 roller 往 負 45 度 行 走 至 - 45 度 再 回 到 零 點 位 置 才 會 OK
+lung_32.wav pi rework 復 機 交 接 先 開 r 700 及 r 800 chillr 2 按 start 再 開 pump 循 環 水 閥 並 啟 動 pump
+lung_34.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 後 顯 示 正 常 懷 疑 排 線 接 觸 不 良 已 訂 購 螢 幕 及 排 線 假 日 只 run r 1717 as 06
+lung_36.wav fb 機 臺 手 動 磨 邊 更 換 recipe 已 更 換 為 r 1210 as 02 完 成 歸 零 校 正 ccd 教 導 及 精 度 調 整 單 片 研 磨 無 異 常
+lung_38.wav CRUB b 2 的 本 體 x - ray error 重 開 控 制 器 後 手 動 測 試 無 異 常 後 更 換 備 品 並 多 次 測 試 最 終 排 除 異 常 交 還 線 上
+lung_40.wav pi cleaner 的 生 菌 數 確 認 pi # 8 及 pi # 9 生 菌 數 為 0 pi # 9 cleaner 已 進 行 3 次 take 排 補
+lung_42.wav pi # 9 aoi 確 認 開 線 發 現 連 續 3 顆 疑 似 散 狀 調 整 ak 部 快 速 接 頭 後 重 新 清 洗 檢 查 最 終 確 認 無 異 常 defect
+lung_44.wav apr 版 cleaner 的 take 1 已 到 枚 數 131 已 將 take 1 排 空 待 2 月 14 後 更 換 濾 芯 及 補 nnp
+lung_46.wav psa 2 cut 的 c 070 vw 04 進 2 cut 後 stage 真 空 異 常 調 整 基 板 後 真 空 OK 請 日 班 再 確 認
+lung_48.wav cfgd 20 的 小 型 手 動 磨 邊 機 漏 液 清 除 右 側 排 水 孔 異 物 後 積 水 排 除 地 板 擦 拭 乾 淨 觀 察 後 無 再 發 生
+lung_50.wav cut 1 2 的 y 173 eun 01 ucof 位 置 有 問 題 暫 時 不 能 切 rd 確 認 後 調 整 完 成 已 切
+lung_52.wav laser mark 的 u 104 qbn 01 異 常 通 報 經 確 認 後 無 漏 打 線 上 辨 識 不 良 問 題 已 解 決
+lung_54.wav cpic 84 的 l 002 刮 刀 片 lift time 到 達 已 更 新 刮 刀 片 及 擋 座 並 派 上 機 臺 補 磨
+lung_56.wav cut 1 2 的 y 173 eun 01 std 因 位 置 問 題 暫 時 不 能 切 已 通 知 rd 明 天 到 場 確 認
+lung_58.wav cpic 84 的 c 065 vvt 01 l 側 開 線 確 認 a 輪 膜 面 ito 和 2 t 2 c 均 正 常
+lung_60.wav pi rework 發 現 有 漏 氣 聲 確 認 漏 氣 聲 在 r 700 更 換 新 的 氣 壓 管 後 測 試 OK
+lung_62.wav cpic 82 的 uv 電 箱 移 位 重 新 鑽 孔 攻 牙 並 往 下 移 約 10 cm 電 箱 門 可 開 啟
+lung_64.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 螢 幕 後 有 短 暫 畫 面 已 請 值 班 人 員 處 理
+lung_66.wav 存 放 實 驗 pi 液 冰 箱 故 障 巡 檢 發 現 漏 水 點 已 用 盛 接 盤 接 水
+lung_68.wav aoi 機 臺 檢 查 正 常 cp 平 均 為 7 顆
+lung_70.wav rub 的 a b 機 本 體 ffu 已 開 啟
+Ming_1.wav x - ray grinding 的 u 139 cut 01 換 線 400320 更 換 recipe stage 確 認 cleaner recipe 確 認 u d recipe 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+Ming_11.wav odf 後 光 箱 的 c 042 fan 01 發 現 固 定 位 置 圓 形 mura 像 白 丸 mura 小 光 箱 看 不 到 ct 1 pass 剖 片 後 仍 不 易 看 見 已 key in m 2
+Ming_13.wav cpic 84 的 left side g 104 vtn 01 開 線 ito 出 現 不 明 mura 經 過 多 次 擦 版 和 重 下 ito 確 認 最 終 目 檢 確 認 OK 已 release run
+Ming_15.wav fb 的 r 1714 as 03 換 線 已 更 換 recipe 並 確 認 stage cleaner recipe 和 u d recipe 單 片 研 磨 精 度 調 整 確 認 OK
+Ming_17.wav odf 小 光 箱 的 首 片 a 070 ean 03 水 草 ng 確 認 有 3 排 水 草 較 深 隨 機 抽 檢 後 全 數 30 組 hold 切 ct 1 確 認 早 上 水 草 黑 畫 面 遮 不 住 判 ng
+Ming_19.wav clsm 10 的 u 128 qbn 01 laser # 1 雷 射 偏 差 已 使 用 id hdy 4200162 - 01 和 hdy 4200162 - 10 各 1 片 膜 劃 記 v 2
+Ming_21.wav 機 臺 進 行 fab 巡 檢 cold run 後 x - ray grinding cleaner take 已 排 空 n 1 巡 檢 無 異 常
+Ming_23.wav cpic 84 的 c 042 fan 01 生 產 中 ins 檢 出 同 點 目 檢 區 發 現 異 物 停 機 擦 版 無 效 確 認 同 點 排 除 已 改 abbr odf 產 出 hold
+Ming_25.wav CRUB c 0 的 g 149 man 01 cf torque 過 低 調 整 nip 後 仍 過 低 確 認 用 0 . 92 下 1 片 確 認 OK 已 更 換 roller
+Ming_27.wav cpic 97 的 post - bake 爐 2 3 進 行 溫 控 巡 檢 爐 二 溫 度 230 爐 三 溫 度 230 tp 顯 示 爐 二 溫 度 範 圍 229 ~ 231
+Ming_29.wav psa macro 機 放 片 後 當 機 確 認 area sensor 異 常 手 動 調 整 bl y 1 軸 後 原 點 OK 進 片 無 異 常 已 交 還 線 上
+Ming_3.wav cpic 84 的 a 069 vtn 01 tft run 貨 中 alignment error 經 調 整 後 印 刷 位 置 OK 10 片 dummy 接 貨 後 精 度 OK sorting 有 兩 片 偏 移 但 未 蓋 到 aa 區
+Ming_31.wav CRUB b 0 的 上 游 測 厚 機 異 常 控 制 器 異 常 碼 error 40 和 error 20 重 開 控 制 器 後 OK 確 認 線 路 及 測 厚 計 無 異 常
+Ming_33.wav aoi 機 臺 g 121 ean 01 首 片 誤 判 顆 數 破 千 調 整 對 位 mark 和 閥 值 誤 判 顆 數 從 1000 降 至 126 暫 時 放 寬 閥 值 掃 描
+Ming_35.wav g 101 han 01 rub bing rework 復 判 確 認 5 片 cp 中 有 1 片 拖 曳 及 1 片 cp 共 打 t 54
+Ming_37.wav pi # 8 進 行 復 機 cold run cold run 5 車 dummy + aoi 確 認 無 異 常 defect 交 還 線 上
+Ming_39.wav cpic 84 的 l 側 電 控 箱 新 增 風 扇 散 熱 先 前 左 側 偶 發 kv error 開 啟 電 控 箱 門 有 改 善 今 日 加 裝 風 扇 進 一 步 散 熱
+Ming_41.wav x - ray grinding 的 cleaner 發 生 漏 水 確 認 是 管 路 裂 化 造 成 已 更 換 管 路 及 快 速 接 頭 並 交 接 夜 班 巡 檢
+Ming_43.wav cpic 84 的 c 065 vat 01 生 產 中 發 生 kv error 檢 查 無 異 常 重 啟 機 臺 後 恢 復 真 因 不 明 持 續 監 控
+Ming_45.wav cpic 84 的 u 128 qbn 01 l 側 開 線 確 認 無 異 常 後 交 還 夜 班 cf 已 產 出 並 放 置 在 epp box 內
+Ming_47.wav cpic 94 的 刮 刀 aging 已 上 機 磨 刮 刀 001 並 用 此 開 線 夜 班 下 半 夜 開 始 升 溫 cold run
+Ming_49.wav x - ray grinding 的 r 0606 磨 邊 異 常 已 重 新 rework 該 15 片 待 值 班 人 員 確 認 外 觀
+Ming_5.wav grinding cleaner 的 exit conveyor substrate over run 調 整 sensor 4103 位 置 後 cold run OK 持 續 觀 察
+Ming_51.wav w 245 een 01 泡 版 異 常 印 刷 基 板 邊 緣 浮 起 已 壓 下 泡 版 處 理 待 明 日 掛 版 前 確 認
+Ming_53.wav CRUB a 0 的 u 128 qbn 01 疑 似 來 料 mura 確 認 燈 光 下 可 見 異 常 已 通 知 整 合 值 班 人 員 知 悉
+Ming_55.wav pi # 8 夜 班 復 機 注 意 事 項 確 認 開 線 時 間 聯 繫 廠 務 值 班 調 整 ffu 轉 速 並 於 2 月 5 號 凌 晨 升 溫
+Ming_57.wav pi 膜 厚 機 的 pc 及 銀 幕 無 電 源 確 認 銀 幕 可 點 亮 但 pc 無 法 啟 動 已 還 線 上 待 常 日 班 處 理
+Ming_59.wav ct 1 的 g 084 sn 05 cp 散 已 通 知 n 2 檢 出 cp 散 * 3 並 預 定 下 週 一 借 機 處 理
+Ming_61.wav uv 1 - 3 自 校 pi 拉 力 器 送 校 夜 班 已 拿 出 放 置 桌 上 待 開 線 時 再 攜 入 量 測
+Ming_63.wav cpic 84 的 r 側 6814 鎖 針 管 位 置 漏 液 已 更 換 針 管 並 裁 軟 管 後 測 試 OK
+Ming_65.wav CRUB b 2 的 前 usc 測 後 通 訊 異 常 已 重 啟 控 制 器 並 恢 復 正 常 運 行
+Ming_67.wav fb 的 空 調 機 # 2 & # 3 巡 檢 確 認 無 漏 水
+Ming_69.wav 自 主 巡 檢 app 已 完 成
+Ming_7.wav g 121 ean 01 run 貨 注 意 事 項 a 或 b 機 各 3 車 先 投 入 odf 開 線 確 認 無 band mura 後 再 開 線 sample 片 已 放 置 並 交 接 請 值 班 人 員 檢 查
+Ming_9.wav cpic 94 的 g 121 ean 01 縮 膜 檢 發 現 劃 記 mura 確 認 apr 版 被 酒 精 筆 劃 記 污 染 已 更 換 版 並 通 知 相 關 人 員 hold 問 題 片 其 他 片 改 abbr 續 run
+Samuel_1.wav x - ray grinding 的 u 139 cut 01 換 線 400320 更 換 recipe stage 確 認 cleaner recipe 確 認 u d recipe 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+Samuel_11.wav odf 後 光 箱 的 c 042 fan 01 發 現 固 定 位 置 圓 形 mura 像 白 丸 mura 小 光 箱 看 不 到 ct 1 pass 剖 片 後 仍 不 易 看 見 已 key in m 2
+Samuel_13.wav cpic 84 的 left side g 104 vtn 01 開 線 ito 出 現 不 明 mura 經 過 多 次 擦 版 和 重 下 ito 確 認 最 終 目 檢 確 認 OK 已 release run
+Samuel_15.wav fb 的 r 1714 as 03 換 線 已 更 換 recipe 並 確 認 stage cleaner recipe 和 u d recipe 單 片 研 磨 精 度 調 整 確 認 OK
+Samuel_17.wav odf 小 光 箱 的 首 片 a 070 ean 03 水 草 ng 確 認 有 3 排 水 草 較 深 隨 機 抽 檢 後 全 數 30 組 hold 切 ct 1 確 認 早 上 水 草 黑 畫 面 遮 不 住 判 ng
+Samuel_19.wav clsm 10 的 u 128 qbn 01 laser # 1 雷 射 偏 差 已 使 用 id hdy 4200162 - 01 和 hdy 4200162 - 10 各 1 片 膜 劃 記 v 2
+Samuel_21.wav 機 臺 進 行 fab 巡 檢 cold run 後 x - ray grinding cleaner take 已 排 空 n 1 巡 檢 無 異 常
+Samuel_23.wav cpic 84 的 c 042 fan 01 生 產 中 ins 檢 出 同 點 目 檢 區 發 現 異 物 停 機 擦 版 無 效 確 認 同 點 排 除 已 改 abbr odf 產 出 hold
+Samuel_25.wav CRUB c 0 的 g 149 man 01 cf torque 過 低 調 整 nip 後 仍 過 低 確 認 用 0 . 92 下 1 片 確 認 OK 已 更 換 roller
+Samuel_27.wav cpic 97 的 post - bake 爐 2 3 進 行 溫 控 巡 檢 爐 二 溫 度 230 爐 三 溫 度 230 tp 顯 示 爐 二 溫 度 範 圍 229 ~ 231
+Samuel_29.wav psa macro 機 放 片 後 當 機 確 認 area sensor 異 常 手 動 調 整 bl y 1 軸 後 原 點 OK 進 片 無 異 常 已 交 還 線 上
+Samuel_3.wav cpic 84 的 a 069 vtn 01 tft run 貨 中 alignment error 經 調 整 後 印 刷 位 置 OK 10 片 dummy 接 貨 後 精 度 OK sorting 有 兩 片 偏 移 但 未 蓋 到 aa 區
+Samuel_31.wav CRUB b 0 的 上 游 測 厚 機 異 常 控 制 器 異 常 碼 error 40 和 error 20 重 開 控 制 器 後 OK 確 認 線 路 及 測 厚 計 無 異 常
+Samuel_33.wav aoi 機 臺 g 121 ean 01 首 片 誤 判 顆 數 破 千 調 整 對 位 mark 和 閥 值 誤 判 顆 數 從 1000 降 至 126 暫 時 放 寬 閥 值 掃 描
+Samuel_35.wav g 101 han 01 rub bing rework 復 判 確 認 5 片 cp 中 有 1 片 拖 曳 及 1 片 cp 共 打 t 54
+Samuel_37.wav pi # 8 進 行 復 機 cold run cold run 5 車 dummy + aoi 確 認 無 異 常 defect 交 還 線 上
+Samuel_39.wav cpic 84 的 l 側 電 控 箱 新 增 風 扇 散 熱 先 前 左 側 偶 發 kv error 開 啟 電 控 箱 門 有 改 善 今 日 加 裝 風 扇 進 一 步 散 熱
+Samuel_41.wav x - ray grinding 的 cleaner 發 生 漏 水 確 認 是 管 路 裂 化 造 成 已 更 換 管 路 及 快 速 接 頭 並 交 接 夜 班 巡 檢
+Samuel_43.wav cpic 84 的 c 065 vat 01 生 產 中 發 生 kv error 檢 查 無 異 常 重 啟 機 臺 後 恢 復 真 因 不 明 持 續 監 控
+Samuel_45.wav cpic 84 的 u 128 qbn 01 l 側 開 線 確 認 無 異 常 後 交 還 夜 班 cf 已 產 出 並 放 置 在 epp box 內
+Samuel_47.wav cpic 94 的 刮 刀 aging 已 上 機 磨 刮 刀 001 並 用 此 開 線 夜 班 下 半 夜 開 始 升 溫 cold run
+Samuel_49.wav x - ray grinding 的 r 0606 磨 邊 異 常 已 重 新 rework 該 15 片 待 值 班 人 員 確 認 外 觀
+Samuel_5.wav grinding cleaner 的 exit conveyor substrate over run 調 整 sensor 4103 位 置 後 cold run OK 持 續 觀 察
+Samuel_51.wav w 245 een 01 泡 版 異 常 印 刷 基 板 邊 緣 浮 起 已 壓 下 泡 版 處 理 待 明 日 掛 版 前 確 認
+Samuel_53.wav CRUB a 0 的 u 128 qbn 01 疑 似 來 料 mura 確 認 燈 光 下 可 見 異 常 已 通 知 整 合 值 班 人 員 知 悉
+Samuel_55.wav pi # 8 夜 班 復 機 注 意 事 項 確 認 開 線 時 間 聯 繫 廠 務 值 班 調 整 ffu 轉 速 並 於 2 月 5 號 凌 晨 升 溫
+Samuel_57.wav pi 膜 厚 機 的 pc 及 銀 幕 無 電 源 確 認 銀 幕 可 點 亮 但 pc 無 法 啟 動 已 還 線 上 待 常 日 班 處 理
+Samuel_59.wav ct 1 的 g 084 sn 05 cp 散 已 通 知 n 2 檢 出 cp 散 * 3 並 預 定 下 週 一 借 機 處 理
+Samuel_61.wav uv 1 - 3 自 校 pi 拉 力 器 送 校 夜 班 已 拿 出 放 置 桌 上 待 開 線 時 再 攜 入 量 測
+Samuel_63.wav cpic 84 的 r 側 6814 鎖 針 管 位 置 漏 液 已 更 換 針 管 並 裁 軟 管 後 測 試 OK
+Samuel_65.wav CRUB b 2 的 前 usc 測 後 通 訊 異 常 已 重 啟 控 制 器 並 恢 復 正 常 運 行
+Samuel_67.wav fb 的 空 調 機 # 2 & # 3 巡 檢 確 認 無 漏 水
+Samuel_69.wav 自 主 巡 檢 app 已 完 成
+Samuel_7.wav g 121 ean 01 run 貨 注 意 事 項 a 或 b 機 各 3 車 先 投 入 odf 開 線 確 認 無 band mura 後 再 開 線 sample 片 已 放 置 並 交 接 請 值 班 人 員 檢 查
+Samuel_9.wav cpic 94 的 g 121 ean 01 縮 膜 檢 發 現 劃 記 mura 確 認 apr 版 被 酒 精 筆 劃 記 污 染 已 更 換 版 並 通 知 相 關 人 員 hold 問 題 片 其 他 片 改 abbr 續 run
+Wade_02.wav x - ray grinding 的 r 1714 as 03 換 線 時 發 現 真 空 值 異 常 經 更 換 stage 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 值 班 人 員 重 置 437363 stage nitoflon
+Wade_04.wav laser marking 的 u 104 qbn 01 首 片 無 法 辨 識 確 認 laser # 2 3 4 vision 檔 recipe 遺 失 已 copy vision 檔 並 重 投 首 片 確 認 laser OK
+Wade_06.wav x - ray grinding 機 臺 進 行 r 1818 as 01 換 線 確 認 stage 更 換 cleaner recipe 單 片 研 磨 精 度 調 整 OK 共 磨 3 車 10 片 背 面 有 輕 微 髒 污
+Wade_08.wav x - ray grinding 的 cut # 1 和 磨 邊 機 被 rd 借 用 已 建 立 新 recipe grinding 可 借 用 recipe 47 已 知 會 rd 下 次 只 需 知 會 值 班 即 可
+Wade_12.wav laser 機 臺 進 行 v 050 len 01 recipe 建 立 確 認 並 微 調 靶 區 點 位 手 動 試 打 2 d code 與 文 字 id 位 置 確 認 全 數 打 到 後 release 生 產
+Wade_14.wav odf 小 光 箱 的 c 101 eat 04 pi 同 點 11 片 覆 判 劃 記 t 510 release rub rework 覆 判 OK o 1 確 認 是 soft touch
+Wade_16.wav cut 1 2 的 r 1717 gd 01 b - m 切 割 道 有 有 機 膜 層 導 致 耳 料 難 剝 已 加 重 刀 壓 至 1 . 2 刀 深 0 . 105 測 試 中 切 小 位 置 正 常 已 反 映 給 rd
+Wade_18.wav CRUB a 0 本 體 默 停 確 認 電 控 箱 無 異 常 拔 片 後 狀 況 相 同 更 換 amp 後 調 整 設 定 值 至 150 release run 基 板 有 加 chip note
+Wade_20.wav 小 型 磨 邊 機 r 0606 ah 01 目 檢 發 現 crack 停 線 更 換 砥 石 並 重 新 校 正 確 認 研 磨 精 度 OK rework 7 片 有 一 片 無 效 重 新 確 認 後 開 線
+Wade_22.wav CRUB b 2 的 上 流 ir 旋 轉 servo motor 異 常 確 認 過 電 流 問 題 更 換 備 品 後 測 試 OK 下 一 片 ps wall 確 認 ir 旋 轉 作 動 無 異 常
+Wade_24.wav 小 光 箱 檢 出 配 向 不 良 確 認 為 水 草 引 伸 出 問 題 經 抽 檢 後 無 異 常 與 值 班 人 員 確 認 後 轉 開 線 ct 1 後 續 抽 檢 rework tft 211 g 4 e 無 異 常
+Wade_26.wav laser marking 的 u 104 qbn 01 漏 打 異 常 檢 查 id hxn 425558703 有 54 片 漏 打 已 補 打 其 它 片 無 漏 打
+Wade_28.wav x - ray grinding 的 u 139 cut 01 換 線 及 確 認 cf 2 door 2 漏 液 擦 拭 生 鏽 鐵 片 後 OK 調 整 研 磨 精 度 後 OK
+Wade_30.wav CRUB c 0 的 龍 門 回 原 點 位 置 ng 與 encoder 不 一 致 需 將 roller 往 負 45 度 行 走 至 - 45 度 再 回 到 零 點 位 置 才 會 OK
+Wade_32.wav pi rework 復 機 交 接 先 開 r 700 及 r 800 chillr 2 按 start 再 開 pump 循 環 水 閥 並 啟 動 pump
+Wade_34.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 後 顯 示 正 常 懷 疑 排 線 接 觸 不 良 已 訂 購 螢 幕 及 排 線 假 日 只 run r 1717 as 06
+Wade_36.wav fb 機 臺 手 動 磨 邊 更 換 recipe 已 更 換 為 r 1210 as 02 完 成 歸 零 校 正 ccd 教 導 及 精 度 調 整 單 片 研 磨 無 異 常
+Wade_38.wav CRUB b 2 的 本 體 x - ray error 重 開 控 制 器 後 手 動 測 試 無 異 常 後 更 換 備 品 並 多 次 測 試 最 終 排 除 異 常 交 還 線 上
+Wade_40.wav pi cleaner 的 生 菌 數 確 認 pi # 8 及 pi # 9 生 菌 數 為 0 pi # 9 cleaner 已 進 行 3 次 take 排 補
+Wade_42.wav pi # 9 aoi 確 認 開 線 發 現 連 續 3 顆 疑 似 散 狀 調 整 ak 部 快 速 接 頭 後 重 新 清 洗 檢 查 最 終 確 認 無 異 常 defect
+Wade_44.wav apr 版 cleaner 的 take 1 已 到 枚 數 131 已 將 take 1 排 空 待 2 月 14 後 更 換 濾 芯 及 補 nnp
+Wade_46.wav psa 2 cut 的 c 070 vw 04 進 2 cut 後 stage 真 空 異 常 調 整 基 板 後 真 空 OK 請 日 班 再 確 認
+Wade_48.wav cfgd 20 的 小 型 手 動 磨 邊 機 漏 液 清 除 右 側 排 水 孔 異 物 後 積 水 排 除 地 板 擦 拭 乾 淨 觀 察 後 無 再 發 生
+Wade_50.wav cut 1 2 的 y 173 eun 01 ucof 位 置 有 問 題 暫 時 不 能 切 rd 確 認 後 調 整 完 成 已 切
+Wade_52.wav laser mark 的 u 104 qbn 01 異 常 通 報 經 確 認 後 無 漏 打 線 上 辨 識 不 良 問 題 已 解 決
+Wade_54.wav cpic 84 的 l 002 刮 刀 片 lift time 到 達 已 更 新 刮 刀 片 及 擋 座 並 派 上 機 臺 補 磨
+Wade_56.wav cut 1 2 的 y 173 eun 01 std 因 位 置 問 題 暫 時 不 能 切 已 通 知 rd 明 天 到 場 確 認
+Wade_58.wav cpic 84 的 c 065 vvt 01 l 側 開 線 確 認 a 輪 膜 面 ito 和 2 t 2 c 均 正 常
+Wade_60.wav pi rework 發 現 有 漏 氣 聲 確 認 漏 氣 聲 在 r 700 更 換 新 的 氣 壓 管 後 測 試 OK
+Wade_62.wav cpic 82 的 uv 電 箱 移 位 重 新 鑽 孔 攻 牙 並 往 下 移 約 10 cm 電 箱 門 可 開 啟
+Wade_64.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 螢 幕 後 有 短 暫 畫 面 已 請 值 班 人 員 處 理
+Wade_66.wav 存 放 實 驗 pi 液 冰 箱 故 障 巡 檢 發 現 漏 水 點 已 用 盛 接 盤 接 水
+Wade_68.wav aoi 機 臺 檢 查 正 常 cp 平 均 為 7 顆
+Wade_70.wav rub 的 a b 機 本 體 ffu 已 開 啟
+Winnie_10.wav c 1 gd 20 的 r 1212 gd 01 首 片 qcs 已 研 磨 並 調 整 精 度 cleaner 清 洗 時 需 同 時 開 shower 1 及 shower 2 夜 班 生 產 時 需 巡 檢 手 動 磨 邊 機 有 無 漏 液
+Winnie_12.wav laser 機 臺 進 行 v 050 len 01 recipe 建 立 確 認 並 微 調 靶 區 點 位 手 動 試 打 2 d code 與 文 字 id 位 置 確 認 全 數 打 到 後 release 生 產
+Winnie_14.wav odf 小 光 箱 的 c 101 eat 04 pi 同 點 11 片 覆 判 劃 記 t 510 release rub rework 覆 判 OK o 1 確 認 是 soft touch
+Winnie_16.wav cut 1 2 的 r 1717 gd 01 b - m 切 割 道 有 有 機 膜 層 導 致 耳 料 難 剝 已 加 重 刀 壓 至 1 . 2 刀 深 0 . 105 測 試 中 切 小 位 置 正 常 已 反 映 給 rd
+Winnie_18.wav CRUB a 0 本 體 默 停 確 認 電 控 箱 無 異 常 拔 片 後 狀 況 相 同 更 換 amp 後 調 整 設 定 值 至 150 release run 基 板 有 加 chip note
+Winnie_2.wav x - ray grinding 的 r 1714 as 03 換 線 時 發 現 真 空 值 異 常 經 更 換 stage 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 值 班 人 員 重 置 437363 stage nitoflon
+Winnie_20.wav 小 型 磨 邊 機 r 0606 ah 01 目 檢 發 現 crack 停 線 更 換 砥 石 並 重 新 校 正 確 認 研 磨 精 度 OK rework 7 片 有 一 片 無 效 重 新 確 認 後 開 線
+Winnie_22.wav CRUB b 2 的 上 流 ir 旋 轉 servo motor 異 常 確 認 過 電 流 問 題 更 換 備 品 後 測 試 OK 下 一 片 ps wall 確 認 ir 旋 轉 作 動 無 異 常
+Winnie_24.wav 小 光 箱 檢 出 配 向 不 良 確 認 為 水 草 引 伸 出 問 題 經 抽 檢 後 無 異 常 與 值 班 人 員 確 認 後 轉 開 線 ct 1 後 續 抽 檢 rework tft 211 g 4 e 無 異 常
+Winnie_26.wav laser marking 的 u 104 qbn 01 漏 打 異 常 檢 查 id hxn 425558703 有 54 片 漏 打 已 補 打 其 它 片 無 漏 打
+Winnie_28.wav x - ray grinding 的 u 139 cut 01 換 線 及 確 認 cf 2 door 2 漏 液 擦 拭 生 鏽 鐵 片 後 OK 調 整 研 磨 精 度 後 OK
+Winnie_30.wav CRUB c 0 的 龍 門 回 原 點 位 置 ng 與 encoder 不 一 致 需 將 roller 往 負 45 度 行 走 至 - 45 度 再 回 到 零 點 位 置 才 會 OK
+Winnie_32.wav pi rework 復 機 交 接 先 開 r 700 及 r 800 chillr 2 按 start 再 開 pump 循 環 水 閥 並 啟 動 pump
+Winnie_34.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 後 顯 示 正 常 懷 疑 排 線 接 觸 不 良 已 訂 購 螢 幕 及 排 線 假 日 只 run r 1717 as 06
+Winnie_36.wav fb 機 臺 手 動 磨 邊 更 換 recipe 已 更 換 為 r 1210 as 02 完 成 歸 零 校 正 ccd 教 導 及 精 度 調 整 單 片 研 磨 無 異 常
+Winnie_38.wav CRUB b 2 的 本 體 x - ray error 重 開 控 制 器 後 手 動 測 試 無 異 常 後 更 換 備 品 並 多 次 測 試 最 終 排 除 異 常 交 還 線 上
+Winnie_4.wav laser marking 的 u 104 qbn 01 首 片 無 法 辨 識 確 認 laser # 2 3 4 vision 檔 recipe 遺 失 已 copy vision 檔 並 重 投 首 片 確 認 laser OK
+Winnie_40.wav pi cleaner 的 生 菌 數 確 認 pi # 8 及 pi # 9 生 菌 數 為 0 pi # 9 cleaner 已 進 行 3 次 take 排 補
+Winnie_42.wav pi # 9 aoi 確 認 開 線 發 現 連 續 3 顆 疑 似 散 狀 調 整 ak 部 快 速 接 頭 後 重 新 清 洗 檢 查 最 終 確 認 無 異 常 defect
+Winnie_44.wav apr 版 cleaner 的 take 1 已 到 枚 數 131 已 將 take 1 排 空 待 2 月 14 後 更 換 濾 芯 及 補 nnp
+Winnie_46.wav psa 2 cut 的 c 070 vw 04 進 2 cut 後 stage 真 空 異 常 調 整 基 板 後 真 空 OK 請 日 班 再 確 認
+Winnie_48.wav cfgd 20 的 小 型 手 動 磨 邊 機 漏 液 清 除 右 側 排 水 孔 異 物 後 積 水 排 除 地 板 擦 拭 乾 淨 觀 察 後 無 再 發 生
+Winnie_50.wav cut 1 2 的 y 173 eun 01 ucof 位 置 有 問 題 暫 時 不 能 切 rd 確 認 後 調 整 完 成 已 切
+Winnie_52.wav laser mark 的 u 104 qbn 01 異 常 通 報 經 確 認 後 無 漏 打 線 上 辨 識 不 良 問 題 已 解 決
+Winnie_54.wav cpic 84 的 l 002 刮 刀 片 lift time 到 達 已 更 新 刮 刀 片 及 擋 座 並 派 上 機 臺 補 磨
+Winnie_56.wav cut 1 2 的 y 173 eun 01 std 因 位 置 問 題 暫 時 不 能 切 已 通 知 rd 明 天 到 場 確 認
+Winnie_58.wav cpic 84 的 c 065 vvt 01 l 側 開 線 確 認 a 輪 膜 面 ito 和 2 t 2 c 均 正 常
+Winnie_6.wav x - ray grinding 機 臺 進 行 r 1818 as 01 換 線 確 認 stage 更 換 cleaner recipe 單 片 研 磨 精 度 調 整 OK 共 磨 3 車 10 片 背 面 有 輕 微 髒 污
+Winnie_60.wav pi rework 發 現 有 漏 氣 聲 確 認 漏 氣 聲 在 r 700 更 換 新 的 氣 壓 管 後 測 試 OK
+Winnie_62.wav cpic 82 的 uv 電 箱 移 位 重 新 鑽 孔 攻 牙 並 往 下 移 約 10 cm 電 箱 門 可 開 啟
+Winnie_64.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 螢 幕 後 有 短 暫 畫 面 已 請 值 班 人 員 處 理
+Winnie_66.wav 存 放 實 驗 pi 液 冰 箱 故 障 巡 檢 發 現 漏 水 點 已 用 盛 接 盤 接 水
+Winnie_68.wav aoi 機 臺 檢 查 正 常 cp 平 均 為 7 顆
+Winnie_70.wav rub 的 a b 機 本 體 ffu 已 開 啟
+Winnie_8.wav x - ray grinding 的 cut # 1 和 磨 邊 機 被 rd 借 用 已 建 立 新 recipe grinding 可 借 用 recipe 47 已 知 會 rd 下 次 只 需 知 會 值 班 即 可
+Yao_10.wav c 1 gd 20 的 r 1212 gd 01 首 片 qcs 已 研 磨 並 調 整 精 度 cleaner 清 洗 時 需 同 時 開 shower 1 及 shower 2 夜 班 生 產 時 需 巡 檢 手 動 磨 邊 機 有 無 漏 液
+Yao_12.wav laser 機 臺 進 行 v 050 len 01 recipe 建 立 確 認 並 微 調 靶 區 點 位 手 動 試 打 2 d code 與 文 字 id 位 置 確 認 全 數 打 到 後 release 生 產
+Yao_14.wav odf 小 光 箱 的 c 101 eat 04 pi 同 點 11 片 覆 判 劃 記 t 510 release rub rework 覆 判 OK o 1 確 認 是 soft touch
+Yao_16.wav cut 1 2 的 r 1717 gd 01 b - m 切 割 道 有 有 機 膜 層 導 致 耳 料 難 剝 已 加 重 刀 壓 至 1 . 2 刀 深 0 . 105 測 試 中 切 小 位 置 正 常 已 反 映 給 rd
+Yao_18.wav CRUB a 0 本 體 默 停 確 認 電 控 箱 無 異 常 拔 片 後 狀 況 相 同 更 換 amp 後 調 整 設 定 值 至 150 release run 基 板 有 加 chip note
+Yao_2.wav x - ray grinding 的 r 1714 as 03 換 線 時 發 現 真 空 值 異 常 經 更 換 stage 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 值 班 人 員 重 置 437363 stage nitoflon
+Yao_20.wav 小 型 磨 邊 機 r 0606 ah 01 目 檢 發 現 crack 停 線 更 換 砥 石 並 重 新 校 正 確 認 研 磨 精 度 OK rework 7 片 有 一 片 無 效 重 新 確 認 後 開 線
+Yao_22.wav CRUB b 2 的 上 流 ir 旋 轉 servo motor 異 常 確 認 過 電 流 問 題 更 換 備 品 後 測 試 OK 下 一 片 ps wall 確 認 ir 旋 轉 作 動 無 異 常
+Yao_24.wav 小 光 箱 檢 出 配 向 不 良 確 認 為 水 草 引 伸 出 問 題 經 抽 檢 後 無 異 常 與 值 班 人 員 確 認 後 轉 開 線 ct 1 後 續 抽 檢 rework tft 211 g 4 e 無 異 常
+Yao_26.wav laser marking 的 u 104 qbn 01 漏 打 異 常 檢 查 id hxn 425558703 有 54 片 漏 打 已 補 打 其 它 片 無 漏 打
+Yao_28.wav x - ray grinding 的 u 139 cut 01 換 線 及 確 認 cf 2 door 2 漏 液 擦 拭 生 鏽 鐵 片 後 OK 調 整 研 磨 精 度 後 OK
+Yao_30.wav CRUB c 0 的 龍 門 回 原 點 位 置 ng 與 encoder 不 一 致 需 將 roller 往 負 45 度 行 走 至 - 45 度 再 回 到 零 點 位 置 才 會 OK
+Yao_32.wav pi rework 復 機 交 接 先 開 r 700 及 r 800 chillr 2 按 start 再 開 pump 循 環 水 閥 並 啟 動 pump
+Yao_34.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 後 顯 示 正 常 懷 疑 排 線 接 觸 不 良 已 訂 購 螢 幕 及 排 線 假 日 只 run r 1717 as 06
+Yao_36.wav fb 機 臺 手 動 磨 邊 更 換 recipe 已 更 換 為 r 1210 as 02 完 成 歸 零 校 正 ccd 教 導 及 精 度 調 整 單 片 研 磨 無 異 常
+Yao_38.wav CRUB b 2 的 本 體 x - ray error 重 開 控 制 器 後 手 動 測 試 無 異 常 後 更 換 備 品 並 多 次 測 試 最 終 排 除 異 常 交 還 線 上
+Yao_4.wav laser marking 的 u 104 qbn 01 首 片 無 法 辨 識 確 認 laser # 2 3 4 vision 檔 recipe 遺 失 已 copy vision 檔 並 重 投 首 片 確 認 laser OK
+Yao_40.wav pi cleaner 的 生 菌 數 確 認 pi # 8 及 pi # 9 生 菌 數 為 0 pi # 9 cleaner 已 進 行 3 次 take 排 補
+Yao_42.wav pi # 9 aoi 確 認 開 線 發 現 連 續 3 顆 疑 似 散 狀 調 整 ak 部 快 速 接 頭 後 重 新 清 洗 檢 查 最 終 確 認 無 異 常 defect
+Yao_44.wav apr 版 cleaner 的 take 1 已 到 枚 數 131 已 將 take 1 排 空 待 2 月 14 後 更 換 濾 芯 及 補 nnp
+Yao_46.wav psa 2 cut 的 c 070 vw 04 進 2 cut 後 stage 真 空 異 常 調 整 基 板 後 真 空 OK 請 日 班 再 確 認
+Yao_48.wav cfgd 20 的 小 型 手 動 磨 邊 機 漏 液 清 除 右 側 排 水 孔 異 物 後 積 水 排 除 地 板 擦 拭 乾 淨 觀 察 後 無 再 發 生
+Yao_50.wav cut 1 2 的 y 173 eun 01 ucof 位 置 有 問 題 暫 時 不 能 切 rd 確 認 後 調 整 完 成 已 切
+Yao_52.wav laser mark 的 u 104 qbn 01 異 常 通 報 經 確 認 後 無 漏 打 線 上 辨 識 不 良 問 題 已 解 決
+Yao_54.wav cpic 84 的 l 002 刮 刀 片 lift time 到 達 已 更 新 刮 刀 片 及 擋 座 並 派 上 機 臺 補 磨
+Yao_56.wav cut 1 2 的 y 173 eun 01 std 因 位 置 問 題 暫 時 不 能 切 已 通 知 rd 明 天 到 場 確 認
+Yao_58.wav cpic 84 的 c 065 vvt 01 l 側 開 線 確 認 a 輪 膜 面 ito 和 2 t 2 c 均 正 常
+Yao_6.wav x - ray grinding 機 臺 進 行 r 1818 as 01 換 線 確 認 stage 更 換 cleaner recipe 單 片 研 磨 精 度 調 整 OK 共 磨 3 車 10 片 背 面 有 輕 微 髒 污
+Yao_60.wav pi rework 發 現 有 漏 氣 聲 確 認 漏 氣 聲 在 r 700 更 換 新 的 氣 壓 管 後 測 試 OK
+Yao_62.wav cpic 82 的 uv 電 箱 移 位 重 新 鑽 孔 攻 牙 並 往 下 移 約 10 cm 電 箱 門 可 開 啟
+Yao_64.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 螢 幕 後 有 短 暫 畫 面 已 請 值 班 人 員 處 理
+Yao_66.wav 存 放 實 驗 pi 液 冰 箱 故 障 巡 檢 發 現 漏 水 點 已 用 盛 接 盤 接 水
+Yao_68.wav aoi 機 臺 檢 查 正 常 cp 平 均 為 7 顆
+Yao_70.wav rub 的 a b 機 本 體 ffu 已 開 啟
+Yao_8.wav x - ray grinding 的 cut # 1 和 磨 邊 機 被 rd 借 用 已 建 立 新 recipe grinding 可 借 用 recipe 47 已 知 會 rd 下 次 只 需 知 會 值 班 即 可
+Yucheng_10.wav c 1 gd 20 的 r 1212 gd 01 首 片 qcs 已 研 磨 並 調 整 精 度 cleaner 清 洗 時 需 同 時 開 shower 1 及 shower 2 夜 班 生 產 時 需 巡 檢 手 動 磨 邊 機 有 無 漏 液
+Yucheng_12.wav laser 機 臺 進 行 v 050 len 01 recipe 建 立 確 認 並 微 調 靶 區 點 位 手 動 試 打 2 d code 與 文 字 id 位 置 確 認 全 數 打 到 後 release 生 產
+Yucheng_14.wav odf 小 光 箱 的 c 101 eat 04 pi 同 點 11 片 覆 判 劃 記 t 510 release rub rework 覆 判 OK o 1 確 認 是 soft touch
+Yucheng_16.wav cut 1 2 的 r 1717 gd 01 b - m 切 割 道 有 有 機 膜 層 導 致 耳 料 難 剝 已 加 重 刀 壓 至 1 . 2 刀 深 0 . 105 測 試 中 切 小 位 置 正 常 已 反 映 給 rd
+Yucheng_18.wav CRUB a 0 本 體 默 停 確 認 電 控 箱 無 異 常 拔 片 後 狀 況 相 同 更 換 amp 後 調 整 設 定 值 至 150 release run 基 板 有 加 chip note
+Yucheng_2.wav x - ray grinding 的 r 1714 as 03 換 線 時 發 現 真 空 值 異 常 經 更 換 stage 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 值 班 人 員 重 置 437363 stage nitoflon
+Yucheng_20.wav 小 型 磨 邊 機 r 0606 ah 01 目 檢 發 現 crack 停 線 更 換 砥 石 並 重 新 校 正 確 認 研 磨 精 度 OK rework 7 片 有 一 片 無 效 重 新 確 認 後 開 線
+Yucheng_22.wav CRUB b 2 的 上 流 ir 旋 轉 servo motor 異 常 確 認 過 電 流 問 題 更 換 備 品 後 測 試 OK 下 一 片 ps wall 確 認 ir 旋 轉 作 動 無 異 常
+Yucheng_24.wav 小 光 箱 檢 出 配 向 不 良 確 認 為 水 草 引 伸 出 問 題 經 抽 檢 後 無 異 常 與 值 班 人 員 確 認 後 轉 開 線 ct 1 後 續 抽 檢 rework tft 211 g 4 e 無 異 常
+Yucheng_26.wav laser marking 的 u 104 qbn 01 漏 打 異 常 檢 查 id hxn 425558703 有 54 片 漏 打 已 補 打 其 它 片 無 漏 打
+Yucheng_28.wav x - ray grinding 的 u 139 cut 01 換 線 及 確 認 cf 2 door 2 漏 液 擦 拭 生 鏽 鐵 片 後 OK 調 整 研 磨 精 度 後 OK
+Yucheng_30.wav CRUB c 0 的 龍 門 回 原 點 位 置 ng 與 encoder 不 一 致 需 將 roller 往 負 45 度 行 走 至 - 45 度 再 回 到 零 點 位 置 才 會 OK
+Yucheng_32.wav pi rework 復 機 交 接 先 開 r 700 及 r 800 chillr 2 按 start 再 開 pump 循 環 水 閥 並 啟 動 pump
+Yucheng_34.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 後 顯 示 正 常 懷 疑 排 線 接 觸 不 良 已 訂 購 螢 幕 及 排 線 假 日 只 run r 1717 as 06
+Yucheng_36.wav fb 機 臺 手 動 磨 邊 更 換 recipe 已 更 換 為 r 1210 as 02 完 成 歸 零 校 正 ccd 教 導 及 精 度 調 整 單 片 研 磨 無 異 常
+Yucheng_38.wav CRUB b 2 的 本 體 x - ray error 重 開 控 制 器 後 手 動 測 試 無 異 常 後 更 換 備 品 並 多 次 測 試 最 終 排 除 異 常 交 還 線 上
+Yucheng_4.wav laser marking 的 u 104 qbn 01 首 片 無 法 辨 識 確 認 laser # 2 3 4 vision 檔 recipe 遺 失 已 copy vision 檔 並 重 投 首 片 確 認 laser OK
+Yucheng_40.wav pi cleaner 的 生 菌 數 確 認 pi # 8 及 pi # 9 生 菌 數 為 0 pi # 9 cleaner 已 進 行 3 次 take 排 補
+Yucheng_42.wav pi # 9 aoi 確 認 開 線 發 現 連 續 3 顆 疑 似 散 狀 調 整 ak 部 快 速 接 頭 後 重 新 清 洗 檢 查 最 終 確 認 無 異 常 defect
+Yucheng_44.wav apr 版 cleaner 的 take 1 已 到 枚 數 131 已 將 take 1 排 空 待 2 月 14 後 更 換 濾 芯 及 補 nnp
+Yucheng_46.wav psa 2 cut 的 c 070 vw 04 進 2 cut 後 stage 真 空 異 常 調 整 基 板 後 真 空 OK 請 日 班 再 確 認
+Yucheng_48.wav cfgd 20 的 小 型 手 動 磨 邊 機 漏 液 清 除 右 側 排 水 孔 異 物 後 積 水 排 除 地 板 擦 拭 乾 淨 觀 察 後 無 再 發 生
+Yucheng_50.wav cut 1 2 的 y 173 eun 01 ucof 位 置 有 問 題 暫 時 不 能 切 rd 確 認 後 調 整 完 成 已 切
+Yucheng_52.wav laser mark 的 u 104 qbn 01 異 常 通 報 經 確 認 後 無 漏 打 線 上 辨 識 不 良 問 題 已 解 決
+Yucheng_54.wav cpic 84 的 l 002 刮 刀 片 lift time 到 達 已 更 新 刮 刀 片 及 擋 座 並 派 上 機 臺 補 磨
+Yucheng_56.wav cut 1 2 的 y 173 eun 01 std 因 位 置 問 題 暫 時 不 能 切 已 通 知 rd 明 天 到 場 確 認
+Yucheng_58.wav cpic 84 的 c 065 vvt 01 l 側 開 線 確 認 a 輪 膜 面 ito 和 2 t 2 c 均 正 常
+Yucheng_6.wav x - ray grinding 機 臺 進 行 r 1818 as 01 換 線 確 認 stage 更 換 cleaner recipe 單 片 研 磨 精 度 調 整 OK 共 磨 3 車 10 片 背 面 有 輕 微 髒 污
+Yucheng_60.wav pi rework 發 現 有 漏 氣 聲 確 認 漏 氣 聲 在 r 700 更 換 新 的 氣 壓 管 後 測 試 OK
+Yucheng_62.wav cpic 82 的 uv 電 箱 移 位 重 新 鑽 孔 攻 牙 並 往 下 移 約 10 cm 電 箱 門 可 開 啟
+Yucheng_64.wav cfgd 10 的 cf 1 螢 幕 無 畫 面 拍 打 螢 幕 後 有 短 暫 畫 面 已 請 值 班 人 員 處 理
+Yucheng_66.wav 存 放 實 驗 pi 液 冰 箱 故 障 巡 檢 發 現 漏 水 點 已 用 盛 接 盤 接 水
+Yucheng_68.wav aoi 機 臺 檢 查 正 常 cp 平 均 為 7 顆
+Yucheng_70.wav rub 的 a b 機 本 體 ffu 已 開 啟
+Yucheng_8.wav x - ray grinding 的 cut # 1 和 磨 邊 機 被 rd 借 用 已 建 立 新 recipe grinding 可 借 用 recipe 47 已 知 會 rd 下 次 只 需 知 會 值 班 即 可

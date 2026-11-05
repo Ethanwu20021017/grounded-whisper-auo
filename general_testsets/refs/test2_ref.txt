@@ -1,0 +1,252 @@
+43.wav DPIC 95 的 UV 2 Air purifier 漏 氣 已 更 換 備 品 並 確 認 無 漏 氣 因 無 庫 存 已 請 購 買 3 個 備 品
+44.wav FPIC 86 的 B 047 QN 05 開 線 OLT 有 問 點 停 Sprayer 落 版 後 發 現 白 點 3 T 自 檢 無 異 常
+45.wav HPIC 88 的 H 095 SN 07 R 側 開 線 確 認 B 輸 膜 面 OK OLS 有 異 物 已 下 3 T 3 C 確 認 OK
+47.wav External 的 DSA 3 rd Cutting 時 發 生 壓 力 異 常 線 上 已 自 行 處 理 完 成 但 仍 無 法 確 認 及 拍 照
+48.wav Z Ray Polishing 的 Cutting # 3 FDA 供 給 機 臺 漏 氣 確 認 管 路 脆 化 已 更 換 並 接 回
+49.wav 已 將 流 速 測 量 器 盤 點 單 貼 至 External 機 臺 的 SI # 6 及 SI # 7 上 通 知 組 長 2 月 8 日 盤 點 後 纔 可 撕 掉
+5.wav DB 的 冷 卻 器 # 2 和 # 3 進 行 巡 檢 確 認 無 漏 水
+50.wav LB 的 T 1835 AH 04 配 方 已 設 置 完 成 精 度 調 整 OK 手 動 研 磨 10 片 OK 但 無 法 outline 投 入
+51.wav DPIC 88 在 生 產 中 發 現 SI Screening 叫 不 連 續 問 點 LED 確 認 異 常 pattern 不 是 自 家 造 成 已 進 行 15 dummy 後 確 認 OK 並 通 知 負 責 主 管
+54.wav GPIC 89 的 D 025 CAN 04 生 產 中 SI Scanning 掃 到 問 點 停 線 摩 版 無 異 物 下 MCU 確 認 問 點 排 除 Filtering 共 25 片 機 臺 掃 到 17 片
+55.wav HPIC 86 的 R side H 095 SN 07 開 線 後 2 小 時 印 刷 signal 偏 移 已 重 作 印 刷 signal 確 認 改 為 45 分 鐘 確 認 前 5 串 DF 及 LED 改 Code 件 管
+6.wav Main 機 臺 的 LAB 巡 檢 M 2 巡 檢 無 異 常
+62.wav MPIC 97 # KD 25 DBN 04 開 線 確 認 B 輸 Curing 及 細 絲 探 抓 無 效 更 換 刮 刀 並 磨 面 確 認 OK TCO 有 問 點 停 Sprayer 探 版 3 TD 目 檢 OK
+63.wav Slice 3 4 機 臺 建 立 S 287 HJ 05 中 切 小 料 procedure 名 稱 S 287 HJ 05 NL 編 號 F 2 可 自 動 切 割 無 PE 膜 凹 邊 留 肉 各 外 推 85 um
+67.wav MPIC 97 # KM side H 205 WTN 04 開 線 TCO 出 現 不 明 pattern 經 過 多 次 探 版 和 重 下 TCO 確 認 最 終 目 檢 確 認 OK 已 Dispatch run
+70.wav MPIC 73 # KH 095 FBT 09 縮 模 檢 發 現 Surface Defect TFT 經 確 認 B 輸 膜 面 無 異 常 已 擦 拭 刮 刀 並 排 除 改 fast TDF 產 出 pending
+72.wav TDF 小 光 箱 的 D 201 FBT 07 PE 同 點 14 片 覆 判 動 記 RS * 15 Dispatch Clean rework 覆 判 OK QE 確 認 是 Slight contact
+74.wav MPIC 97 # KM side B 080 FBN 05 同 點 RGB 開 線 停 機 探 版 後 確 認 同 點 排 除 KMD 產 出 5 片 RGB 改 同 Fast TDF 正 常
+76.wav Z Ray Polishing 的 V 249 DUT 08 換 線 500 * 380 更 換 Protocol Position 確 認 Purifier Protocol 確 認 DU Protocol 確 認 單 片 研 磨 精 度 調 整 確 認 OK
+77.wav Z Ray Polishing 的 S 2833 BS 05 換 線 時 發 現 真 空 值 異 常 經 更 換 POSITION 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 再 呈 望 DEV 重 置 528 * 425 position Tefloflon
+78.wav Z Ray Polishing 的 S 2834 HJ 04 換 線 525 * 525 首 次 放 量 已 更 換 Protocol 並 確 認 Position Purifier 和 DU Protocol 單 片 研 磨 精 度 調 整 確 認 OK
+8.wav DB 的 冷 卻 器 # 2 和 # 3 已 開 啟 確 認 無 漏 水
+80.wav GMJ 23 Grinding 機 臺 進 行 OUF 67 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK 交 拋 奇 呈 調 整 切 削 精 度
+83.wav TVJ 61 marking 的 ULB 39 首 片 無 法 辨 識 確 認 TVJ 61 # 2 3 4 FPV 47 檔 ZTM 65 遺 失 已 Copy FPV 47 檔 並 重 投 首 片 確 認 TVJ 61 OK
+86.wav GMJ 23 Grinding 的 YQC 51 Insetr WKH 93 基 座 墊 高 發 現 機 構 不 同 後 墊 高 基 座 測 試 已 改 善 Grinding RXD 28 in line 無 影 響
+9.wav DB 的 冷 卻 器 # 2 & # 3 巡 檢 確 認 無 異 常
+93.wav GMJ 23 Grinding 機 臺 進 行 RLF 48 換 線 確 認 ZTM 65 LQC 27 XPL 48 Recipe 及 精 度 調 整 OK 並 進 行 清 洗 及 篩 汙 檢 查 確 保 無 雜 汙
+95.wav MQF 79 的 生 產 中 UYE 62 POT Shutter 無 法 開 關 已 更 換 DPL 84 模 組 確 認 正 常 開 關 重 新 OXS 51 PORT 確 認 產 出 正 常 GQE 37 run
+96.wav 10 條 G 105 全 氟 O Ring 適 用 於 STO Filter Housing 上 已 置 放 於 STO 400 之 綠 色 工 具 箱 內
+99.wav RD 需 執 行 一 批 AA 0526 9 U 5 BB 58300 WMA 300 Recipe 012 已 發 送 郵 件 通 知 製 程 部 門 執 行 該 批 次 僅 剩 此 批 次 待 處 理
+voice_zh-TW_18955364_21.wav Slice 3 4 機 臺 建 立 S 287 HJ 05 中 切 小 料 procedure 名 稱 S 287 HJ 05 NL 編 號 F 2 可 自 動 切 割 無 PE 膜 凹 邊 留 肉 各 外 推 85 um
+voice_zh-TW_18955396_128.wav AA 0373 AA 0450 AA 0479 為 STO 200 緊 急 PM 更 換 FILTER 後 執 行 之 三 批 PEP 2 其 中 AA 0450 AA 0479 Orbot 檢 測 合 格 AA 0373 因 全 檢 結 果 處 理 時 間 較 長 預 計 今 日 九 點 後 完 成 請 日 班 製 程 部 門 注 意
+voice_zh-TW_18970483_268.wav DPIC 97 的 CCD 3 無 畫 面 確 認 是 Camera 2 控 制 器 問 題 已 更 換 提 供 測 試 OK 畫 面 不 再 閃 爍
+voice_zh-TW_18981334_18.wav TC 的 空 調 機 # 4 & # 6 巡 檢 確 認 無 漏 水
+voice_zh-TW_18998205_150.wav Main 設 備 的 LAB 檢 查 M 2 區 域 檢 測 正 常
+voice_zh-TW_19005214_80.wav PM 期 間 DIW rinse chamber 之 roller 未 旋 轉 檢 查 發 現 皮 帶 齒 輪 固 定 螺 絲 脫 落 導 致 roller 無 法 運 轉 已 將 螺 絲 鎖 緊 後 恢 復 正 常 請 夜 班 人 員 留 意 監 控
+voice_zh-TW_19101228_37.wav TVJ 61 marking 的 ULB 39 首 片 無 法 辨 識 確 認 TVJ 61 # 2 3 4 FPV 47 檔 ZTM 65 遺 失 已 Copy FPV 47 檔 並 重 投 首 片 確 認 TVJ 61 OK
+voice_zh-TW_19112363_247.wav GMJ 23 Grinding 的 YQC 51 Insetr WKH 93 基 座 墊 高 發 現 機 構 不 同 後 墊 高 基 座 測 試 已 改 善 Grinding RXD 28 in line 無 影 響
+voice_zh-TW_19225451_17.wav 因 應 PEP 4 生 產 需 求 先 前 調 整 STO 400 600 之 force drain 開 孔 現 階 段 因 生 產 已 完 成 故 將 force drain 設 定 恢 復 40 至 30 請 值 班 人 員 注 意 監 控 該 兩 設 備 之 濃 度 變 化
+voice_zh-TW_19231664_281.wav Slice 3 4 機 臺 建 立 S 287 HJ 05 中 切 小 料 procedure 名 稱 S 287 HJ 05 NL 編 號 F 2 可 自 動 切 割 無 PE 膜 凹 邊 留 肉 各 外 推 85 um
+voice_zh-TW_19234824_257.wav 已 完 成 PM 剝 離 室 stripper chamber U 型 轉 輪 環 U Turn roller ring D Jet 清 潔 CS 與 離 子 棒 ionizer bar 清 潔 MQC 檢 查 結 果 正 常 DNS 取 出 HP 冷 卻 水 管 路 將 生 成 務 取 驗 廠 務 分 析 結 果 異 常 已 請 值 班 人 員 檢 查 HP 漏 水 情 況
+voice_zh-TW_19234824_67.wav 運 行 測 試 批 次 正 常 已 釋 出 生 產 物 料 TF rework 批 次 004 因 無 報 廢 記 錄 請 DNS 確 認 shutter 開 關 錯 誤 代 碼 未 顯 示 原 因 警 報 僅 顯 示 SBSTR . WTG 而 無 shutter 警 報 信 息
+voice_zh-TW_19243529_273.wav GS 的 空 調 機 # 5 & # 9 巡 檢 確 認 無 漏 水
+voice_zh-TW_19247359_144.wav Stripper dry SBSTR . WTG 基 板 在 D det 與 Dryer chamber 間 傳 送 異 常 檢 測 發 現 D jet chamber 最 後 傳 送 帶 斷 裂 導 致 roller 無 法 轉 動 已 更 換 傳 送 帶 恢 復 正 常 本 批 0 . 5 mm 玻 璃 傳 輸 出 現 停 頓 造 成 兩 片 玻 璃 分 離 AA 0447 Slot 27 玻 璃 破 裂 已 提 交 報 廢 報 告 此 設 備 傳 輸 0 . 5 mm 玻 璃 偶 有 不 順 現 象 請 明 日 DNS 團 隊 重 新 檢 測 D - jet chamber 內 Gap WMA 100 etch 3 SBSTR . WTG 檢 查 發 現 玻 璃 停 滯 於 etch 3 區 域 etch 4 傳 入 roller 運 作 正 常 但 etch 3 傳 出 未 運 作 經 檢 測 etch 3 出 口 端 shutter 無 錯 誤 代 碼 手 動 開 啟 shutter 後 已 恢 復 正 常 運 作
+voice_zh-TW_19251025_103.wav Y Ray Panel detector 的 皮 帶 斷 裂 已 從 備 品 機 更 換 T 7 1800 型 號 皮 帶 測 試 OK
+voice_zh-TW_19251025_130.wav 發 現 AA 0447 # 21 出 現 chipping 現 象 AA 0447 為 研 發 部 RD 實 驗 貨 將 由 日 班 RD 人 員 處 理
+voice_zh-TW_19257395_135.wav RD 需 執 行 一 批 AA 0526 9 U 5 BB 58300 WMA 300 Recipe 012 已 發 送 郵 件 通 知 製 程 部 門 執 行 該 批 次 僅 剩 此 批 次 待 處 理
+voice_zh-TW_19261010_50.wav 因 硝 酸 濃 度 異 常 已 更 換 Na OH 泵 頭 pump head 並 執 行 恆 定 數 據 校 正 新 校 正 值 分 別 為 1 . 055 0 . 945 0 . 97
+voice_zh-TW_19262448_44.wav NPSA 20 # XW 2 到 5 Calibrating Move error 基 準 4 手 動 確 認 sensor 無 變 動 拔 片 軟 屏 後 可 操 作 原 點 復 歸 後 生 產 觀 察 5 片 無 異 常
+voice_zh-TW_19268949_13.wav GMJ 23 Grinding 機 臺 進 行 OUF 67 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK 交 拋 奇 呈 調 整 切 削 精 度
+voice_zh-TW_19268949_135.wav 今 日 PM STO 600 及 MFG PEP 4 生 產 作 業 調 整 STO 400 force drain 參 數 由 80 到 50 變 更 為 40 到 30 因 需 連 續 處 理 PEP 4 PEP 4 生 產 完 成 後 已 將 force drain 參 數 恢 復 至 80 到 50
+voice_zh-TW_19273322_233.wav TDF 小 光 箱 的 D 201 FBT 07 PE 同 點 14 片 覆 判 動 記 RS * 15 Dispatch Clean rework 覆 判 OK QE 確 認 是 Slight contact
+voice_zh-TW_19273322_29.wav XB 的 空 調 機 # 9 & # 10 巡 檢 確 認 無 漏 水
+voice_zh-TW_19277859_110.wav 故 障 代 碼 AK UP exhaust pressure Low alarm 異 常 產 品 無 零 件 料 號 無
+voice_zh-TW_19277859_219.wav Particle 檢 測 數 值 前 次 數 值 177 本 次 數 值 942 客 戶 規 格 值 330 目 前 已 指 示 作 業 人 員 以 Orbot 掃 描 線 上 批 次 AA 0415 835 BB 6 K 700 AA 0213 835 BB 64700 AA 0274 835 BB 6 L 300 單 片 Particle 均 未 超 過 30 顆 故 決 定 繼 續 生 產 請 日 班 設 備 維 護 人 員 於 今 日 下 午 清 潔 Air Knife 並 更 換 水 源
+voice_zh-TW_19280121_171.wav 監 控 STO 200 PM 後 狀 態 抽 樣 4 批 次 AA 0624 875 BB 5 L 300 AA 0486 875 BB 5 K 300 AA 0133 875 BB 5 L 500 AA 0491 875 BB 5 M 400 均 未 檢 測 到 I dirty 情 形
+voice_zh-TW_19288196_246.wav TFT PD 2 到 5 的 DC Protocol 版 本 檢 查 錯 誤 確 認 並 更 新 DC Protocol 修 改 時 間 後 問 題 解 決
+voice_zh-TW_19305511_8.wav AL 分 析 儀 已 更 換 新 Na OH 玻 璃 管 並 安 裝 新 止 付 螺 絲 已 完 成 標 準 液 校 正 及 更 新 酸 液 將 由 夜 班 人 員 取 樣 送 實 驗 室 進 行 量 測
+voice_zh-TW_19313315_96.wav GMJ 23 Grinding 機 臺 進 行 OUF 67 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK 交 拋 奇 呈 調 整 切 削 精 度
+voice_zh-TW_19313771_19.wav 今 日 STO 400 執 行 Ionizer bar bypass 實 驗 將 Indexer 之 Ionizer bar 設 定 為 skip 共 計 執 行 20 lot 已 請 專 員 記 錄 生 產 ID 並 於 完 成 後 通 知 值 班 人 員 請 值 班 人 員 於 執 行 完 成 時 開 啟 Ionizer bar 之 power 及 CDA
+voice_zh-TW_19322502_115.wav GPIC 89 的 D 025 CAN 04 生 產 中 SI Scanning 掃 到 問 點 停 線 摩 版 無 異 物 下 MCU 確 認 問 點 排 除 Filtering 共 25 片 機 臺 掃 到 17 片
+voice_zh-TW_19329246_227.wav ANAC 100 控 酸 結 果 尚 未 達 標 將 於 明 日 繼 續 控 酸 監 測
+voice_zh-TW_19336420_173.wav Z Ray Polishing 的 Cutting # 3 FDA 供 給 機 臺 漏 氣 確 認 管 路 脆 化 已 更 換 並 接 回
+voice_zh-TW_19354261_8.wav MPIC 97 # KD 204 FBT 03 RGB Run 屏 中 檢 出 問 點 探 板 發 現 藍 色 透 明 異 物 檢 出 14 片 異 常 改 Fast Cleaning 後 Pending 住 TDF 產 出
+voice_zh-TW_19368029_142.wav MPIC 97 # KD 204 FBT 03 RGB Run 屏 中 檢 出 問 點 探 板 發 現 藍 色 透 明 異 物 檢 出 14 片 異 常 改 Fast Cleaning 後 Pending 住 TDF 產 出
+voice_zh-TW_19368029_28.wav STO 40 秒 TACT 實 驗 進 行 中 Lot ID 9 U 5 BB 6 E 000 9 U 5 BB 6 E 900 共 10 lots 當 前 工 站 具 有 future hold 狀 態 Recipe 使 用 017 PEP 1 可 使 用 設 備 STO 100 STO 400 STO 600 ； PEP 2 可 使 用 設 備 STO 400 STO 600 ； PEP 3 可 使 用 設 備 STO 100 STO 400 STO 600 ； PEP 4 可 使 用 設 備 STO 400 STO 600 請 假 日 值 班 人 員 協 助 設 定 下 限 參 數
+voice_zh-TW_19393512_184.wav SWD 76 的 RKE 21 TFZ 83 Run 貨 中 BYT 48 error 經 調 整 後 印 刷 位 置 OK 10 片 NVL 15 片 後 精 度 OK CMD 30 有 兩 片 偏 移 但 未 蓋 到 AMC 57 區
+voice_zh-TW_19412213_265.wav LTPC 72 的 KG 126 TN 08 L 側 開 線 確 認 B 輸 膜 面 pass ACF 有 2 顆 同 點 接 到 異 物 QC 確 認 pass
+voice_zh-TW_19477922_12.wav MPIC 73 # KH 095 FBT 09 重 開 線 調 整 Sprayer 位 置 確 認 無 異 常 進 行 TCO 檢 版 目 檢 膜 面 精 度 無 異 常 開 線 後 取 LPD 掃 ROI 需 同 QST 對 比
+voice_zh-TW_19485340_114.wav 假 日 期 間 若 PEP 2 ASO 站 點 使 用 Orbot 檢 測 到 I Dirty 請 執 行 Restripper 程 序 後 再 次 使 用 Orbot 掃 描 確 認 是 否 已 清 除 若 未 清 除 轉 移 至 其 他 STO 設 備 重 新 清 洗 後 再 次 掃 描 確 認 若 仍 無 法 清 除 則 可 判 定 此 I Dirty 非 STO 製 程 所 致 ； 若 成 功 清 除 則 表 明 可 協 助 處 理 此 問 題
+voice_zh-TW_19487344_17.wav STO 400 force drain 設 定 為 80 至 50 而 STO 600 設 定 為 40 至 30 已 修 正 STO 600 參 數 為 80 至 50 與 STO 400 一 致 請 日 班 人 員 監 控 濃 度 變 化
+voice_zh-TW_19497208_126.wav DB 的 冷 卻 器 # 2 和 # 3 已 開 啟 確 認 無 漏 水
+voice_zh-TW_19497208_73.wav GMJ 23 Grinding 機 臺 進 行 HPL 34 換 線 確 認 LQC 27 為 589 * 589 XPL 48 Recipe 為 9 FMJ 92 Recipe 為 7 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_19516543_13.wav AA 0447 # 21 破 損 # 16 和 # 17 MSH 已 檢 查 Mula 請 夜 班 處 理 破 片 清 單 並 妥 善 保 管 物 料 負 責 人 RD 將 進 行 確 認 AA 0447 已 完 成 運 行
+voice_zh-TW_19541271_36.wav DB 的 空 氣 處 理 機 # 2 & # 3 巡 檢 確 認 效 能 穩 定
+voice_zh-TW_19578024_109.wav NPSA 20 # XW 2 到 5 Calibrating Move error 基 準 4 手 動 確 認 sensor 無 變 動 拔 片 軟 屏 後 可 操 作 原 點 復 歸 後 生 產 觀 察 5 片 無 異 常
+voice_zh-TW_19586904_14.wav NSPC 81 的 Washer flush 排 水 已 排 空 容 部 flush 內 ROW 並 通 知 廠 務 端 降 轉 CPU
+voice_zh-TW_19590301_226.wav MPIC 97 # KM side D 095 KBD 08 開 線 TCO 問 點 和 Surface defect 問 題 經 更 換 刮 刀 後 確 認 OK 目 檢 合 格 已 Dispatch run
+voice_zh-TW_19621655_102.wav GMJ 23 Grinding 的 XPL 48 exit transfer error 確 認 PTZ 47 正 常 換 了 第 3 次 控 制 器 電 路 板 纔 可 正 常 動 動 生 產 模 式 觀 察 3 片 傳 片 無 異 常
+voice_zh-TW_19708101_59.wav ANAC 硝 酸 濃 度 測 試 顯 示 偏 差 已 調 整 外 部 常 數 資 料 為 1 . 083 第 一 筆 校 正 數 據 WMA 400 2 B 2 . 12 9 . 35 70 . 68 請 夜 班 比 對 校 正 後 數 值 與 實 驗 室 數 據
+voice_zh-TW_19712614_86.wav ANAC 100 今 日 無 法 執 行 控 酸 測 試 原 因 為 硝 酸 緩 衝 槽 buffer tank 上 端 密 封 不 良 導 致 硝 酸 混 氣 已 通 知 廠 商 重 新 密 封 緩 衝 槽 後 再 進 行 控 酸 操 作 1
+voice_zh-TW_19737148_125.wav 檢 查 WTO 100 D Jet 高 壓 力 規 格 確 認 無 需 更 換 過 濾 器 1
+voice_zh-TW_19737148_216.wav 運 行 測 試 批 次 正 常 已 釋 出 生 產 物 料 TF rework 批 次 004 因 無 報 廢 記 錄 請 DNS 確 認 shutter 開 關 錯 誤 代 碼 未 顯 示 原 因 警 報 僅 顯 示 SBSTR . WTG 而 無 shutter 警 報 信 息
+voice_zh-TW_19738232_210.wav ANAC 100 今 日 無 法 執 行 控 酸 測 試 原 因 為 硝 酸 緩 衝 槽 buffer tank 上 端 密 封 不 良 導 致 硝 酸 混 氣 已 通 知 廠 商 重 新 密 封 緩 衝 槽 後 再 進 行 控 酸 操 作 1
+voice_zh-TW_19739053_279.wav TRUBX 1 復 機 前 NSC 及 本 體 ACU 已 打 開
+voice_zh-TW_19770896_58.wav TRUBX 1 復 機 前 NSC 及 本 體 ACU 已 打 開
+voice_zh-TW_19773922_207.wav DSA 3 Cut 的 B 090 VW 06 準 3 Cut 後 Platform 真 空 異 常 調 整 基 板 後 真 空 OK 當 日 班 再 確 認
+voice_zh-TW_19773922_99.wav DB 的 冷 卻 器 # 2 和 # 3 進 行 巡 檢 確 認 無 漏 水
+voice_zh-TW_19775579_88.wav GMJ 23 Grinding 機 臺 進 行 HPL 34 換 線 確 認 LQC 27 為 589 * 589 XPL 48 Recipe 為 9 FMJ 92 Recipe 為 7 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_19777977_94.wav NSPC 81 的 Washer flush 排 水 已 排 空 容 部 flush 內 ROW 並 通 知 廠 務 端 降 轉 CPU
+voice_zh-TW_19778127_72.wav LTPC 72 的 KG 126 TN 08 L 側 開 線 確 認 B 輸 膜 面 pass ACF 有 2 顆 同 點 接 到 異 物 QC 確 認 pass
+voice_zh-TW_19807535_101.wav TFT PD 2 到 5 的 DC Protocol 版 本 檢 查 錯 誤 確 認 並 更 新 DC Protocol 修 改 時 間 後 問 題 解 決
+voice_zh-TW_19875838_73.wav 已 完 成 RD 硫 酸 貨 品 AA 0526 recipe 012 運 行
+voice_zh-TW_19981961_254.wav NPSA 20 # XW 2 到 5 Calibrating Move error 基 準 4 手 動 確 認 sensor 無 變 動 拔 片 軟 屏 後 可 操 作 原 點 復 歸 後 生 產 觀 察 5 片 無 異 常
+voice_zh-TW_20008121_143.wav LH Repair 的 S 六 百 帳 號 及 密 碼 問 題 確 認 復 用 舊 帳 號 和 密 碼 問 題 解 決
+voice_zh-TW_20127543_66.wav MVDK 72 的 H 231 LTN 03 收 線 後 驗 版 昨 晚 Y 標 記 汙 染 經 ACF 檢 箱 確 認 " Y " 記 號 不 可 見
+voice_zh-TW_20134134_167.wav GMJ 23 Grinding 機 臺 進 行 HPL 34 換 線 確 認 LQC 27 為 589 * 589 XPL 48 Recipe 為 9 FMJ 92 Recipe 為 7 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_20134134_46.wav skip ionizer bar 30 lot 請 設 備 工 程 師 處 理 ionizer bar 恢 復 事 宜 CDA 閥 門 調 整 後 將 通 知 值 班 工 程 師 請 特 別 注 意
+voice_zh-TW_20289194_78.wav SPIC 87 的 D 202 EAN 05 發 現 不 明 亮 點 確 認 每 片 都 有 已 通 知 整 合 值 班 無 殘 貨 可 留 已 全 數 投 入
+voice_zh-TW_20289831_250.wav Z Ray Polishing 的 S 2929 BS 07 和 S 2833 BS 10 SIGN 調 整 四 邊 已 粗 調 S 2929 四 角 無 法 確 認 請 退 600 到 900 再 行 調 整
+voice_zh-TW_20289860_129.wav 已 開 立 ECS 單 要 求 製 造 部 門 每 日 提 供 2 批 PEP 2 產 品 至 MOR 200 進 行 監 控 使 用 Recipe 17 M 19 E 04 P 2 I Dirty 請 值 班 人 員 關 注 此 事 項 今 日 已 掃 描 一 批 僅 發 現 少 量 疑 似 Particle Orbot 未 檢 測 到 Dirty 請 明 日 值 班 人 員 持 續 追 蹤
+voice_zh-TW_20290193_6.wav DB 的 空 氣 調 節 器 # 2 & # 3 運 行 檢 測 確 認 系 統 完 好
+voice_zh-TW_20484658_71.wav Z Ray Polishing 的 S 2929 BS 07 換 線 及 purifier 出 口 默 停 調 整 Protocol 和 detector 位 置 後 機 臺 運 轉 正 常 後 續 觀 察 無 異 常
+voice_zh-TW_20566245_65.wav 運 行 Dummy 程 序 時 發 生 etch 2 傳 輸 錯 誤 transfer error 檢 查 顯 示 基 板 在 etch 2 階 段 應 傳 送 至 etch 3 但 基 板 呈 現 旋 轉 狀 態 此 異 常 導 致 前 端 撞 擊 到 etch 3 造 成 破 片 進 一 步 檢 查 發 現 etch 2 導 引 輪 guide roller 螺 絲 鬆 脫 引 起 導 引 輪 位 移 致 使 基 板 旋 轉 並 破 裂
+voice_zh-TW_20575664_130.wav WMA 300 Tank 2 B 磷 酸 濃 度 持 續 下 降 12 月 1 日 4 時 測 量 濃 度 僅 剩 69 . 60 % 已 排 空 更 換 新 酸 並 處 理 13 500 片 產 品 ANAC 分 析 濃 度 記 錄 Tank 1 B 1 . 80 % 8 . 90 % 70 . 60 % ； Tank 2 B 1 . 89 % 9 . 17 % 69 . 60 %
+voice_zh-TW_20575664_5.wav Cut 2 的 P 1823 AS 12 重 建 Signal 因 背 景 不 同 造 成 誤 判 已 用 放 量 產 品 重 建 Signal 測 試 OK
+voice_zh-TW_20585153_253.wav RD 需 執 行 一 批 AA 0526 9 U 5 BB 58300 WMA 300 Recipe 012 已 發 送 郵 件 通 知 製 程 部 門 執 行 該 批 次 僅 剩 此 批 次 待 處 理
+voice_zh-TW_20719668_237.wav TRUBA 4 的 moonview 已 更 換 確 認 真 空 無 異 常
+voice_zh-TW_20741621_133.wav ALTERNATE 的 KD 060 WWN 04 有 5 片 角 落 破 片 確 認 ID 33 S 5 P 可 投 ID 33 Y 6 E 33 R 5 S 有 硬 片 厚 敲 斷 長 請 值 班 交 接 此 9 層 是 否 可 投
+voice_zh-TW_20825279_200.wav DPIC 95 進 行 HP 節 能 已 通 知 廠 務 降 轉 ACU
+voice_zh-TW_20825279_75.wav DB 的 冷 卻 器 # 2 和 # 3 已 開 啟 確 認 無 漏 水
+voice_zh-TW_20853654_223.wav Support area 環 氧 樹 脂 鋪 設 工 程 第 一 階 段 已 完 成 目 前 按 計 劃 每 四 小 時 測 量 一 次 微 粒 放 置 於 WMA 100 旁 並 監 控 線 上 數 值 是 否 異 常
+voice_zh-TW_20853654_64.wav 已 開 立 ECS 單 要 求 製 造 部 門 每 日 提 供 2 批 PEP 2 產 品 至 MOR 200 進 行 監 控 使 用 Recipe 17 M 19 E 04 P 2 I Dirty 請 值 班 人 員 關 注 此 事 項 今 日 已 掃 描 一 批 僅 發 現 少 量 疑 似 Particle Orbot 未 檢 測 到 Dirty 請 明 日 值 班 人 員 持 續 追 蹤
+voice_zh-TW_20865929_114.wav 檢 測 WTO 100 KPC 設 備 etch 2 spray flow 偏 低 已 更 換 過 濾 器 至 Tank A 並 沖 洗 流 量 恢 復 正 常
+voice_zh-TW_20865929_82.wav ANAC 100 控 酸 結 果 尚 未 達 標 將 於 明 日 繼 續 控 酸 監 測
+voice_zh-TW_21080284_189.wav DRUBX 的 KA 080 EAN 06 LED 首 片 檢 光 源 單 NG 首 片 檢 光 源 單 Pattern 散 架 總 DS WALL X 2 和 BG X 3 確 認 光 源 單 Pattern OK 已 放 行
+voice_zh-TW_21277132_197.wav 因 硝 酸 濃 度 異 常 已 更 換 Na OH 泵 頭 pump head 並 執 行 恆 定 數 據 校 正 新 校 正 值 分 別 為 1 . 055 0 . 945 0 . 97
+voice_zh-TW_21310620_249.wav Z Ray Polishing 機 臺 進 行 S 2834 BT 15 . 7 換 線 確 認 Position Cleaner 和 DU Protocol 並 調 整 單 片 拋 光 精 度 確 認 OK
+voice_zh-TW_21372024_196.wav KPIC 85 的 UV 3 Task Error 排 片 按 了 三 片 LED 並 加 註 spec note 後 發 生 IR Task Error 異 常 排 除 後 MP 放 慢 至 42 秒
+voice_zh-TW_21446749_117.wav LB 的 空 調 機 # 7 & # 10 巡 檢 確 認 無 漏 水
+voice_zh-TW_21920212_137.wav DPIC 88 在 生 產 中 發 現 SI Screening 叫 不 連 續 問 點 LED 確 認 異 常 pattern 不 是 自 家 造 成 已 進 行 15 dummy 後 確 認 OK 並 通 知 負 責 主 管
+voice_zh-TW_21920229_266.wav ANAC 硝 酸 濃 度 測 試 顯 示 偏 差 已 調 整 外 部 常 數 資 料 為 1 . 083 第 一 筆 校 正 數 據 WMA 400 2 B 2 . 12 9 . 35 70 . 68 請 夜 班 比 對 校 正 後 數 值 與 實 驗 室 數 據
+voice_zh-TW_21944369_176.wav PCB 光 纖 箱 的 D 085 WRT 02 同 點 複 判 製 造 趕 出 貨 5 片 劃 記 VSX 3 膜 已 Dispatch 出 貨
+voice_zh-TW_21961229_132.wav STO 40 秒 TACT 實 驗 進 行 中 Lot ID 9 U 5 BB 6 E 000 9 U 5 BB 6 E 900 共 10 lots 當 前 工 站 具 有 future hold 狀 態 Recipe 使 用 017 PEP 1 可 使 用 設 備 STO 100 STO 400 STO 600 ； PEP 2 可 使 用 設 備 STO 400 STO 600 ； PEP 3 可 使 用 設 備 STO 100 STO 400 STO 600 ； PEP 4 可 使 用 設 備 STO 400 STO 600 請 假 日 值 班 人 員 協 助 設 定 下 限 參 數
+voice_zh-TW_22006892_35.wav 已 完 成 PM 剝 離 室 stripper chamber U 型 轉 輪 環 U Turn roller ring D Jet 清 潔 CS 與 離 子 棒 ionizer bar 清 潔 MQC 檢 查 結 果 正 常 DNS 取 出 HP 冷 卻 水 管 路 將 生 成 務 取 驗 廠 務 分 析 結 果 異 常 已 請 值 班 人 員 檢 查 HP 漏 水 情 況
+voice_zh-TW_22007891_26.wav Marker 機 臺 進 行 W 085 MEN 03 Protocol 建 立 確 認 並 微 調 靶 區 點 位 手 動 設 打 3 D Matrix 系 列 ID 位 置 確 認 全 數 打 到 後 Dispatch
+voice_zh-TW_22007891_93.wav External 的 DSA 3 rd Cutting 時 發 生 壓 力 異 常 線 上 已 自 行 處 理 完 成 但 仍 無 法 確 認 及 拍 照
+voice_zh-TW_22053420_19.wav MPIC 97 # KD 25 DBN 04 開 線 確 認 B 輸 Curing 及 細 絲 探 抓 無 效 更 換 刮 刀 並 磨 面 確 認 OK TCO 有 問 點 停 Sprayer 探 版 3 TD 目 檢 OK
+voice_zh-TW_22054598_91.wav ANAC 硝 酸 濃 度 測 試 顯 示 偏 差 已 調 整 外 部 常 數 資 料 為 1 . 083 第 一 筆 校 正 數 據 WMA 400 2 B 2 . 12 9 . 35 70 . 68 請 夜 班 比 對 校 正 後 數 值 與 實 驗 室 數 據
+voice_zh-TW_22108411_61.wav MSDC 64 的 KC 208 RTN 03 R 側 開 線 確 認 C 輸 膜 面 和 3 T 3 C 正 常 ACF 有 4 顆 同 點 接 到 異 物
+voice_zh-TW_22120851_283.wav MPIC 97 # KM side H 205 WTN 04 開 線 TCO 出 現 不 明 pattern 經 過 多 次 探 版 和 重 下 TCO 確 認 最 終 目 檢 確 認 OK 已 Dispatch run
+voice_zh-TW_22120851_9.wav 監 控 STO 200 PM 後 狀 態 抽 樣 4 批 次 AA 0624 875 BB 5 L 300 AA 0486 875 BB 5 K 300 AA 0133 875 BB 5 L 500 AA 0491 875 BB 5 M 400 均 未 檢 測 到 I dirty 情 形
+voice_zh-TW_22158850_224.wav ZTK 63 的 LMQ 27 PANEL 撞 到 DCJ 53 SUPPORT PIN 調 整 Z 軸 原 點 HUX 76 後 確 認 無 異 常 請 線 上 BWS 95 run 2 port 各 1 串 持 續 觀 察
+voice_zh-TW_22191118_143.wav 取 酸 過 程 暫 時 關 閉 auto prepare 功 能 取 酸 完 成 後 重 啟 auto prepare 初 次 運 行 時 出 現 etch 1 SBSTR . WTG 異 常 傳 感 器 信 號 檢 查 無 異 常 原 因 調 查 中 產 品 AA 0501 875 BB 6 T 000 # 21 出 現 異 常 需 進 行 單 片 rework 處 理
+voice_zh-TW_22191118_9.wav DB 的 製 冷 裝 置 # 2 & # 3 檢 查 確 認 無 問 題
+voice_zh-TW_22212464_15.wav Z Ray Polishing 的 S 2929 BS 07 和 S 2833 BS 10 SIGN 調 整 四 邊 已 粗 調 S 2929 四 角 無 法 確 認 請 退 600 到 900 再 行 調 整
+voice_zh-TW_22212464_221.wav MPIC 73 # KH 095 FBT 09 縮 模 檢 發 現 Surface Defect TFT 經 確 認 B 輸 膜 面 無 異 常 已 擦 拭 刮 刀 並 排 除 改 fast TDF 產 出 pending
+voice_zh-TW_22219674_123.wav DPIC 97 的 CCD 3 無 畫 面 確 認 是 Camera 2 控 制 器 問 題 已 更 換 提 供 測 試 OK 畫 面 不 再 閃 爍
+voice_zh-TW_22249394_208.wav HQ 的 拉 力 計 回 線 已 校 正 pass 並 放 回 原 位
+voice_zh-TW_22260733_55.wav LH Repair 的 S 六 百 帳 號 及 密 碼 問 題 確 認 復 用 舊 帳 號 和 密 碼 問 題 解 決
+voice_zh-TW_22279715_104.wav ANAC 100 今 日 無 法 執 行 控 酸 測 試 原 因 為 硝 酸 緩 衝 槽 buffer tank 上 端 密 封 不 良 導 致 硝 酸 混 氣 已 通 知 廠 商 重 新 密 封 緩 衝 槽 後 再 進 行 控 酸 操 作 1
+voice_zh-TW_22308503_243.wav GPIC 89 的 D 025 CAN 04 生 產 中 SI Scanning 掃 到 問 點 停 線 摩 版 無 異 物 下 MCU 確 認 問 點 排 除 Filtering 共 25 片 機 臺 掃 到 17 片
+voice_zh-TW_22384699_99.wav 今 日 STO 400 執 行 Ionizer bar bypass 實 驗 將 Indexer 之 Ionizer bar 設 定 為 skip 共 計 執 行 20 lot 已 請 專 員 記 錄 生 產 ID 並 於 完 成 後 通 知 值 班 人 員 請 值 班 人 員 於 執 行 完 成 時 開 啟 Ionizer bar 之 power 及 CDA
+voice_zh-TW_22426352_32.wav 請 明 日 班 組 監 控 下 批 orbit sampling PEP 2 ASO 之 STO 200 設 備 I Dirt 發 生 狀 況
+voice_zh-TW_22426352_67.wav GMJ 23 Grinding 機 臺 進 行 HPL 34 換 線 確 認 LQC 27 為 589 * 589 XPL 48 Recipe 為 9 FMJ 92 Recipe 為 7 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_22443586_101.wav MPIC 73 # KH 095 FBT 09 重 開 線 調 整 Sprayer 位 置 確 認 無 異 常 進 行 TCO 檢 版 目 檢 膜 面 精 度 無 異 常 開 線 後 取 LPD 掃 ROI 需 同 QST 對 比
+voice_zh-TW_22771218_91.wav 檢 測 WTO 100 KPC 設 備 etch 2 spray flow 偏 低 已 更 換 過 濾 器 至 Tank A 並 沖 洗 流 量 恢 復 正 常
+voice_zh-TW_22787217_63.wav MPIC 97 # KD 25 DBN 04 開 線 確 認 B 輸 Curing 及 細 絲 探 抓 無 效 更 換 刮 刀 並 磨 面 確 認 OK TCO 有 問 點 停 Sprayer 探 版 3 TD 目 檢 OK
+voice_zh-TW_22789305_214.wav DB 的 製 冷 裝 置 # 2 & # 3 檢 查 確 認 無 問 題
+voice_zh-TW_22789305_90.wav GMJ 23 Grinding 機 臺 進 行 OUF 67 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_22927542_106.wav STO 200 周 邊 正 常 原 因 WTO 200 particle 測 試 通 過 已 完 成 PM D jet dry air 清 洗 槽
+voice_zh-TW_22943709_129.wav GMJ 23 Grinding 的 YQC 51 Insetr WKH 93 基 座 墊 高 發 現 機 構 不 同 後 墊 高 基 座 測 試 已 改 善 Grinding RXD 28 in line 無 影 響
+voice_zh-TW_22951395_75.wav DB 的 冷 卻 器 # 2 和 # 3 進 行 巡 檢 確 認 無 漏 水
+voice_zh-TW_22963057_61.wav ANAC 300 濃 度 比 對 結 果 顯 示 硫 酸 與 實 驗 室 測 量 差 異 不 大 醋 酸 差 異 較 大 硫 酸 下 限 暫 時 維 持 69 % 請 日 班 調 降 醋 酸 濃 度 並 將 硫 酸 濃 度 回 調 至 70 %
+voice_zh-TW_22984585_131.wav DPIC 97 的 CCD 3 無 畫 面 確 認 是 Camera 2 控 制 器 問 題 已 更 換 提 供 測 試 OK 畫 面 不 再 閃 爍
+voice_zh-TW_23149525_199.wav GMJ 23 Grinding 機 臺 進 行 PNC 83 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_23364958_105.wav Z Ray Polishing 的 S 2929 BS 07 和 S 2833 BS 10 SIGN 調 整 四 邊 已 粗 調 S 2929 四 角 無 法 確 認 請 退 600 到 900 再 行 調 整
+voice_zh-TW_23835643_275.wav WMA 300 Tank 2 B 磷 酸 濃 度 持 續 下 降 12 月 1 日 4 時 測 量 濃 度 僅 剩 69 . 60 % 已 排 空 更 換 新 酸 並 處 理 13 500 片 產 品 ANAC 分 析 濃 度 記 錄 Tank 1 B 1 . 80 % 8 . 90 % 70 . 60 % ； Tank 2 B 1 . 89 % 9 . 17 % 69 . 60 %
+voice_zh-TW_23835643_97.wav 請 技 術 人 員 停 機 更 換 pump 待 維 修 設 備 目 前 放 置 於 STO 70 後 方 請 志 翔 確 認 出 廠 維 修 日 期 及 是 否 需 轉 移 至 Sub Fab 區 域 設 備 巡 檢 時 請 特 別 注 意 Pump 馬 達 中 間 軸 承 是 否 有 液 體 洩 漏 情 況
+voice_zh-TW_24010035_107.wav TFT PD 2 到 5 的 DC Protocol 版 本 檢 查 錯 誤 確 認 並 更 新 DC Protocol 修 改 時 間 後 問 題 解 決
+voice_zh-TW_24010035_80.wav DB 的 冷 卻 器 # 2 和 # 3 進 行 巡 檢 確 認 無 漏 水
+voice_zh-TW_24506413_276.wav ANAC 100 已 更 換 硝 酸 緩 衝 槽 待 下 批 標 準 酸 準 備
+voice_zh-TW_24602619_274.wav 已 開 立 ECS 單 要 求 製 造 部 門 每 日 提 供 2 批 PEP 2 產 品 至 MOR 200 進 行 監 控 使 用 Recipe 17 M 19 E 04 P 2 I Dirty 請 值 班 人 員 關 注 此 事 項 今 日 已 掃 描 一 批 僅 發 現 少 量 疑 似 Particle Orbot 未 檢 測 到 Dirty 請 明 日 值 班 人 員 持 續 追 蹤
+voice_zh-TW_24861240_165.wav 發 現 AA 0447 # 21 出 現 chipping 現 象 AA 0447 為 研 發 部 RD 實 驗 貨 將 由 日 班 RD 人 員 處 理
+voice_zh-TW_24975903_160.wav 食 品 級 磷 酸 實 驗 物 料 PEP 1 共 3 批 次 AA 0244 9 U 5 BB 6 D 800 AA 0262 9 U 5 BB 6 D 700 AA 0291 9 U 5 BB 6 D 900 已 到 站 預 計 週 三 進 行 實 驗
+voice_zh-TW_24975903_28.wav 原 始 實 驗 物 料 AA 0244 AA 0291 因 # 28 pattern not found 已 暫 停 處 理
+voice_zh-TW_25000699_17.wav MPIC 92 的 VLD POT 3 破 片 TF 確 認 第 19 片 基 板 破 損 導 致 異 常 已 清 潔 檢 查 並 恢 復 正 常 運 轉
+voice_zh-TW_25042051_47.wav PM 期 間 DIW rinse chamber 之 roller 未 旋 轉 檢 查 發 現 皮 帶 齒 輪 固 定 螺 絲 脫 落 導 致 roller 無 法 運 轉 已 將 螺 絲 鎖 緊 後 恢 復 正 常 請 夜 班 人 員 留 意 監 控
+voice_zh-TW_25172790_118.wav GMJ 23 Grinding 的 HPL 34 換 線 597 * 597 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 和 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_25395406_202.wav MPIC 97 # KB 039 STN 08 M 側 開 線 問 題 更 換 Pre thermal PIN 位 置 和 刮 刀 後 問 題 解 決 TCO 和 3 T 3 C 確 認 OK M 005 刮 刀 袖 磨 中
+voice_zh-TW_25471111_115.wav GMJ 23 Grinding 的 XPL 48 exit transfer error 確 認 PTZ 47 正 常 換 了 第 3 次 控 制 器 電 路 板 纔 可 正 常 動 動 生 產 模 式 觀 察 3 片 傳 片 無 異 常
+voice_zh-TW_25541362_18.wav WMA 400 與 STO 600 bypass ionizer bar 30 批 次 已 完 成 設 備 已 恢 復 至 ionizer bar 開 啟 狀 態 30 批 次 批 號 已 通 過 電 子 郵 件 發 送 請 參 閱
+voice_zh-TW_25650408_34.wav WTO 200 週 期 性 維 護 完 成 已 更 換 WTO 200 D JET DIW 0 . 1 mm 過 濾 器 1 個 及 WTO 100_S 循 環 Rinse C 0 . 45 mm 過 濾 器 2 個 流 量 已 恢 復 至 88
+voice_zh-TW_25766401_122.wav 原 始 實 驗 物 料 AA 0244 AA 0291 因 # 28 pattern not found 已 暫 停 處 理
+voice_zh-TW_25777069_11.wav LB 的 T 1835 AH 04 配 方 已 設 置 完 成 精 度 調 整 OK 手 動 研 磨 10 片 OK 但 無 法 outline 投 入
+voice_zh-TW_25848916_9.wav 因 應 PEP 4 生 產 需 求 先 前 調 整 STO 400 600 之 force drain 開 孔 現 階 段 因 生 產 已 完 成 故 將 force drain 設 定 恢 復 40 至 30 請 值 班 人 員 注 意 監 控 該 兩 設 備 之 濃 度 變 化
+voice_zh-TW_26083163_20.wav 發 現 AA 0447 # 21 出 現 chipping 現 象 AA 0447 為 研 發 部 RD 實 驗 貨 將 由 日 班 RD 人 員 處 理
+voice_zh-TW_26146884_38.wav SI Rebuild 復 機 重 新 啟 動 R 900 R 950 Cooler 3 打 開 冷 卻 水 閥 載 入 task
+voice_zh-TW_26401922_118.wav Z Ray Polishing 的 S 2833 BS 05 換 線 時 發 現 真 空 值 異 常 經 更 換 POSITION 後 測 試 真 空 正 常 研 磨 調 整 精 度 無 異 常 請 再 呈 望 DEV 重 置 528 * 425 position Tefloflon
+voice_zh-TW_26562947_30.wav 原 始 實 驗 物 料 AA 0244 AA 0291 因 # 28 pattern not found 已 暫 停 處 理
+voice_zh-TW_26565250_46.wav KDH 62 cleaner 的 Exit conveyor substrate over run 調 整 QJX 18 4103 位 置 後 BWS 95 RUN OK 持 續 觀 察
+voice_zh-TW_26761162_30.wav KP 的 空 調 機 # 2 & # 8 巡 檢 確 認 無 漏 水
+voice_zh-TW_26761162_5.wav 檢 查 KPC 顯 示 etch 2 噴 霧 流 量 spray flow 有 下 降 趨 勢 已 切 換 至 Tank B 並 使 用 酸 液 沖 洗 acid flush 後 恢 復 正 常 流 量
+voice_zh-TW_26774396_134.wav GMJ 23 Grinding 機 臺 進 行 PNC 83 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_26783756_12.wav 因 硝 酸 濃 度 異 常 已 更 換 Na OH 泵 頭 pump head 並 執 行 恆 定 數 據 校 正 新 校 正 值 分 別 為 1 . 055 0 . 945 0 . 97
+voice_zh-TW_26931758_89.wav RD 的 空 調 機 # 1 & # 5 巡 檢 確 認 無 漏 水
+voice_zh-TW_27122183_19.wav 請 技 術 人 員 停 機 更 換 pump 待 維 修 設 備 目 前 放 置 於 STO 70 後 方 請 志 翔 確 認 出 廠 維 修 日 期 及 是 否 需 轉 移 至 Sub Fab 區 域 設 備 巡 檢 時 請 特 別 注 意 Pump 馬 達 中 間 軸 承 是 否 有 液 體 洩 漏 情 況
+voice_zh-TW_27122183_204.wav ANAC 300 濃 度 比 對 結 果 顯 示 硫 酸 與 實 驗 室 測 量 差 異 不 大 醋 酸 差 異 較 大 硫 酸 下 限 暫 時 維 持 69 % 請 日 班 調 降 醋 酸 濃 度 並 將 硫 酸 濃 度 回 調 至 70 %
+voice_zh-TW_27324926_39.wav TRUBA 3 進 行 moonview 貼 附 確 認 真 空 無 異 常
+voice_zh-TW_27358603_34.wav MPIC 88 的 D 076 VAT 04 生 產 中 SI Inspection 掃 到 同 點 目 檢 區 發 現 異 物 停 機 摩 版 確 認 同 點 排 除 已 改 code DPF 產 出 wait
+voice_zh-TW_27374605_32.wav DB 的 冷 凍 機 # 2 & # 3 維 護 確 認 運 作 正 常
+voice_zh-TW_27452643_108.wav AA 0373 AA 0450 AA 0479 為 STO 200 緊 急 PM 更 換 FILTER 後 執 行 之 三 批 PEP 2 其 中 AA 0450 AA 0479 Orbot 檢 測 合 格 AA 0373 因 全 檢 結 果 處 理 時 間 較 長 預 計 今 日 九 點 後 完 成 請 日 班 製 程 部 門 注 意
+voice_zh-TW_27452643_55.wav DPIC 95 進 行 HP 節 能 已 通 知 廠 務 降 轉 ACU
+voice_zh-TW_27579233_127.wav GMJ 23 Grinding 的 HPL 34 換 線 597 * 597 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 和 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_27922759_43.wav MPIC 73 # KH 095 FBT 09 縮 模 檢 發 現 Surface Defect TFT 經 確 認 B 輸 膜 面 無 異 常 已 擦 拭 刮 刀 並 排 除 改 fast TDF 產 出 pending
+voice_zh-TW_27978398_156.wav LB 的 T 1835 AH 04 配 方 已 設 置 完 成 精 度 調 整 OK 手 動 研 磨 10 片 OK 但 無 法 outline 投 入
+voice_zh-TW_28065768_181.wav TPSC 45 的 Pre heat 爐 1 4 進 行 溫 探 巡 檢 請 值 班 每 小 時 檢 查 電 控 箱 溫 探 表 頭 確 保 數 值 正 常
+voice_zh-TW_28066333_134.wav INT 通 報 ABSTO 200 有 2 批 次 汙 染 狀 況 國 仕 要 求 進 行 PM 已 通 知 PM Team 支 援 更 換 stripper chamber filter 並 清 潔 chamber 請 值 班 人 員 監 控 設 備 汙 染 狀 況
+voice_zh-TW_28641637_33.wav Main 設 備 的 LAB 檢 查 M 2 區 域 檢 測 正 常
+voice_zh-TW_28871946_40.wav DPIC 95 的 UV 2 Air purifier 漏 氣 已 更 換 備 品 並 確 認 無 漏 氣 因 無 庫 存 已 請 購 買 3 個 備 品
+voice_zh-TW_29103033_132.wav Stripper dry AK . PRSR . ERR . 壓 力 異 常 153 K Pa 已 調 整 至 165 K Pa 已 固 定 調 節 器 螺 絲 夜 班 人 員 請 注 意 監 控
+voice_zh-TW_30160879_241.wav HNPC 56 的 V 208 PTN 03 R 側 開 線 重 新 斷 線 後 pass 確 認 B 輸 膜 面 ACF 和 3 T 3 C 均 正 常
+voice_zh-TW_30242303_45.wav LTPC 72 的 KG 126 TN 08 L 側 開 線 確 認 B 輸 膜 面 pass ACF 有 2 顆 同 點 接 到 異 物 QC 確 認 pass
+voice_zh-TW_30336534_22.wav RD 的 空 調 機 # 1 & # 5 巡 檢 確 認 無 漏 水
+voice_zh-TW_30350021_230.wav B 039 STN 08 因 DPC ISSUE 45 片 TDF # 3 烤 7 小 時 請 借 班 協 助 取 出 MODULE 並 確 認 無 異 常 取 出 後 將 FURNACE OFF 轉 回 省 電 模 式
+voice_zh-TW_30351105_63.wav HQ 的 拉 力 計 回 線 已 校 正 pass 並 放 回 原 位
+voice_zh-TW_30356106_140.wav Z Ray Polishing 機 臺 進 行 S 2834 BT 15 . 7 換 線 確 認 Position Cleaner 和 DU Protocol 並 調 整 單 片 拋 光 精 度 確 認 OK
+voice_zh-TW_30356106_78.wav Support area 環 氧 樹 脂 鋪 設 工 程 第 一 階 段 已 完 成 目 前 按 計 劃 每 四 小 時 測 量 一 次 微 粒 放 置 於 WMA 100 旁 並 監 控 線 上 數 值 是 否 異 常
+voice_zh-TW_30445861_111.wav GC 的 空 調 機 # 7 & # 10 巡 檢 確 認 無 漏 水
+voice_zh-TW_30445861_135.wav HPIC 88 的 H 095 SN 07 R 側 開 線 確 認 B 輸 膜 面 OK OLS 有 異 物 已 下 3 T 3 C 確 認 OK
+voice_zh-TW_30445861_68.wav HPIC 88 的 H 095 SN 07 R 側 開 線 確 認 B 輸 膜 面 OK OLS 有 異 物 已 下 3 T 3 C 確 認 OK
+voice_zh-TW_30456368_119.wav 請 技 術 人 員 停 機 更 換 pump 待 維 修 設 備 目 前 放 置 於 STO 70 後 方 請 志 翔 確 認 出 廠 維 修 日 期 及 是 否 需 轉 移 至 Sub Fab 區 域 設 備 巡 檢 時 請 特 別 注 意 Pump 馬 達 中 間 軸 承 是 否 有 液 體 洩 漏 情 況
+voice_zh-TW_30474166_109.wav INT 通 報 ABSTO 200 有 2 批 次 汙 染 狀 況 國 仕 要 求 進 行 PM 已 通 知 PM Team 支 援 更 換 stripper chamber filter 並 清 潔 chamber 請 值 班 人 員 監 控 設 備 汙 染 狀 況
+voice_zh-TW_30488919_27.wav etch 4 flick sensor 運 作 異 常 導 致 ETCH . 4 SBSTR . remains 清 潔 sensor 後 恢 復 運 作 CV 1 之 Filter 有 微 滲 現 象 請 日 班 人 員 留 意 與 調 整 sensor 敏 感 度
+voice_zh-TW_30489913_57.wav PCB 光 纖 箱 的 D 085 WRT 02 同 點 複 判 製 造 趕 出 貨 5 片 劃 記 VSX 3 膜 已 Dispatch 出 貨
+voice_zh-TW_30575798_26.wav 監 控 STO 200 PM 後 狀 態 抽 樣 4 批 次 AA 0624 875 BB 5 L 300 AA 0486 875 BB 5 K 300 AA 0133 875 BB 5 L 500 AA 0491 875 BB 5 M 400 均 未 檢 測 到 I dirty 情 形
+voice_zh-TW_30576958_142.wav HPIC 88 的 H 095 SN 07 R 側 開 線 確 認 B 輸 膜 面 OK OLS 有 異 物 已 下 3 T 3 C 確 認 OK
+voice_zh-TW_30583701_131.wav HPIC 86 的 R side H 095 SN 07 開 線 後 2 小 時 印 刷 signal 偏 移 已 重 作 印 刷 signal 確 認 改 為 45 分 鐘 確 認 前 5 串 DF 及 LED 改 Code 件 管
+voice_zh-TW_31036074_82.wav DSA 3 Cut 的 B 090 VW 06 準 3 Cut 後 Platform 真 空 異 常 調 整 基 板 後 真 空 OK 當 日 班 再 確 認
+voice_zh-TW_31038055_16.wav GMJ 23 Grinding 機 臺 進 行 RLF 48 換 線 確 認 ZTM 65 LQC 27 XPL 48 Recipe 及 精 度 調 整 OK 並 進 行 清 洗 及 篩 汙 檢 查 確 保 無 雜 汙
+voice_zh-TW_31113160_11.wav AL 分 析 儀 已 更 換 新 Na OH 玻 璃 管 並 安 裝 新 止 付 螺 絲 已 完 成 標 準 液 校 正 及 更 新 酸 液 將 由 夜 班 人 員 取 樣 送 實 驗 室 進 行 量 測
+voice_zh-TW_31113160_287.wav MPIC 97 # KD 204 FBT 03 RGB Run 屏 中 檢 出 問 點 探 板 發 現 藍 色 透 明 異 物 檢 出 14 片 異 常 改 Fast Cleaning 後 Pending 住 TDF 產 出
+voice_zh-TW_31123075_1.wav WMA 300 Tank 2 B 磷 酸 濃 度 持 續 下 降 12 月 1 日 4 時 測 量 濃 度 僅 剩 69 . 60 % 已 排 空 更 換 新 酸 並 處 理 13 500 片 產 品 ANAC 分 析 濃 度 記 錄 Tank 1 B 1 . 80 % 8 . 90 % 70 . 60 % ； Tank 2 B 1 . 89 % 9 . 17 % 69 . 60 %
+voice_zh-TW_31148028_95.wav JPIC 89 的 H 068 QTN 03 R 側 開 線 確 認 C 輸 膜 面 和 OLT 無 異 常 檢 查 精 度 和 膜 面 後 交 還 線 上
+voice_zh-TW_31181122_52.wav ANAC 100 控 酸 結 果 尚 未 達 標 將 於 明 日 繼 續 控 酸 監 測
+voice_zh-TW_31196932_163.wav skip ionizer bar 30 lot 請 設 備 工 程 師 處 理 ionizer bar 恢 復 事 宜 CDA 閥 門 調 整 後 將 通 知 值 班 工 程 師 請 特 別 注 意
+voice_zh-TW_31227722_91.wav GMJ 23 Grinding 機 臺 進 行 RLF 48 換 線 確 認 ZTM 65 LQC 27 XPL 48 Recipe 及 精 度 調 整 OK 並 進 行 清 洗 及 篩 汙 檢 查 確 保 無 雜 汙
+voice_zh-TW_31234252_124.wav PCB 光 纖 箱 的 D 085 WRT 02 同 點 複 判 製 造 趕 出 貨 5 片 劃 記 VSX 3 膜 已 Dispatch 出 貨
+voice_zh-TW_31285031_136.wav NSPC 81 的 Washer flush 排 水 已 排 空 容 部 flush 內 ROW 並 通 知 廠 務 端 降 轉 CPU
+voice_zh-TW_31296644_242.wav HPIC 86 的 R side H 095 SN 07 開 線 後 2 小 時 印 刷 signal 偏 移 已 重 作 印 刷 signal 確 認 改 為 45 分 鐘 確 認 前 5 串 DF 及 LED 改 Code 件 管
+voice_zh-TW_31315037_175.wav KP 的 空 調 機 # 2 & # 8 巡 檢 確 認 無 漏 水
+voice_zh-TW_31336528_142.wav GMJ 23 Grinding 的 HPL 34 換 線 597 * 597 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 和 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_31336528_21.wav DB 的 溫 控 設 備 # 2 & # 3 檢 測 確 認 狀 態 良 好
+voice_zh-TW_31371361_121.wav 手 動 Polishing 的 V 2405 BT 02 換 線 已 更 換 module 並 進 行 LCD 校 正 調 整 精 度 確 認 pass
+voice_zh-TW_31392691_161.wav GMJ 23 Grinding 機 臺 進 行 RLF 48 換 線 確 認 ZTM 65 LQC 27 XPL 48 Recipe 及 精 度 調 整 OK 並 進 行 清 洗 及 篩 汙 檢 查 確 保 無 雜 汙
+voice_zh-TW_31398221_105.wav B 039 STN 08 因 DPC ISSUE 45 片 TDF # 3 烤 7 小 時 請 借 班 協 助 取 出 MODULE 並 確 認 無 異 常 取 出 後 將 FURNACE OFF 轉 回 省 電 模 式
+voice_zh-TW_31398953_38.wav 已 將 流 速 測 量 器 盤 點 單 貼 至 External 機 臺 的 SI # 6 及 SI # 7 上 通 知 組 長 2 月 8 日 盤 點 後 纔 可 撕 掉
+voice_zh-TW_31398953_74.wav GMJ 23 Grinding 機 臺 進 行 OUF 67 換 線 已 更 換 ZTM 65 並 確 認 LQC 27 XPL 48 Recipe 及 FMJ 92 Recipe 單 片 研 磨 精 度 調 整 確 認 OK 交 拋 奇 呈 調 整 切 削 精 度
+voice_zh-TW_31442543_10.wav Z Ray Polishing 的 S 2929 BS 07 換 線 及 purifier 出 口 默 停 調 整 Protocol 和 detector 位 置 後 機 臺 運 轉 正 常 後 續 觀 察 無 異 常
+voice_zh-TW_32074093_155.wav 請 明 日 班 組 監 控 下 批 orbit sampling PEP 2 ASO 之 STO 200 設 備 I Dirt 發 生 狀 況
+voice_zh-TW_32162517_113.wav Y Ray Panel detector 的 皮 帶 斷 裂 已 從 備 品 機 更 換 T 7 1800 型 號 皮 帶 測 試 OK
+voice_zh-TW_32371403_15.wav 食 品 級 磷 酸 實 驗 物 料 PEP 1 共 3 批 次 AA 0244 9 U 5 BB 6 D 800 AA 0262 9 U 5 BB 6 D 700 AA 0291 9 U 5 BB 6 D 900 已 到 站 預 計 週 三 進 行 實 驗
+voice_zh-TW_32399536_31.wav Z Ray Polishing 的 S 2834 HJ 04 換 線 525 * 525 首 次 放 量 已 更 換 Protocol 並 確 認 Position Purifier 和 DU Protocol 單 片 研 磨 精 度 調 整 確 認 OK
+voice_zh-TW_32402429_102.wav GMJ 23 Grinding 的 YQC 51 Insetr WKH 93 基 座 墊 高 發 現 機 構 不 同 後 墊 高 基 座 測 試 已 改 善 Grinding RXD 28 in line 無 影 響
+voice_zh-TW_32420619_139.wav 今 日 執 行 食 品 級 磷 酸 測 試 共 6 批 次 所 有 批 次 已 完 成 運 行 首 三 批 次 已 覆 機 檢 查 請 小 夜 班 確 認
+voice_zh-TW_32943478_118.wav DB 的 冷 卻 器 # 2 & # 3 巡 檢 確 認 無 異 常
+voice_zh-TW_32943478_126.wav DB 的 冷 卻 器 # 2 & # 3 巡 檢 確 認 無 異 常
+voice_zh-TW_33642739_248.wav Y Ray Panel detector 的 皮 帶 斷 裂 已 從 備 品 機 更 換 T 7 1800 型 號 皮 帶 測 試 OK
+voice_zh-TW_35100776_269.wav Z Ray Polishing 的 S 2929 BS 07 換 線 及 purifier 出 口 默 停 調 整 Protocol 和 detector 位 置 後 機 臺 運 轉 正 常 後 續 觀 察 無 異 常
+voice_zh-TW_36723159_198.wav TVJ 61 marking 的 ULB 39 首 片 無 法 辨 識 確 認 TVJ 61 # 2 3 4 FPV 47 檔 ZTM 65 遺 失 已 Copy FPV 47 檔 並 重 投 首 片 確 認 TVJ 61 OK
+voice_zh-TW_37185908_280.wav HPIC 88 的 H 095 SN 07 R 側 開 線 確 認 B 輸 膜 面 OK OLS 有 異 物 已 下 3 T 3 C 確 認 OK
+voice_zh-TW_37410674_40.wav ALTERNATE 的 KD 060 WWN 04 有 5 片 角 落 破 片 確 認 ID 33 S 5 P 可 投 ID 33 Y 6 E 33 R 5 S 有 硬 片 厚 敲 斷 長 請 值 班 交 接 此 9 層 是 否 可 投
